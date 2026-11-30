@@ -13,6 +13,7 @@ The table marks the most recent checkpoint or final of each run. Older checkpoin
 | S6_07_PAPER | **[final](S6_07_PAPER_final_20261116T1537Z/)** | 2026-11-16 15:37 | 1 |
 | S6_09_PAPERS | **[final](S6_09_PAPERS_final_20261117T0601Z/)** | 2026-11-17 06:01 | 2 |
 | S6_10_PAPERS | **[checkpoint 15](S6_10_PAPERS_checkpoint_15_20261119T1045Z/)** | 2026-11-19 10:45 | 6 |
+| S6_PAPER_V4 | **[final](S6_PAPER_V4_final_20261130T2122Z/)** | 2026-11-30 21:22 | 1 |
 | S6_SERIES_GRIND | **[checkpoint 10](S6_SERIES_GRIND_checkpoint_10_20261120T0211Z/)** | 2026-11-20 02:11 | 5 |
 | S6_SERIES_PUBLISH | **[checkpoint 115](S6_SERIES_PUBLISH_checkpoint_115_20261126T1146Z/)** | 2026-11-26 11:46 | 14 |
 
