@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""Replay the retained selected-E6 reconstruction and exact-map programs.
+
+Every entry preserves its original source, input and output identity. Writes
+are intercepted and compared with the saved bytes. The seven producers keep
+their recorded exposed-check scope; this entry point creates no independent
+proof or historical-atlas execution credit. No canonical or saved file is
+changed. Use --case NAME to run one retained producer; the default runs all.
+"""
+from contextlib import redirect_stdout
+from pathlib import Path
+import argparse
+import hashlib
+import io
+import os
+import runpy
+
+ROOT=Path(__file__).resolve().parents[1]
+ENTRIES=[{'name': 'K101-fans',
+  'source': 'agents/continuation12_IV_K101_text/code/reconstruct_fans.py',
+  'source_sha256': '52224a082831bd2801064295e410d83999d8987a63d820499d094ee1ddb357ef',
+  'stdout': 'agents/continuation12_IV_K101_text/code/reconstruct_fans.out',
+  'stdout_sha256': '5bff01f3b5ff6a3e57fdcee2846854e8c4c15d28fc49571b46433e9c0de2c4f2',
+  'outputs': {'agents/continuation12_IV_K101_text/S6_SERIES_PUBLISH_IV_K101_fan_reconstruction.json': '21aabae17bbf9919de92b81f43e5313404fe26d692bede4bec205fa5af0a4fca'}},
+ {'name': 'K101-maps',
+  'source': 'agents/continuation12_IV_K101_text/code/recheck_maps.py',
+  'source_sha256': '0fcc1dd58b8505fcbababaf69bf49cb3815b34977a85e4cbbf4dbcefda37c60b',
+  'stdout': 'agents/continuation12_IV_K101_text/code/recheck_maps.out',
+  'stdout_sha256': '802eb5815dba043192670c4de74355775364e4141e95356ad2c5b56ae28327a2',
+  'outputs': {'agents/continuation12_IV_K101_text/S6_SERIES_PUBLISH_IV_K101_map_checks.json': '25414607b5571b2c249a2dfc1cdebbf3a15f5cb23ecde4fcb376f01ef57c6b53'}},
+ {'name': 'K101-inverses',
+  'source': 'agents/continuation12_IV_K101_text/code/recheck_receiving_inverses.py',
+  'source_sha256': 'c661f39f55c1682df213c2140a611e2420a2df1e12f8b9ed971765696d52dc42',
+  'stdout': 'agents/continuation12_IV_K101_text/code/recheck_receiving_inverses.out',
+  'stdout_sha256': '1e78e1ab95110fd69b11e7d1caa085c94f92b3ec0942c665ca246aef62b59708',
+  'outputs': {'agents/continuation12_IV_K101_text/S6_SERIES_PUBLISH_IV_K101_receiving_inverse_checks.json': '5979d42f1cc50c9239582cc91aa460e2ec2035181a9c480273998dfbc407ec6f'}},
+ {'name': 'K102',
+  'source': 'agents/continuation12_IV_K102_text/S6_SERIES_PUBLISH_IV_K102_exposed_maps.py',
+  'source_sha256': '24db45e21dbd376dba6d6839e6845450799c7812d8091f5a8b0d53a3745c07c1',
+  'stdout': 'agents/continuation12_IV_K102_text/S6_SERIES_PUBLISH_IV_K102_exposed_maps.out',
+  'stdout_sha256': '0cc489e759f0c89be8653e73d6f413ce5a85ec479b193ceaa4cc9f29e3023b8c',
+  'outputs': {'agents/continuation12_IV_K102_text/S6_SERIES_PUBLISH_IV_K102_exposed_maps.json': '1f5063bb956871fc96595ea5360b20dc088a4ed8a0057bc3970df360f7dc39c6'}},
+ {'name': 'K104',
+  'source': 'agents/continuation12_IV_K104_text/check_maps.py',
+  'source_sha256': '5c52b8fe0117f6b4176ae0fdd87195dea2778068a4541cc6e44a315cdba142ba',
+  'stdout': 'agents/continuation12_IV_K104_text/S6_SERIES_PUBLISH_IV_K104_maps.out',
+  'stdout_sha256': '044d608b32365430ff5825c1384547ed2f4007567291a3081bb0534bac94d1e8',
+  'outputs': {'agents/continuation12_IV_K104_text/S6_SERIES_PUBLISH_IV_K104_maps_output.json': '269d844a152842acbf5ab9d76ede719c81df874cedf1b82adb40acdb677bc5f1'}},
+ {'name': 'K104-c2',
+  'source': 'agents/continuation12_IV_K104_text/check_c2_amendment.py',
+  'source_sha256': 'afdcb91a0e18aa7079bc191c1fb6e1ad67e420762f51eb1ab33e2dee7624d11b',
+  'stdout': 'agents/continuation12_IV_K104_text/S6_SERIES_PUBLISH_IV_K104_c2_amendment_check.out',
+  'stdout_sha256': '7dd7cc517ecbe6737f204a70b93d9ece7c20d9da0652ccfb338ab5f62c0f3584',
+  'outputs': {}},
+ {'name': 'K105',
+  'source': 'agents/continuation12_IV_K105_text/code/exposed_algebra.py',
+  'source_sha256': '34bb7113470c113c0ce3d24e0b550b68f2b3c0339404fd3f78f9d10ea3ffd6f5',
+  'stdout': 'agents/continuation12_IV_K105_text/code/exposed_algebra.out',
+  'stdout_sha256': '4fdfad587a972808dd48e9526d08b331423f3738ff1f4324db8ce9a26bc70e8c',
+  'outputs': {'agents/continuation12_IV_K105_text/S6_SERIES_PUBLISH_IV_K105_exposed_algebra.json': 'd5a7b714e7be930bb4fb529e0b9a85c74d99ba0562969ff34f3002b67ad679e8'}}]
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def replay(entry):
+    source=ROOT/entry['source']
+    assert digest(source.read_bytes())==entry['source_sha256'], entry['source']
+    saved=(ROOT/entry['stdout']).read_bytes()
+    assert digest(saved)==entry['stdout_sha256'], entry['stdout']
+    expected={str((ROOT/path).resolve()):(ROOT/path).read_bytes() for path in entry['outputs']}
+    for path,sha in entry['outputs'].items():
+        assert digest((ROOT/path).read_bytes())==sha, path
+    writes=[]
+    original_text,original_bytes=Path.write_text,Path.write_bytes
+    def checked_bytes(path,data):
+        key=str(path.resolve())
+        assert key in expected, ('unexpected write',key)
+        assert bytes(data)==expected[key], ('generated bytes differ',key)
+        writes.append(key)
+        return len(data)
+    def checked_text(path,data,encoding=None,errors=None,newline=None):
+        assert newline in (None,'\n'), ('non-LF newline',newline)
+        checked_bytes(path,data.encode(encoding or 'utf-8',errors or 'strict'))
+        return len(data)
+    capture=io.StringIO()
+    previous=Path.cwd()
+    try:
+        os.chdir(ROOT)
+        Path.write_text=checked_text
+        Path.write_bytes=checked_bytes
+        with redirect_stdout(capture):
+            runpy.run_path(str(source),run_name='__main__')
+    finally:
+        Path.write_text,Path.write_bytes=original_text,original_bytes
+        os.chdir(previous)
+    actual=capture.getvalue().encode()
+    assert actual==saved, ('stdout differs',entry['name'],digest(actual),digest(saved))
+    assert set(writes)==set(expected), ('expected outputs not written',entry['name'])
+    assert digest(source.read_bytes())==entry['source_sha256']
+    for path,sha in entry['outputs'].items():
+        assert digest((ROOT/path).read_bytes())==sha, path
+    print('PASS',entry['name'],': original source guarded;',len(writes),'generated files and complete saved stdout byte-identical.',flush=True)
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--case',choices=[row['name'] for row in ENTRIES])
+    args=parser.parse_args()
+    chosen=[row for row in ENTRIES if args.case in (None,row['name'])]
+    for row in chosen: replay(row)
+    print('PASS: retained exposed scopes; no historical-atlas or independent-proof credit; all saved files unchanged.',flush=True)
+
+
+if __name__=='__main__': main()
