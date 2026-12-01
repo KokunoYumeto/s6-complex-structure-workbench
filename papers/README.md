@@ -1,0 +1,22 @@
+# The five papers
+
+*The (3,4,∞) family of complex six-spheres*, in the versions of 2 December 2026. Each folder has the deposited text, its statements with permanent tags, every recorded check, the sources and the programs.
+
+| Paper | Pages | Statements | Recorded checks | Programs | Where |
+|---|---:|---:|---:|---:|---|
+| [I. Periods, moduli and the two ends](I/README.md) | 343 | 333 | 2,370 | 79 | [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 2: prepared for deposit on 2 December 2026 |
+| [II. Torus-fibred threefolds and the sign theorem](II/README.md) | 787 | 482 | 3,484 | 160 | Hexagon, version 1: prepared for deposit on 2 December 2026 |
+| [III. Maps and the resulting manifolds](III/README.md) | 705 | 249 | 1,357 | 182 | Hexagon, version 1: prepared for deposit on 2 December 2026 |
+| [IV. Smooth monodromy in the group of homotopy seven-spheres](IV/README.md) | 1,822 | 232 | 2,485 | 222 | Hexagon, version 1: prepared for deposit on 2 December 2026 |
+| [V. Complex fourfolds from the family](V/README.md) | 177 | 120 | 1,003 | 44 | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 4: prepared for deposit on 2 December 2026 |
+| **together** | 3,834 | 1,416 | 10,699 | 687 | |
+
+| Paper | Main result | Uses |
+|---|---|---|
+| I | Exact periods, moduli, fibre strata and the two ends | |
+| II | Torus-fibred threefolds with b₁ = b₂ = 0: the Campana–Demailly–Peternell argument and the sign theorem for all degenerations | I, III, IV |
+| III | Maps from the six-spheres and the manifolds they give | I, II, IV, V |
+| IV | Smooth monodromy in Θ₇ | I, II, III, V |
+| V | Complex fourfolds on 3HP² # (−HP²) and a resolved fibre product | I, III, IV |
+
+A statement keeps its four-character tag when its number changes. In the PDFs each tag is a named destination (`tag-XXXX`). Each total of checks counts recorded links from a check to a statement, so one calculation used for several statements counts several times.

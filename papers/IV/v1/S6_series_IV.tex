@@ -1,0 +1,1940 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,amscd,mathtools,mathrsfs}
+\usepackage{microtype,booktabs,longtable,array,xcolor,graphicx,enumitem,needspace,fancyhdr}
+\usepackage[round,authoryear]{natbib}
+\usepackage[unicode,colorlinks=true,linkcolor=blue!40!black,citecolor=blue!40!black,urlcolor=blue!40!black]{hyperref}
+\usepackage{xurl}
+\usepackage{listings}
+\usepackage{tabularx}
+\lstset{basicstyle=\ttfamily\small,breaklines=true,columns=fullflexible,keepspaces=true}
+\usepackage{tikz}
+\usepackage{tikz-cd}
+\usetikzlibrary{arrows.meta,calc,patterns,positioning}
+\usepackage{aliascnt}
+\usepackage[nameinlink,noabbrev,capitalise]{cleveref}
+\AddToHook{begindocument/end}{\let\SeriesNormalLabel\label}
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+\setcounter{MaxMatrixCols}{32}
+\setlength{\emergencystretch}{3em}
+\setlength{\parskip}{2pt}
+\newtheorem{theorem}{Theorem}[section]
+\newaliascnt{proposition}{theorem}
+\newtheorem{proposition}[proposition]{Proposition}
+\aliascntresetthe{proposition}
+\crefname{proposition}{Proposition}{Propositions}
+\newaliascnt{lemma}{theorem}
+\newtheorem{lemma}[lemma]{Lemma}
+\aliascntresetthe{lemma}
+\crefname{lemma}{Lemma}{Lemmas}
+\newaliascnt{corollary}{theorem}
+\newtheorem{corollary}[corollary]{Corollary}
+\aliascntresetthe{corollary}
+\crefname{corollary}{Corollary}{Corollaries}
+\newaliascnt{claim}{theorem}
+\newtheorem{claim}[claim]{Claim}
+\aliascntresetthe{claim}
+\crefname{claim}{Claim}{Claims}
+\newaliascnt{statement}{theorem}
+\newtheorem{statement}[statement]{Statement}
+\aliascntresetthe{statement}
+\crefname{statement}{Statement}{Statements}
+\theoremstyle{definition}
+\newaliascnt{definition}{theorem}
+\newtheorem{definition}[definition]{Definition}
+\aliascntresetthe{definition}
+\crefname{definition}{Definition}{Definitions}
+\newaliascnt{remark}{theorem}
+\newtheorem{remark}[remark]{Remark}
+\aliascntresetthe{remark}
+\crefname{remark}{Remark}{Remarks}
+\newaliascnt{example}{theorem}
+\newtheorem{example}[example]{Example}
+\aliascntresetthe{example}
+\crefname{example}{Example}{Examples}
+\newaliascnt{problem}{theorem}
+\newtheorem{problem}[problem]{Open problem}
+\aliascntresetthe{problem}
+\crefname{problem}{Open problem}{Open problems}
+\newaliascnt{question}{theorem}
+\newtheorem{question}[question]{Question}
+\aliascntresetthe{question}
+\crefname{question}{Question}{Questions}
+\newaliascnt{auditrecord}{theorem}
+\newtheorem{auditrecord}[auditrecord]{Verification record}
+\aliascntresetthe{auditrecord}
+\crefname{auditrecord}{Verification record}{Verification records}
+\newaliascnt{test}{theorem}
+\newtheorem{test}[test]{Verification}
+\aliascntresetthe{test}
+\crefname{test}{Verification}{Verifications}
+\newaliascnt{conjecture}{theorem}
+\newtheorem{conjecture}[conjecture]{Conjecture}
+\aliascntresetthe{conjecture}
+\crefname{conjecture}{Conjecture}{Conjectures}
+\newcommand{\C}{\mathbb C}\newcommand{\R}{\mathbb R}\newcommand{\Z}{\mathbb Z}\newcommand{\Q}{\mathbb Q}\newcommand{\N}{\mathbb N}\newcommand{\F}{\mathbb F}
+\newcommand{\CC}{\mathbb C}\newcommand{\RR}{\mathbb R}\newcommand{\ZZ}{\mathbb Z}\newcommand{\QQ}{\mathbb Q}\newcommand{\NN}{\mathbb N}
+\newcommand{\PP}{\mathbb P}\newcommand{\Pp}{\mathbb P}\newcommand{\Pone}{\mathbb P^1}\newcommand{\HH}{\mathbb H}
+\newcommand{\RP}{\mathbb{RP}}\newcommand{\CP}{\mathbb{CP}}
+\newcommand{\OO}{\mathcal O}\newcommand{\cO}{\mathcal O}\newcommand{\cM}{\mathcal M}\newcommand{\cF}{\mathcal F}
+\newcommand{\h}{\mathfrak h}\newcommand{\hz}{\mathfrak h_z}\newcommand{\Acon}{\mathfrak A}\newcommand{\wt}[1]{\widehat{#1}}
+\newcommand{\red}{\mathrm{red}}\newcommand{\tor}{\mathrm{tor}}\newcommand{\dP}{\mathrm{dP}}
+\newcommand{\gh}{\widehat\gamma}\newcommand{\uh}{\widehat u}\newcommand{\wh}{\widehat w}\newcommand{\dhat}{\widehat\delta}\renewcommand{\dh}{\widehat\delta}
+\newcommand{\dd}{\mathrm d}\newcommand{\ii}{\mathrm i}\newcommand{\eps}{\varepsilon}\newcommand{\partt}{\mathrm{part}}\newcommand{\Bcirc}{B^\circ}\newcommand{\ddbar}{\partial\bar\partial}
+\DeclareMathOperator{\Pic}{Pic}\DeclareMathOperator{\Alb}{Alb}\DeclareMathOperator{\Aut}{Aut}\DeclareMathOperator{\NS}{NS}
+\DeclareMathOperator{\Hom}{Hom}\DeclareMathOperator{\End}{End}\DeclareMathOperator{\Ext}{Ext}\DeclareMathOperator{\Tor}{Tor}
+\DeclareMathOperator{\Spec}{Spec}\DeclareMathOperator{\Proj}{Proj}\DeclareMathOperator{\Sym}{Sym}\DeclareMathOperator{\Diff}{Diff}
+\DeclareMathOperator{\GL}{GL}\DeclareMathOperator{\SL}{SL}\DeclareMathOperator{\PSL}{PSL}\DeclareMathOperator{\Sp}{Sp}
+\DeclareMathOperator{\im}{im}\DeclareMathOperator{\coker}{coker}\DeclareMathOperator{\rank}{rank}\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\ord}{ord}\DeclareMathOperator{\vol}{vol}\DeclareMathOperator{\pr}{pr}\DeclareMathOperator{\id}{id}
+\DeclareMathOperator{\divisor}{div}\DeclareMathOperator{\Tr}{Tr}\DeclareMathOperator{\Nm}{Nm}\DeclareMathOperator{\Sha}{Sha}
+\DeclareMathOperator{\Imn}{Im}\DeclareMathOperator{\Ren}{Re}\DeclareMathOperator{\trdeg}{tr.deg}
+\newcommand{\Uses}[1]{\par\smallskip\noindent\textit{Uses:} #1.\par\smallskip}
+\newcommand{\Verified}{}\newcommand{\AuthorSelfCheck}{}\newcommand{\NeedsCheck}{}\newcommand{\Open}{\textbf{Open.}\ }
+
+\newcommand{\RungZero}[1]{\par\noindent\textbf{Result and mechanism.} #1\par\smallskip}
+\newcommand{\RungOne}{\par\Needspace{6\baselineskip}\noindent\textbf{Proof at the first rung.}\par\nobreak\smallskip}
+\newaliascnt{cited}{theorem}
+\newtheorem{cited}[cited]{Cited result}
+\aliascntresetthe{cited}
+\crefname{cited}{Cited result}{Cited results}
+\newaliascnt{refuted}{theorem}
+\newtheorem{refuted}[refuted]{Correction}
+\aliascntresetthe{refuted}
+\crefname{refuted}{Correction}{Corrections}
+\newaliascnt{computed}{theorem}
+\newtheorem{computed}[computed]{Computation}
+\aliascntresetthe{computed}
+\crefname{computed}{Computation}{Computations}
+\newaliascnt{openq}{theorem}
+\newtheorem{openq}[openq]{Open question}
+\aliascntresetthe{openq}
+\crefname{openq}{Open question}{Open questions}
+
+\providecommand{\rk}{\operatorname{rk}}
+\providecommand{\Ann}{\operatorname{Ann}}
+\providecommand{\Log}{\operatorname{Log}}
+\providecommand{\vir}{\mathrm{vir}}
+
+\usepackage{etoolbox}
+\hypersetup{bookmarksnumbered=true,bookmarksdepth=2}
+\setcounter{tocdepth}{2}
+\makeatletter\renewcommand{\@pnumwidth}{2.5em}\renewcommand{\@tocrmarg}{3.5em}\renewcommand*{\l@subsection}{\@dottedtocline{2}{1.5em}{3.5em}}\makeatother
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\crefname{maintheorem}{Theorem}{Theorems}
+\newcommand{\SsixPublishRecords}{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iv}
+\newcommand{\SsixRepositoryCommit}{49c514675670f2b67f81876b9e40985bea45a402}
+\newcommand{\StatementRecord}[4]{{\normalfont\scriptsize tag #3}\par}
+\newcommand{\ExternalPaperRef}[3]{#1#2 (Paper~#3)}
+\newcommand{\CompendiumRef}[2]{\SeriesRef{#2}}
+\newcommand{\SeriesRefText}[1]{\ifcsname SRef@#1\endcsname\csname SRef@#1\endcsname\else\textbf{UNRESOLVED}\fi}
+\newcommand{\SeriesRef}[1]{\ifmmode\text{\SeriesRefText{#1}}\else\SeriesRefText{#1}\fi}
+
+\newcommand{\CurrentPaper}{IV}
+\expandafter\def\csname SRef@I:cusp-zero-equation\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.25.2}}
+\expandafter\def\csname SRef@characteristic-calculation-and-the-scope-of-the-result\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.19.5}}
+\expandafter\def\csname SRef@fam:section:E.1\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.20.1}}
+\expandafter\def\csname SRef@fam:src:A.3.1\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.7.5}}
+\expandafter\def\csname SRef@fam:src:B.2.1\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.8.1}}
+\expandafter\def\csname SRef@fam:src:B.2.2\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.8.2}}
+\expandafter\def\csname SRef@fam:src:B.2.3\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.8.3}}
+\expandafter\def\csname SRef@fam:src:B.3.1\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.8.4}}
+\expandafter\def\csname SRef@fam:src:B.4.1\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.C.4}}
+\expandafter\def\csname SRef@fam:src:B.4.2\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.17.2}}
+\expandafter\def\csname SRef@fam:src:C.4.1\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.11.16}}
+\expandafter\def\csname SRef@fam:src:E.2.1\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.20.9}}
+\expandafter\def\csname SRef@fam:src:E.2.2\endcsname{\hyperref[fam:src:E.2.2]{IV.\ref*{fam:src:E.2.2}}}
+\expandafter\def\csname SRef@famIII:eq:E10\endcsname{\hyperref[famIII:eq:E10]{IV.\ref*{famIII:eq:E10}}}
+\expandafter\def\csname SRef@ii:LR:covering\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-ii}{II.39.1}}
+\expandafter\def\csname SRef@iv:correction:P3F.25\endcsname{\hyperref[iv:correction:P3F.25]{IV.\ref*{iv:correction:P3F.25}}}
+\expandafter\def\csname SRef@iv:correction:P3F.53\endcsname{\hyperref[iv:correction:P3F.53]{IV.\ref*{iv:correction:P3F.53}}}
+\expandafter\def\csname SRef@iv:correction:P3K.10\endcsname{\hyperref[iv:correction:P3K.10]{IV.\ref*{iv:correction:P3K.10}}}
+\expandafter\def\csname SRef@iv:correction:P3K.17\endcsname{\hyperref[iv:correction:P3K.17]{IV.\ref*{iv:correction:P3K.17}}}
+\expandafter\def\csname SRef@iv:correction:P3K.22\endcsname{\hyperref[iv:correction:P3K.22]{IV.\ref*{iv:correction:P3K.22}}}
+\expandafter\def\csname SRef@iv:correction:P3K.23\endcsname{\hyperref[iv:correction:P3K.23]{IV.\ref*{iv:correction:P3K.23}}}
+\expandafter\def\csname SRef@iv:correction:P3K.24\endcsname{\hyperref[iv:correction:P3K.24]{IV.\ref*{iv:correction:P3K.24}}}
+\expandafter\def\csname SRef@iv:correction:P3K.27\endcsname{\hyperref[iv:correction:P3K.27]{IV.\ref*{iv:correction:P3K.27}}}
+\expandafter\def\csname SRef@iv:correction:P3K.29\endcsname{\hyperref[iv:correction:P3K.29]{IV.\ref*{iv:correction:P3K.29}}}
+\expandafter\def\csname SRef@iv:correction:P3K.30\endcsname{\hyperref[iv:correction:P3K.30]{IV.\ref*{iv:correction:P3K.30}}}
+\expandafter\def\csname SRef@iv:correction:P3K.31\endcsname{\hyperref[iv:correction:P3K.31]{IV.\ref*{iv:correction:P3K.31}}}
+\expandafter\def\csname SRef@iv:correction:P3K.32\endcsname{\hyperref[iv:correction:P3K.32]{IV.\ref*{iv:correction:P3K.32}}}
+\expandafter\def\csname SRef@iv:correction:P3K.34\endcsname{\hyperref[iv:correction:P3K.34]{IV.\ref*{iv:correction:P3K.34}}}
+\expandafter\def\csname SRef@iv:correction:P3K.35\endcsname{\hyperref[iv:correction:P3K.35]{IV.\ref*{iv:correction:P3K.35}}}
+\expandafter\def\csname SRef@iv:correction:P3K.36\endcsname{\hyperref[iv:correction:P3K.36]{IV.\ref*{iv:correction:P3K.36}}}
+\expandafter\def\csname SRef@iv:correction:P3K.37\endcsname{\hyperref[iv:correction:P3K.37]{IV.\ref*{iv:correction:P3K.37}}}
+\expandafter\def\csname SRef@iv:correction:P3K.40\endcsname{\hyperref[iv:correction:P3K.40]{IV.\ref*{iv:correction:P3K.40}}}
+\expandafter\def\csname SRef@iv:correction:P3K.41\endcsname{\hyperref[iv:correction:P3K.41]{IV.\ref*{iv:correction:P3K.41}}}
+\expandafter\def\csname SRef@iv:correction:P3K.44\endcsname{\hyperref[iv:correction:P3K.44]{IV.\ref*{iv:correction:P3K.44}}}
+\expandafter\def\csname SRef@iv:correction:P3K.45\endcsname{\hyperref[iv:correction:P3K.45]{IV.\ref*{iv:correction:P3K.45}}}
+\expandafter\def\csname SRef@iv:correction:P3K.46\endcsname{\hyperref[iv:correction:P3K.46]{IV.\ref*{iv:correction:P3K.46}}}
+\expandafter\def\csname SRef@iv:correction:P3K.50\endcsname{\hyperref[iv:correction:P3K.50]{IV.\ref*{iv:correction:P3K.50}}}
+\expandafter\def\csname SRef@iv:correction:P3K.52\endcsname{\hyperref[iv:correction:P3K.52]{IV.\ref*{iv:correction:P3K.52}}}
+\expandafter\def\csname SRef@iv:correction:P3K.57\endcsname{\hyperref[iv:correction:P3K.57]{IV.\ref*{iv:correction:P3K.57}}}
+\expandafter\def\csname SRef@iv:correction:P3K.58\endcsname{\hyperref[iv:correction:P3K.58]{IV.\ref*{iv:correction:P3K.58}}}
+\expandafter\def\csname SRef@iv:correction:P3K.59\endcsname{\hyperref[iv:correction:P3K.59]{IV.\ref*{iv:correction:P3K.59}}}
+\expandafter\def\csname SRef@iv:correction:P3K.6\endcsname{\hyperref[iv:correction:P3K.6]{IV.\ref*{iv:correction:P3K.6}}}
+\expandafter\def\csname SRef@iv:correction:P3K.60\endcsname{\hyperref[iv:correction:P3K.60]{IV.\ref*{iv:correction:P3K.60}}}
+\expandafter\def\csname SRef@iv:i3_all_reduced_caps\endcsname{\hyperref[iv:i3_all_reduced_caps]{IV.\ref*{iv:i3_all_reduced_caps}}}
+\expandafter\def\csname SRef@iv:rank_two_specialization\endcsname{\hyperref[iv:rank_two_specialization]{IV.\ref*{iv:rank_two_specialization}}}
+\expandafter\def\csname SRef@maps:eq:B.6.10\endcsname{\hyperref[maps:eq:B.6.10]{IV.\ref*{maps:eq:B.6.10}}}
+\expandafter\def\csname SRef@maps:eq:B.6.12\endcsname{\hyperref[maps:eq:B.6.12]{IV.\ref*{maps:eq:B.6.12}}}
+\expandafter\def\csname SRef@maps:eq:B.6.14\endcsname{\hyperref[maps:eq:B.6.14]{IV.\ref*{maps:eq:B.6.14}}}
+\expandafter\def\csname SRef@maps:eq:B.6.16\endcsname{\hyperref[maps:eq:B.6.16]{IV.\ref*{maps:eq:B.6.16}}}
+\expandafter\def\csname SRef@maps:eq:B.6.2\endcsname{\hyperref[maps:eq:B.6.2]{IV.\ref*{maps:eq:B.6.2}}}
+\expandafter\def\csname SRef@maps:eq:B.6.23\endcsname{\hyperref[maps:eq:B.6.23]{IV.\ref*{maps:eq:B.6.23}}}
+\expandafter\def\csname SRef@maps:eq:B.6.28\endcsname{\hyperref[maps:eq:B.6.28]{IV.\ref*{maps:eq:B.6.28}}}
+\expandafter\def\csname SRef@maps:eq:B.6.29\endcsname{\hyperref[maps:eq:B.6.29]{IV.\ref*{maps:eq:B.6.29}}}
+\expandafter\def\csname SRef@maps:eq:B.6.3\endcsname{\hyperref[maps:eq:B.6.3]{IV.\ref*{maps:eq:B.6.3}}}
+\expandafter\def\csname SRef@maps:eq:B.6.30\endcsname{\hyperref[maps:eq:B.6.30]{IV.\ref*{maps:eq:B.6.30}}}
+\expandafter\def\csname SRef@maps:eq:B.6.31\endcsname{\hyperref[maps:eq:B.6.31]{IV.\ref*{maps:eq:B.6.31}}}
+\expandafter\def\csname SRef@maps:eq:B.6.44\endcsname{\hyperref[maps:eq:B.6.44]{IV.\ref*{maps:eq:B.6.44}}}
+\expandafter\def\csname SRef@maps:eq:B.6.5\endcsname{\hyperref[maps:eq:B.6.5]{IV.\ref*{maps:eq:B.6.5}}}
+\expandafter\def\csname SRef@maps:eq:B.6.6\endcsname{\hyperref[maps:eq:B.6.6]{IV.\ref*{maps:eq:B.6.6}}}
+\expandafter\def\csname SRef@maps:eq:B.6.7\endcsname{\hyperref[maps:eq:B.6.7]{IV.\ref*{maps:eq:B.6.7}}}
+\expandafter\def\csname SRef@maps:eq:B.6.8\endcsname{\hyperref[maps:eq:B.6.8]{IV.\ref*{maps:eq:B.6.8}}}
+\expandafter\def\csname SRef@maps:eq:B.6.9\endcsname{\hyperref[maps:eq:B.6.9]{IV.\ref*{maps:eq:B.6.9}}}
+\expandafter\def\csname SRef@maps:eq:B.P2\endcsname{\hyperref[maps:eq:B.P2]{IV.\ref*{maps:eq:B.P2}}}
+\expandafter\def\csname SRef@maps:eq:B.P3\endcsname{\hyperref[maps:eq:B.P3]{IV.\ref*{maps:eq:B.P3}}}
+\expandafter\def\csname SRef@maps:eq:B.Q3\endcsname{\hyperref[maps:eq:B.Q3]{IV.\ref*{maps:eq:B.Q3}}}
+\expandafter\def\csname SRef@maps:eq:B.Q4\endcsname{\hyperref[maps:eq:B.Q4]{IV.\ref*{maps:eq:B.Q4}}}
+\expandafter\def\csname SRef@maps:eq:B.Q6\endcsname{\hyperref[maps:eq:B.Q6]{IV.\ref*{maps:eq:B.Q6}}}
+\expandafter\def\csname SRef@maps:eq:B.Q7\endcsname{\hyperref[maps:eq:B.Q7]{IV.\ref*{maps:eq:B.Q7}}}
+\expandafter\def\csname SRef@maps:eq:B.Q8\endcsname{\hyperref[maps:eq:B.Q8]{IV.\ref*{maps:eq:B.Q8}}}
+\expandafter\def\csname SRef@maps:eq:B.Q9\endcsname{\hyperref[maps:eq:B.Q9]{IV.\ref*{maps:eq:B.Q9}}}
+\expandafter\def\csname SRef@maps:eq:B.T1\endcsname{\hyperref[maps:eq:B.T1]{IV.\ref*{maps:eq:B.T1}}}
+\expandafter\def\csname SRef@maps:src:B.6.1\endcsname{\hyperref[maps:src:B.6.1]{IV.\ref*{maps:src:B.6.1}}}
+\expandafter\def\csname SRef@maps:src:B.6.10\endcsname{\hyperref[maps:src:B.6.10]{IV.\ref*{maps:src:B.6.10}}}
+\expandafter\def\csname SRef@maps:src:B.6.11\endcsname{\hyperref[maps:src:B.6.11]{IV.\ref*{maps:src:B.6.11}}}
+\expandafter\def\csname SRef@maps:src:B.6.12\endcsname{\hyperref[maps:src:B.6.12]{IV.\ref*{maps:src:B.6.12}}}
+\expandafter\def\csname SRef@maps:src:B.6.13\endcsname{\hyperref[maps:src:B.6.13]{IV.\ref*{maps:src:B.6.13}}}
+\expandafter\def\csname SRef@maps:src:B.6.14\endcsname{\hyperref[maps:src:B.6.14]{IV.\ref*{maps:src:B.6.14}}}
+\expandafter\def\csname SRef@maps:src:B.6.15\endcsname{\hyperref[maps:src:B.6.15]{IV.\ref*{maps:src:B.6.15}}}
+\expandafter\def\csname SRef@maps:src:B.6.16\endcsname{\hyperref[maps:src:B.6.16]{IV.\ref*{maps:src:B.6.16}}}
+\expandafter\def\csname SRef@maps:src:B.6.17\endcsname{\hyperref[maps:src:B.6.17]{IV.\ref*{maps:src:B.6.17}}}
+\expandafter\def\csname SRef@maps:src:B.6.19\endcsname{\hyperref[maps:src:B.6.19]{IV.\ref*{maps:src:B.6.19}}}
+\expandafter\def\csname SRef@maps:src:B.6.20\endcsname{\hyperref[maps:src:B.6.20]{IV.\ref*{maps:src:B.6.20}}}
+\expandafter\def\csname SRef@maps:src:B.6.21\endcsname{\hyperref[maps:src:B.6.21]{IV.\ref*{maps:src:B.6.21}}}
+\expandafter\def\csname SRef@maps:src:B.6.22\endcsname{\hyperref[maps:src:B.6.22]{IV.\ref*{maps:src:B.6.22}}}
+\expandafter\def\csname SRef@maps:src:B.6.23\endcsname{\hyperref[maps:src:B.6.23]{IV.\ref*{maps:src:B.6.23}}}
+\expandafter\def\csname SRef@maps:src:B.6.24\endcsname{\hyperref[maps:src:B.6.24]{IV.\ref*{maps:src:B.6.24}}}
+\expandafter\def\csname SRef@maps:src:B.6.25\endcsname{\hyperref[maps:src:B.6.25]{IV.\ref*{maps:src:B.6.25}}}
+\expandafter\def\csname SRef@maps:src:B.6.3\endcsname{\hyperref[maps:src:B.6.3]{IV.\ref*{maps:src:B.6.3}}}
+\expandafter\def\csname SRef@maps:src:B.6.4\endcsname{\hyperref[maps:src:B.6.4]{IV.\ref*{maps:src:B.6.4}}}
+\expandafter\def\csname SRef@maps:src:B.6.5\endcsname{\hyperref[maps:src:B.6.5]{IV.\ref*{maps:src:B.6.5}}}
+\expandafter\def\csname SRef@maps:src:B.6.7\endcsname{\hyperref[maps:src:B.6.7]{IV.\ref*{maps:src:B.6.7}}}
+\expandafter\def\csname SRef@maps:src:B.6.8\endcsname{\hyperref[maps:src:B.6.8]{IV.\ref*{maps:src:B.6.8}}}
+\expandafter\def\csname SRef@maps:src:D.2.14\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.8.6}}
+\expandafter\def\csname SRef@maps:src:D.3.2\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.20.2}}
+\expandafter\def\csname SRef@night:P1.11\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-v}{V.2.6}}
+\expandafter\def\csname SRef@night:P2.1\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.18.1}}
+\expandafter\def\csname SRef@night:P2.2\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.18.2}}
+\expandafter\def\csname SRef@night:P2.3\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.18.2}}
+\expandafter\def\csname SRef@night:P3F.1\endcsname{\hyperref[night:P3F.1]{IV.\ref*{night:P3F.1}}}
+\expandafter\def\csname SRef@night:P3F.10\endcsname{\hyperref[night:P3F.10]{IV.\ref*{night:P3F.10}}}
+\expandafter\def\csname SRef@night:P3F.11\endcsname{\hyperref[night:P3F.11]{IV.\ref*{night:P3F.11}}}
+\expandafter\def\csname SRef@night:P3F.12\endcsname{\hyperref[night:P3F.12]{IV.\ref*{night:P3F.12}}}
+\expandafter\def\csname SRef@night:P3F.13\endcsname{\hyperref[night:P3F.13]{IV.\ref*{night:P3F.13}}}
+\expandafter\def\csname SRef@night:P3F.15\endcsname{\hyperref[night:P3F.15]{IV.\ref*{night:P3F.15}}}
+\expandafter\def\csname SRef@night:P3F.16\endcsname{\hyperref[night:P3F.16]{IV.\ref*{night:P3F.16}}}
+\expandafter\def\csname SRef@night:P3F.17\endcsname{\hyperref[night:P3F.17]{IV.\ref*{night:P3F.17}}}
+\expandafter\def\csname SRef@night:P3F.2\endcsname{\hyperref[night:P3F.2]{IV.\ref*{night:P3F.2}}}
+\expandafter\def\csname SRef@night:P3F.21\endcsname{\hyperref[night:P3F.21]{IV.\ref*{night:P3F.21}}}
+\expandafter\def\csname SRef@night:P3F.22\endcsname{\hyperref[night:P3F.22]{IV.\ref*{night:P3F.22}}}
+\expandafter\def\csname SRef@night:P3F.23\endcsname{\hyperref[night:P3F.23]{IV.\ref*{night:P3F.23}}}
+\expandafter\def\csname SRef@night:P3F.24\endcsname{\hyperref[night:P3F.24]{IV.\ref*{night:P3F.24}}}
+\expandafter\def\csname SRef@night:P3F.25\endcsname{\hyperref[night:P3F.25]{IV.\ref*{night:P3F.25}}}
+\expandafter\def\csname SRef@night:P3F.26\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.19.1}}
+\expandafter\def\csname SRef@night:P3F.27\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.19.2}}
+\expandafter\def\csname SRef@night:P3F.28\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.19.3}}
+\expandafter\def\csname SRef@night:P3F.29\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.19.5}}
+\expandafter\def\csname SRef@night:P3F.3\endcsname{\hyperref[night:P3F.3]{IV.\ref*{night:P3F.3}}}
+\expandafter\def\csname SRef@night:P3F.31\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.19.6}}
+\expandafter\def\csname SRef@night:P3F.32\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.19.7}}
+\expandafter\def\csname SRef@night:P3F.33\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.19.8}}
+\expandafter\def\csname SRef@night:P3F.34\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.19.9}}
+\expandafter\def\csname SRef@night:P3F.35\endcsname{\hyperref[night:P3F.35]{IV.\ref*{night:P3F.35}}}
+\expandafter\def\csname SRef@night:P3F.36\endcsname{\hyperref[night:P3F.36]{IV.\ref*{night:P3F.36}}}
+\expandafter\def\csname SRef@night:P3F.37\endcsname{\hyperref[night:P3F.37]{IV.\ref*{night:P3F.37}}}
+\expandafter\def\csname SRef@night:P3F.38\endcsname{\hyperref[night:P3F.38]{IV.\ref*{night:P3F.38}}}
+\expandafter\def\csname SRef@night:P3F.39\endcsname{\hyperref[night:P3F.39]{IV.\ref*{night:P3F.39}}}
+\expandafter\def\csname SRef@night:P3F.4\endcsname{\hyperref[night:P3F.4]{IV.\ref*{night:P3F.4}}}
+\expandafter\def\csname SRef@night:P3F.40\endcsname{\hyperref[night:P3F.40]{IV.\ref*{night:P3F.40}}}
+\expandafter\def\csname SRef@night:P3F.41\endcsname{\hyperref[night:P3F.41]{IV.\ref*{night:P3F.41}}}
+\expandafter\def\csname SRef@night:P3F.42\endcsname{\hyperref[night:P3F.42]{IV.\ref*{night:P3F.42}}}
+\expandafter\def\csname SRef@night:P3F.43\endcsname{\hyperref[night:P3F.43]{IV.\ref*{night:P3F.43}}}
+\expandafter\def\csname SRef@night:P3F.44\endcsname{\hyperref[night:P3F.44]{IV.\ref*{night:P3F.44}}}
+\expandafter\def\csname SRef@night:P3F.45\endcsname{\hyperref[night:P3F.45]{IV.\ref*{night:P3F.45}}}
+\expandafter\def\csname SRef@night:P3F.46\endcsname{\hyperref[night:P3F.46]{IV.\ref*{night:P3F.46}}}
+\expandafter\def\csname SRef@night:P3F.47\endcsname{\hyperref[night:P3F.47]{IV.\ref*{night:P3F.47}}}
+\expandafter\def\csname SRef@night:P3F.48\endcsname{\hyperref[night:P3F.48]{IV.\ref*{night:P3F.48}}}
+\expandafter\def\csname SRef@night:P3F.49\endcsname{\hyperref[night:P3F.49]{IV.\ref*{night:P3F.49}}}
+\expandafter\def\csname SRef@night:P3F.5\endcsname{\hyperref[night:P3F.5]{IV.\ref*{night:P3F.5}}}
+\expandafter\def\csname SRef@night:P3F.50\endcsname{\hyperref[night:P3F.50]{IV.\ref*{night:P3F.50}}}
+\expandafter\def\csname SRef@night:P3F.51\endcsname{\hyperref[night:P3F.51]{IV.\ref*{night:P3F.51}}}
+\expandafter\def\csname SRef@night:P3F.52\endcsname{\hyperref[night:P3F.52]{IV.\ref*{night:P3F.52}}}
+\expandafter\def\csname SRef@night:P3F.53\endcsname{\hyperref[night:P3F.53]{IV.\ref*{night:P3F.53}}}
+\expandafter\def\csname SRef@night:P3F.54\endcsname{\hyperref[night:P3F.54]{IV.\ref*{night:P3F.54}}}
+\expandafter\def\csname SRef@night:P3F.55\endcsname{\hyperref[night:P3F.55]{IV.\ref*{night:P3F.55}}}
+\expandafter\def\csname SRef@night:P3F.56\endcsname{\hyperref[night:P3F.56]{IV.\ref*{night:P3F.56}}}
+\expandafter\def\csname SRef@night:P3F.6\endcsname{\hyperref[night:P3F.6]{IV.\ref*{night:P3F.6}}}
+\expandafter\def\csname SRef@night:P3F.7\endcsname{\hyperref[night:P3F.7]{IV.\ref*{night:P3F.7}}}
+\expandafter\def\csname SRef@night:P3F.8\endcsname{\hyperref[night:P3F.8]{IV.\ref*{night:P3F.8}}}
+\expandafter\def\csname SRef@night:P3F.9\endcsname{\hyperref[night:P3F.9]{IV.\ref*{night:P3F.9}}}
+\expandafter\def\csname SRef@night:P3K.1\endcsname{\hyperref[night:P3K.1]{IV.\ref*{night:P3K.1}}}
+\expandafter\def\csname SRef@night:P3K.10\endcsname{\hyperref[night:P3K.10]{IV.\ref*{night:P3K.10}}}
+\expandafter\def\csname SRef@night:P3K.100\endcsname{\hyperref[night:P3K.100]{IV.\ref*{night:P3K.100}}}
+\expandafter\def\csname SRef@night:P3K.101\endcsname{\hyperref[night:P3K.101]{IV.\ref*{night:P3K.101}}}
+\expandafter\def\csname SRef@night:P3K.102\endcsname{\hyperref[night:P3K.102]{IV.\ref*{night:P3K.102}}}
+\expandafter\def\csname SRef@night:P3K.103\endcsname{\hyperref[night:P3K.103]{IV.\ref*{night:P3K.103}}}
+\expandafter\def\csname SRef@night:P3K.104\endcsname{\hyperref[night:P3K.104]{IV.\ref*{night:P3K.104}}}
+\expandafter\def\csname SRef@night:P3K.105\endcsname{\hyperref[night:P3K.105]{IV.\ref*{night:P3K.105}}}
+\expandafter\def\csname SRef@night:P3K.106\endcsname{\hyperref[night:P3K.106]{IV.\ref*{night:P3K.106}}}
+\expandafter\def\csname SRef@night:P3K.107\endcsname{\hyperref[night:P3K.107]{IV.\ref*{night:P3K.107}}}
+\expandafter\def\csname SRef@night:P3K.108\endcsname{\hyperref[night:P3K.108]{IV.\ref*{night:P3K.108}}}
+\expandafter\def\csname SRef@night:P3K.109\endcsname{\hyperref[night:P3K.109]{IV.\ref*{night:P3K.109}}}
+\expandafter\def\csname SRef@night:P3K.11\endcsname{\hyperref[night:P3K.11]{IV.\ref*{night:P3K.11}}}
+\expandafter\def\csname SRef@night:P3K.110\endcsname{\hyperref[night:P3K.110]{IV.\ref*{night:P3K.110}}}
+\expandafter\def\csname SRef@night:P3K.111\endcsname{\hyperref[night:P3K.111]{IV.\ref*{night:P3K.111}}}
+\expandafter\def\csname SRef@night:P3K.112\endcsname{\hyperref[night:P3K.112]{IV.\ref*{night:P3K.112}}}
+\expandafter\def\csname SRef@night:P3K.113\endcsname{\hyperref[night:P3K.113]{IV.\ref*{night:P3K.113}}}
+\expandafter\def\csname SRef@night:P3K.114\endcsname{\hyperref[night:P3K.114]{IV.\ref*{night:P3K.114}}}
+\expandafter\def\csname SRef@night:P3K.115\endcsname{\hyperref[night:P3K.115]{IV.\ref*{night:P3K.115}}}
+\expandafter\def\csname SRef@night:P3K.116\endcsname{\hyperref[night:P3K.116]{IV.\ref*{night:P3K.116}}}
+\expandafter\def\csname SRef@night:P3K.117\endcsname{\hyperref[night:P3K.117]{IV.\ref*{night:P3K.117}}}
+\expandafter\def\csname SRef@night:P3K.118\endcsname{\hyperref[night:P3K.118]{IV.\ref*{night:P3K.118}}}
+\expandafter\def\csname SRef@night:P3K.119\endcsname{\hyperref[night:P3K.119]{IV.\ref*{night:P3K.119}}}
+\expandafter\def\csname SRef@night:P3K.12\endcsname{\hyperref[night:P3K.12]{IV.\ref*{night:P3K.12}}}
+\expandafter\def\csname SRef@night:P3K.13\endcsname{\hyperref[night:P3K.13]{IV.\ref*{night:P3K.13}}}
+\expandafter\def\csname SRef@night:P3K.14\endcsname{\hyperref[night:P3K.14]{IV.\ref*{night:P3K.14}}}
+\expandafter\def\csname SRef@night:P3K.15\endcsname{\hyperref[night:P3K.15]{IV.\ref*{night:P3K.15}}}
+\expandafter\def\csname SRef@night:P3K.16\endcsname{\hyperref[night:P3K.16]{IV.\ref*{night:P3K.16}}}
+\expandafter\def\csname SRef@night:P3K.17\endcsname{\hyperref[night:P3K.17]{IV.\ref*{night:P3K.17}}}
+\expandafter\def\csname SRef@night:P3K.18\endcsname{\hyperref[night:P3K.18]{IV.\ref*{night:P3K.18}}}
+\expandafter\def\csname SRef@night:P3K.19\endcsname{\hyperref[night:P3K.19]{IV.\ref*{night:P3K.19}}}
+\expandafter\def\csname SRef@night:P3K.20\endcsname{\hyperref[night:P3K.20]{IV.\ref*{night:P3K.20}}}
+\expandafter\def\csname SRef@night:P3K.21\endcsname{\hyperref[night:P3K.21]{IV.\ref*{night:P3K.21}}}
+\expandafter\def\csname SRef@night:P3K.22\endcsname{\hyperref[night:P3K.22]{IV.\ref*{night:P3K.22}}}
+\expandafter\def\csname SRef@night:P3K.23\endcsname{\hyperref[night:P3K.23]{IV.\ref*{night:P3K.23}}}
+\expandafter\def\csname SRef@night:P3K.24\endcsname{\hyperref[night:P3K.24]{IV.\ref*{night:P3K.24}}}
+\expandafter\def\csname SRef@night:P3K.25\endcsname{\hyperref[night:P3K.25]{IV.\ref*{night:P3K.25}}}
+\expandafter\def\csname SRef@night:P3K.26\endcsname{\hyperref[night:P3K.26]{IV.\ref*{night:P3K.26}}}
+\expandafter\def\csname SRef@night:P3K.27\endcsname{\hyperref[night:P3K.27]{IV.\ref*{night:P3K.27}}}
+\expandafter\def\csname SRef@night:P3K.28\endcsname{\hyperref[night:P3K.28]{IV.\ref*{night:P3K.28}}}
+\expandafter\def\csname SRef@night:P3K.29\endcsname{\hyperref[night:P3K.29]{IV.\ref*{night:P3K.29}}}
+\expandafter\def\csname SRef@night:P3K.30\endcsname{\hyperref[night:P3K.30]{IV.\ref*{night:P3K.30}}}
+\expandafter\def\csname SRef@night:P3K.31\endcsname{\hyperref[night:P3K.31]{IV.\ref*{night:P3K.31}}}
+\expandafter\def\csname SRef@night:P3K.32\endcsname{\hyperref[night:P3K.32]{IV.\ref*{night:P3K.32}}}
+\expandafter\def\csname SRef@night:P3K.33\endcsname{\hyperref[night:P3K.33]{IV.\ref*{night:P3K.33}}}
+\expandafter\def\csname SRef@night:P3K.34\endcsname{\hyperref[night:P3K.34]{IV.\ref*{night:P3K.34}}}
+\expandafter\def\csname SRef@night:P3K.35\endcsname{\hyperref[night:P3K.35]{IV.\ref*{night:P3K.35}}}
+\expandafter\def\csname SRef@night:P3K.36\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-ii}{II.39.2}}
+\expandafter\def\csname SRef@night:P3K.37\endcsname{\hyperref[night:P3K.37]{IV.\ref*{night:P3K.37}}}
+\expandafter\def\csname SRef@night:P3K.40\endcsname{\hyperref[night:P3K.40]{IV.\ref*{night:P3K.40}}}
+\expandafter\def\csname SRef@night:P3K.41\endcsname{\hyperref[night:P3K.41]{IV.\ref*{night:P3K.41}}}
+\expandafter\def\csname SRef@night:P3K.42\endcsname{\hyperref[night:P3K.42]{IV.\ref*{night:P3K.42}}}
+\expandafter\def\csname SRef@night:P3K.43\endcsname{\hyperref[night:P3K.43]{IV.\ref*{night:P3K.43}}}
+\expandafter\def\csname SRef@night:P3K.44\endcsname{\hyperref[night:P3K.44]{IV.\ref*{night:P3K.44}}}
+\expandafter\def\csname SRef@night:P3K.45\endcsname{\hyperref[night:P3K.45]{IV.\ref*{night:P3K.45}}}
+\expandafter\def\csname SRef@night:P3K.46\endcsname{\hyperref[night:P3K.46]{IV.\ref*{night:P3K.46}}}
+\expandafter\def\csname SRef@night:P3K.47\endcsname{\hyperref[night:P3K.47]{IV.\ref*{night:P3K.47}}}
+\expandafter\def\csname SRef@night:P3K.48\endcsname{\hyperref[night:P3K.48]{IV.\ref*{night:P3K.48}}}
+\expandafter\def\csname SRef@night:P3K.49\endcsname{\hyperref[night:P3K.49]{IV.\ref*{night:P3K.49}}}
+\expandafter\def\csname SRef@night:P3K.5\endcsname{\hyperref[night:P3K.5]{IV.\ref*{night:P3K.5}}}
+\expandafter\def\csname SRef@night:P3K.50\endcsname{\hyperref[night:P3K.50]{IV.\ref*{night:P3K.50}}}
+\expandafter\def\csname SRef@night:P3K.51\endcsname{\hyperref[night:P3K.51]{IV.\ref*{night:P3K.51}}}
+\expandafter\def\csname SRef@night:P3K.52\endcsname{\hyperref[night:P3K.52]{IV.\ref*{night:P3K.52}}}
+\expandafter\def\csname SRef@night:P3K.53\endcsname{\hyperref[night:P3K.53]{IV.\ref*{night:P3K.53}}}
+\expandafter\def\csname SRef@night:P3K.54\endcsname{\hyperref[night:P3K.54]{IV.\ref*{night:P3K.54}}}
+\expandafter\def\csname SRef@night:P3K.55\endcsname{\hyperref[night:P3K.55]{IV.\ref*{night:P3K.55}}}
+\expandafter\def\csname SRef@night:P3K.56\endcsname{\hyperref[night:P3K.56]{IV.\ref*{night:P3K.56}}}
+\expandafter\def\csname SRef@night:P3K.57\endcsname{\hyperref[night:P3K.57]{IV.\ref*{night:P3K.57}}}
+\expandafter\def\csname SRef@night:P3K.58\endcsname{\hyperref[night:P3K.58]{IV.\ref*{night:P3K.58}}}
+\expandafter\def\csname SRef@night:P3K.59\endcsname{\hyperref[night:P3K.59]{IV.\ref*{night:P3K.59}}}
+\expandafter\def\csname SRef@night:P3K.6\endcsname{\hyperref[night:P3K.6]{IV.\ref*{night:P3K.6}}}
+\expandafter\def\csname SRef@night:P3K.60\endcsname{\hyperref[night:P3K.60]{IV.\ref*{night:P3K.60}}}
+\expandafter\def\csname SRef@night:P3K.61\endcsname{\hyperref[night:P3K.61]{IV.\ref*{night:P3K.61}}}
+\expandafter\def\csname SRef@night:P3K.62\endcsname{\hyperref[night:P3K.62]{IV.\ref*{night:P3K.62}}}
+\expandafter\def\csname SRef@night:P3K.63\endcsname{\hyperref[night:P3K.63]{IV.\ref*{night:P3K.63}}}
+\expandafter\def\csname SRef@night:P3K.64\endcsname{\hyperref[night:P3K.64]{IV.\ref*{night:P3K.64}}}
+\expandafter\def\csname SRef@night:P3K.65\endcsname{\hyperref[night:P3K.65]{IV.\ref*{night:P3K.65}}}
+\expandafter\def\csname SRef@night:P3K.66\endcsname{\hyperref[night:P3K.66]{IV.\ref*{night:P3K.66}}}
+\expandafter\def\csname SRef@night:P3K.67\endcsname{\hyperref[night:P3K.67]{IV.\ref*{night:P3K.67}}}
+\expandafter\def\csname SRef@night:P3K.68\endcsname{\hyperref[night:P3K.68]{IV.\ref*{night:P3K.68}}}
+\expandafter\def\csname SRef@night:P3K.69\endcsname{\hyperref[night:P3K.69]{IV.\ref*{night:P3K.69}}}
+\expandafter\def\csname SRef@night:P3K.7\endcsname{\hyperref[night:P3K.7]{IV.\ref*{night:P3K.7}}}
+\expandafter\def\csname SRef@night:P3K.70\endcsname{\hyperref[night:P3K.70]{IV.\ref*{night:P3K.70}}}
+\expandafter\def\csname SRef@night:P3K.71\endcsname{\hyperref[night:P3K.71]{IV.\ref*{night:P3K.71}}}
+\expandafter\def\csname SRef@night:P3K.72\endcsname{\hyperref[night:P3K.72]{IV.\ref*{night:P3K.72}}}
+\expandafter\def\csname SRef@night:P3K.73\endcsname{\hyperref[night:P3K.73]{IV.\ref*{night:P3K.73}}}
+\expandafter\def\csname SRef@night:P3K.74\endcsname{\hyperref[night:P3K.74]{IV.\ref*{night:P3K.74}}}
+\expandafter\def\csname SRef@night:P3K.76\endcsname{\hyperref[night:P3K.76]{IV.\ref*{night:P3K.76}}}
+\expandafter\def\csname SRef@night:P3K.77\endcsname{\hyperref[night:P3K.77]{IV.\ref*{night:P3K.77}}}
+\expandafter\def\csname SRef@night:P3K.78\endcsname{\hyperref[night:P3K.78]{IV.\ref*{night:P3K.78}}}
+\expandafter\def\csname SRef@night:P3K.79\endcsname{\hyperref[night:P3K.79]{IV.\ref*{night:P3K.79}}}
+\expandafter\def\csname SRef@night:P3K.8\endcsname{\hyperref[night:P3K.8]{IV.\ref*{night:P3K.8}}}
+\expandafter\def\csname SRef@night:P3K.80\endcsname{\hyperref[night:P3K.80]{IV.\ref*{night:P3K.80}}}
+\expandafter\def\csname SRef@night:P3K.81\endcsname{\hyperref[night:P3K.81]{IV.\ref*{night:P3K.81}}}
+\expandafter\def\csname SRef@night:P3K.82\endcsname{\hyperref[night:P3K.82]{IV.\ref*{night:P3K.82}}}
+\expandafter\def\csname SRef@night:P3K.83\endcsname{\hyperref[night:P3K.83]{IV.\ref*{night:P3K.83}}}
+\expandafter\def\csname SRef@night:P3K.84\endcsname{\hyperref[night:P3K.84]{IV.\ref*{night:P3K.84}}}
+\expandafter\def\csname SRef@night:P3K.85\endcsname{\hyperref[night:P3K.85]{IV.\ref*{night:P3K.85}}}
+\expandafter\def\csname SRef@night:P3K.86\endcsname{\hyperref[night:P3K.86]{IV.\ref*{night:P3K.86}}}
+\expandafter\def\csname SRef@night:P3K.87\endcsname{\hyperref[night:P3K.87]{IV.\ref*{night:P3K.87}}}
+\expandafter\def\csname SRef@night:P3K.88\endcsname{\hyperref[night:P3K.88]{IV.\ref*{night:P3K.88}}}
+\expandafter\def\csname SRef@night:P3K.89\endcsname{\hyperref[night:P3K.89]{IV.\ref*{night:P3K.89}}}
+\expandafter\def\csname SRef@night:P3K.9\endcsname{\hyperref[night:P3K.9]{IV.\ref*{night:P3K.9}}}
+\expandafter\def\csname SRef@night:P3K.90\endcsname{\hyperref[night:P3K.90]{IV.\ref*{night:P3K.90}}}
+\expandafter\def\csname SRef@night:P3K.91\endcsname{\hyperref[night:P3K.91]{IV.\ref*{night:P3K.91}}}
+\expandafter\def\csname SRef@night:P3K.92\endcsname{\hyperref[night:P3K.92]{IV.\ref*{night:P3K.92}}}
+\expandafter\def\csname SRef@night:P3K.93\endcsname{\hyperref[night:P3K.93]{IV.\ref*{night:P3K.93}}}
+\expandafter\def\csname SRef@night:P3K.94\endcsname{\hyperref[night:P3K.94]{IV.\ref*{night:P3K.94}}}
+\expandafter\def\csname SRef@night:P3K.95\endcsname{\hyperref[night:P3K.95]{IV.\ref*{night:P3K.95}}}
+\expandafter\def\csname SRef@night:P3K.96\endcsname{\hyperref[night:P3K.96]{IV.\ref*{night:P3K.96}}}
+\expandafter\def\csname SRef@night:P3K.97\endcsname{\hyperref[night:P3K.97]{IV.\ref*{night:P3K.97}}}
+\expandafter\def\csname SRef@night:P3K.98\endcsname{\hyperref[night:P3K.98]{IV.\ref*{night:P3K.98}}}
+\expandafter\def\csname SRef@night:P3K.99\endcsname{\hyperref[night:P3K.99]{IV.\ref*{night:P3K.99}}}
+\expandafter\def\csname SRef@night:P5.5\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.C.4}}
+\expandafter\def\csname SRef@night:P5.6\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.C.5}}
+\expandafter\def\csname SRef@os49:eq:clockwise-normal-circle\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.19.18}}
+\expandafter\def\csname SRef@os49:eq:cohomology-monodromy\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.19.2}}
+\expandafter\def\csname SRef@push:eq:C12-limiting-identification\endcsname{\hyperref[push:eq:C12-limiting-identification]{IV.\ref*{push:eq:C12-limiting-identification}}}
+\expandafter\def\csname SRef@push:eq:C12-u-flow\endcsname{\hyperref[push:eq:C12-u-flow]{IV.\ref*{push:eq:C12-u-flow}}}
+\expandafter\def\csname SRef@push:eq:C13-cusp-gauge\endcsname{\hyperref[push:eq:C13-cusp-gauge]{IV.\ref*{push:eq:C13-cusp-gauge}}}
+\expandafter\def\csname SRef@push:eq:C13-real-overlap\endcsname{\hyperref[push:eq:C13-real-overlap]{IV.\ref*{push:eq:C13-real-overlap}}}
+\expandafter\def\csname SRef@push:eq:C13-weighted-map\endcsname{\hyperref[push:eq:C13-weighted-map]{IV.\ref*{push:eq:C13-weighted-map}}}
+\expandafter\def\csname SRef@push:src:A.1.1\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.20.5}}
+\expandafter\def\csname SRef@push:src:A.1.2\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.20.6}}
+\expandafter\def\csname SRef@push:src:A.2.1\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.21.1}}
+\expandafter\def\csname SRef@push:src:A.2.2\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.21.2}}
+\expandafter\def\csname SRef@push:src:A.4.1\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.21.11}}
+\expandafter\def\csname SRef@push:src:A.4.2\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.21.12}}
+\expandafter\def\csname SRef@push:src:B.4.33\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.18.6}}
+\expandafter\def\csname SRef@push:src:C.2.2\endcsname{\hyperref[push:src:C.2.2]{IV.\ref*{push:src:C.2.2}}}
+\expandafter\def\csname SRef@push:src:C.3.10\endcsname{\hyperref[push:src:C.3.10]{IV.\ref*{push:src:C.3.10}}}
+\expandafter\def\csname SRef@push:src:C.3.11\endcsname{\hyperref[push:src:C.3.11]{IV.\ref*{push:src:C.3.11}}}
+\expandafter\def\csname SRef@push:src:C.3.12\endcsname{\hyperref[push:src:C.3.12]{IV.\ref*{push:src:C.3.12}}}
+\expandafter\def\csname SRef@push:src:C.3.13\endcsname{\hyperref[push:src:C.3.13]{IV.\ref*{push:src:C.3.13}}}
+\expandafter\def\csname SRef@push:src:C.3.14\endcsname{\hyperref[push:src:C.3.14]{IV.\ref*{push:src:C.3.14}}}
+\expandafter\def\csname SRef@push:src:C.3.16\endcsname{\hyperref[push:src:C.3.16]{IV.\ref*{push:src:C.3.16}}}
+\expandafter\def\csname SRef@push:src:C.3.17\endcsname{\hyperref[push:src:C.3.17]{IV.\ref*{push:src:C.3.17}}}
+\expandafter\def\csname SRef@push:src:C.3.18\endcsname{\hyperref[push:src:C.3.18]{IV.\ref*{push:src:C.3.18}}}
+\expandafter\def\csname SRef@push:src:C.3.19\endcsname{\hyperref[push:src:C.3.19]{IV.\ref*{push:src:C.3.19}}}
+\expandafter\def\csname SRef@push:src:C.3.20\endcsname{\hyperref[push:src:C.3.20]{IV.\ref*{push:src:C.3.20}}}
+\expandafter\def\csname SRef@push:src:C.3.21\endcsname{\hyperref[push:src:C.3.21]{IV.\ref*{push:src:C.3.21}}}
+\expandafter\def\csname SRef@push:src:C.3.22\endcsname{\hyperref[push:src:C.3.22]{IV.\ref*{push:src:C.3.22}}}
+\expandafter\def\csname SRef@push:src:C.3.23\endcsname{\hyperref[push:src:C.3.23]{IV.\ref*{push:src:C.3.23}}}
+\expandafter\def\csname SRef@push:src:C.3.24\endcsname{\hyperref[push:src:C.3.24]{IV.\ref*{push:src:C.3.24}}}
+\expandafter\def\csname SRef@push:src:C.3.25\endcsname{\hyperref[push:src:C.3.25]{IV.\ref*{push:src:C.3.25}}}
+\expandafter\def\csname SRef@push:src:C.3.26\endcsname{\hyperref[push:src:C.3.26]{IV.\ref*{push:src:C.3.26}}}
+\expandafter\def\csname SRef@push:src:C.3.27\endcsname{\hyperref[push:src:C.3.27]{IV.\ref*{push:src:C.3.27}}}
+\expandafter\def\csname SRef@push:src:C.3.4\endcsname{\hyperref[push:src:C.3.4]{IV.\ref*{push:src:C.3.4}}}
+\expandafter\def\csname SRef@push:src:C.3.5\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.17.8}}
+\expandafter\def\csname SRef@push:src:C.3.6\endcsname{\hyperref[push:src:C.3.6]{IV.\ref*{push:src:C.3.6}}}
+\expandafter\def\csname SRef@push:src:C.3.7\endcsname{\hyperref[push:src:C.3.7]{IV.\ref*{push:src:C.3.7}}}
+\expandafter\def\csname SRef@push:src:C.3.8\endcsname{\hyperref[push:src:C.3.8]{IV.\ref*{push:src:C.3.8}}}
+\expandafter\def\csname SRef@push:src:C.3.9\endcsname{\hyperref[push:src:C.3.9]{IV.\ref*{push:src:C.3.9}}}
+\expandafter\def\csname SRef@push:src:C.4.1\endcsname{\hyperref[push:src:C.4.1]{IV.\ref*{push:src:C.4.1}}}
+\expandafter\def\csname SRef@push:src:C.4.2\endcsname{\hyperref[push:src:C.4.2]{IV.\ref*{push:src:C.4.2}}}
+\expandafter\def\csname SRef@push:src:E.1.1\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.9.2}}
+\expandafter\def\csname SRef@push:src:E.1.2\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.9.4}}
+\expandafter\def\csname SRef@push:src:E.1.3\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-i}{I.9.5}}
+\expandafter\def\csname SRef@the-full-graph-to-page-comparison-by-regular-bands\endcsname{\href{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-iii}{III.19.5}}
+
+% One-pass typesetting: the labels and the table of contents are read from S6_series_IV_labels.tex and S6_series_IV_contents.tex
+% (the .aux and .toc files of a complete run). For an ordinary run in several passes delete this block.
+\usepackage{bookmark}
+\nofiles
+\makeatletter
+\AddToHook{begindocument/before}{\begingroup\makeatletter\let\@writefile\@gobbletwo\global\let\@multiplelabels\relax\input{S6_series_IV_labels}\endgroup}
+\def\@starttoc#1{\begingroup\makeatletter\input{S6_series_IV_contents}\endgroup}
+\makeatother
+% References to single equations are printed without a link, and equations carry no anchor: the PDF would otherwise be too large for the
+% repository's preparation step. Links to statements, sections, sources, the companion papers and the web are kept.
+\makeatletter
+\AddToHook{begindocument/end}{%
+  \let\S@hyperlink\hyper@link
+  \let\S@linkstart\hyper@linkstart
+  \let\S@linkend\hyper@linkend
+  \let\S@hyperanchor\hyper@anchor
+  \let\S@anchorstart\hyper@anchorstart
+  \let\S@anchorend\hyper@anchorend
+  \def\hyper@link#1#2#3{\ifnum\pdfmatch{^equation}{#2}=1 #3\Hy@xspace@end\else\S@hyperlink{#1}{#2}{#3}\fi}%
+  \def\hyper@linkstart#1#2{\ifnum\pdfmatch{^equation}{#2}=1 \def\hyper@linkend{\Hy@xspace@end}\else\let\hyper@linkend\S@linkend\S@linkstart{#1}{#2}\fi}%
+  \def\hyper@anchor#1{\ifnum\pdfmatch{^equation}{#1}=1 \else\S@hyperanchor{#1}\fi}%
+  \def\hyper@anchorstart#1{\ifnum\pdfmatch{^equation}{#1}=1 \def\hyper@anchorend{\Hy@xspace@end}\else\let\hyper@anchorend\S@anchorend\S@anchorstart{#1}\fi}%
+}
+\makeatother
+\begin{document}
+\title{The $(3,4,\infty)$ family of complex six-spheres\\[.5em]IV. Smooth monodromy in the group of homotopy seven-spheres}
+\author{AI-produced mathematical text}
+\date{2 December 2026}
+\maketitle
+\begin{abstract}
+We compute smooth monodromy of marked torus-fibred complex
+six-spheres as elements of the group of oriented homotopy
+seven-spheres, $\Theta_7\simeq\mathbb Z/28$.
+The physical circle line and an oriented cap construction express
+the return as $(4k-\ell)/24$ modulo $28$, where $k$ is its cubic
+Chern number and $\ell$ its mixed Pontryagin number.
+Explicit source, line and endpoint maps determine these integers
+for scalar loops and loops in the elliptic source.
+For every ordered lattice-basis cusp fan, a terminating sequence
+of integral prism calculations computes the return.
+We construct scalar and source families whose fans realize all
+twenty-eight classes, families whose fan images have sixteen or
+eight elements, and selected-infinity families whose image is
+exactly the fourteen odd residues.
+The formulas include both primitive norm signs, the specified
+finite characters and complete annular reference maps.
+We determine the exact parameter degrees, the classes induced by
+positive covers, and the resulting obstructions to product
+mapping tori. The final part records the remaining attachment
+questions and their proved reductions.
+\end{abstract}
+\clearpage
+\tableofcontents
+\clearpage
+\section{Results and their proofs in outline}\label{sec:results}
+\subsection{The series and this paper}
+We study the holomorphic families supplied by the marked
+$(3,4,\infty)$ torus-fibred construction and the maps, degenerations
+and manifolds obtained from its explicit periods and gluing data.
+The source lattice, finite twists, cusp fan, line convention and
+parameter normalization remain part of each construction. The five
+papers form one series; the table gives their main conclusions and
+their cross-paper inputs.
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}lXl@{}}\toprule
+Paper & Main result & Uses\\\midrule
+I & Exact periods, moduli, fibre strata and the two ends & ---\\
+II & Torus-fibred threefolds with $b_1=b_2=0$: the Campana--Demailly--Peternell argument and the sign theorem for all degenerations & I, III, IV\\
+III & Maps from the six-spheres and the manifolds they give & I, II, IV, V\\
+IV & Smooth monodromy in $\Theta_7$ & I, II, III, V\\
+V & Complex fourfolds on $3\mathbb{HP}^2\#(-\mathbb{HP}^2)$ and a resolved fibre product & I, III, IV\\
+\bottomrule\end{tabularx}\end{center}
+\subsection{The main theorems}
+\hypertarget{tag-03KI}{}\label{series:IV:main-theorems}
+\begin{definition}[Marked returns, physical lines and cusp fans]
+\hypertarget{tag-P401}{}\label{def:IV:marked-return-data}
+{\normalfont\scriptsize tag P401}\par
+We use the isomorphism $\Theta_7\to\mathbb Z/28$ characterized by
+$[\Sigma]\mapsto[n]_{28}$ when
+$\mu(\Sigma)=[n/28]_{\mathbb Q/\mathbb Z}$.
+We use outward boundary orientation and the positive generator
+with $\mu=1/28$.
+Every return uses the specified positive parameter loop and its
+endpoint identification. The physical line is $M$; the
+meridian-one line is its dual $U=M^{-1}$, with the fibre map
+$D(v)(v)=1$ of \cref{night:P3K.68}.
+For a completed physical quotient $N$ write
+\[
+ k_M=\langle c_1(M)^3,[N]\rangle,\qquad
+ \ell_M=\langle p_1(TN)c_1(M),[N]\rangle.
+\]
+For $P=(v\ w)\in\mathrm{GL}_2(\mathbb Z)$, the periodic fan $T(P)$
+has triangles $\{z,z+v,z+w\}$ and $\{z+v,z+w,z+v+w\}$ for
+$z\in\mathbb Z^2$. Put
+\[
+ T_j=T\!\begin{pmatrix}1&0\\j&1\end{pmatrix},\qquad
+ (x,y)^t=P^{-1}e_2,\qquad S(P)=x^2+xy+y^2.
+\]
+The fan data include the ordered period lattice, its full unit
+coefficients and the marked collar maps. The cap data include its
+signed primitive norm, finite line character, integer annular
+cochain and complete prescribed reference map.
+
+For Theorems D--G the E6 source and point line are
+\[
+ E_r:\ y^2=x^3+rx^2+tx+t^2,\qquad G=(0,t),\qquad
+ M_a=\mathcal O([aG]-[O]).
+\]
+Here $[aG]$ denotes the multiplied section. Point-line and
+tensor-line comparisons use the morphisms in the corresponding
+body proof. In each cap comparison the nonzero scalar is fixed in
+the common strict contraction range of that cap and its stated
+reference. All allowed finite characters and complete annular
+references are part of the theorem data.
+\end{definition}
+
+\hypertarget{main-IV-A}{}
+\begin{maintheorem}[The physical transfer and the reference return]
+\hypertarget{tag-03KJ}{}\label{series:IV:A}
+\StatementRecord{series:IV:A}{proved}{03KJ}{\SeriesRef{night:P3F.22}, \SeriesRef{night:P3K.68}, \SeriesRef{night:P3K.69}, \SeriesRef{iv:correction:P3K.30}, \SeriesRef{night:P3K.7}, \SeriesRef{night:P3K.8}}
+For the sphere families and the held-Cox Hopf completions constructed
+in \cref{night:P3K.68}, the oriented sphere-gluing homomorphism
+of \cref{night:P3F.22} sends the positive physical return $\Phi$ to
+\[
+ A_M:=\frac{4k_M-\ell_M}{24}\in\mathbb Z,\qquad
+ [\Sigma_\Phi]=[A_M]_{28},\qquad
+ \mu(\Sigma_\Phi)=A_M/28\pmod{\mathbb Z}.
+\]
+The global inverse-line map $D(v)(v)=1$, with
+$D(cv)=c^{-1}D(v)$, gives
+$(k_U,\ell_U,A_U)=-(k_M,\ell_M,A_M)$ on the same oriented quotient.
+Its spinor and cap maps identify the physical transfer with
+$-\Sigma_{F^{-1}}=\Sigma_F$. Write $\alpha,\beta$ for the two native generators of
+\cref{night:P3F.22}. Their characteristic pairs
+$(k,\ell)(\alpha)=(1,4)$ and $(k,\ell)(\beta)=(8,8)$ give
+$\mu(\lambda(\alpha))=0$ and $\mu(\lambda(\beta))=1/28$.
+
+For the canonical whole-zero reference pages of
+\cref{night:P3K.26,night:P3K.28,iv:correction:P3K.32}, use their
+source, root caps, signed norm equation and ordinary framing.
+Let $h(G)=1/d$ be the marked section height, $aG$ the line point,
+and $M_0$ the product of the specified root orders. With
+$H=M_0a^2/d$ and $\chi=\chi(\mathcal O_{S_{\rm page}})$, we have
+\[
+ (k_M,\ell_M)=(3H,24\chi),\quad A_M=H/2-\chi,
+ \quad(m_{\rm native},n_{\rm native})=(6\chi,3H-6\chi).
+\]
+These statements use the fixed reference cusp fan and its full page
+comparison. For the coprime $(3K,4L)$ sphere construction,
+$K,L>0$, $\gcd(3K,4L)=1$ and
+$4Ln_0+3Kn_1=\pm1$, the reference return is zero with the reference
+fan, lattice basis and collar maps of \cref{night:P3F.10}.
+
+\end{maintheorem}
+
+\textit{Mechanism.} The explicit inverse-line and quaternionic cap maps fix the sign,
+and the page characteristic terms determine the reference return.
+\textit{Literature status.} New physical transfer and reference-page formula, using
+\cite[Proposition~3.1, p.~10; Theorem~4.9, p.~24; Lemma~6.2, p.~35]{Jin2026}
+through the explicit line and cap maps of \cref{night:P3K.68}.
+
+\hypertarget{main-IV-B}{}
+\begin{maintheorem}[Primitive generators, the source catalogue and the fixed-edge flop]
+\hypertarget{tag-03KK}{}\label{series:IV:B}
+\StatementRecord{series:IV:B}{proved}{03KK}{\SeriesRef{iv:correction:P3K.10}, \SeriesRef{iv:correction:P3K.22}, \SeriesRef{iv:correction:P3K.23}, \SeriesRef{iv:correction:P3F.53}, \SeriesRef{night:P3F.21}, \SeriesRef{iv:correction:P3F.25}}
+Take a marked primitive generator $G$ on any of the following rational
+elliptic source profiles, with $d=1/h(G)$:
+\[
+\begin{array}{c|l}
+d&\text{profiles}\\\hline
+8&I_8+4I_1,\ I_8+II+2I_1\\
+14&I_7+I_2+3I_1,\ I_7+I_2+II+I_1,\ I_7+III+2I_1\\
+20&I_5+I_4+3I_1,\ I_5+I_4+II+I_1\\
+30&I_5+I_3+I_2+2I_1,\ I_5+I_3+III+I_1,\ I_5+IV+I_2+I_1.
+\end{array}
+\]
+Use $M=\mathcal O([dG]-[O])$, translation by $-G$, a simple
+whole-fibre zero at a chosen $I_1$, the standard vertical-edge cusp
+fan, and the ordinary order-one cap of positive norm constructed
+in \cref{iv:correction:P3K.22}.
+Their primitive positive scalar loops have physical pair $(3d,24)$
+and integer $d/2-1$, namely $3,6,9,14$.
+For effective additional smooth-site caps, the Mayer--Vietoris
+map injects $\bigoplus_i(\mathbb Z/m_i)^2$ into $H_2(Y;\mathbb Z)$;
+a sphere member therefore has every $m_i=1$ and the specified total
+signed norm $\pm1$.
+
+In particular put $R=t^2+1$, $f=R^2+t$,
+$g=R^3+\tfrac32tR+\tfrac38$ in
+$y^2=x^3-3fx+2g$, with $G=(R,\sqrt3/2)$.
+Its stated OS45 family has primitive class $3$, invariant $3/28$,
+and positive finite pullbacks realizing all twenty-eight classes.
+The weighted OS47 construction with $M=\mathcal O([7G]-[O])$,
+translation by $-2G$ and $\lambda=r^4$ has class $4$
+(\cref{night:P3F.21,night:P3F.25}).
+
+For the fixed-edge Cox comparison of these canonical reference
+families, the native right integer is $6A_M$, and the directed flop
+has class $7A_M$. Thus the four primitive groups give
+$21,14,7,14$, and the weighted OS47 example gives zero.
+The source catalogue of \cref{iv:correction:P3F.53} has
+sixteen profiles, twenty-six source
+pairs and thirty-one root branches; its good/good $III^*+II$ branch
+has no sphere solution by the displayed determinant equations.
+The other thirty branches satisfy those equations, their coprimality
+conditions and their full cap maps; their canonical reference integer
+is $H/2-\chi$ as in Theorem A.
+
+\end{maintheorem}
+
+\textit{Mechanism.} The page square and Euler characteristic determine the reference
+index, and the native Cox commutator adds its right free integer.
+\textit{Literature status.} New primitive returns and directed flop values for the
+source lattices of \cite[Main Theorem, Nos.~45, 47, 55 and~56, p.~85]{OguisoShioda1991},
+using \cite[Theorem~8.6, p.~228; Proposition~8.12, p.~231]{Shioda1990}.
+
+\hypertarget{main-IV-C}{}
+\begin{maintheorem}[Scalar returns on every ordered cusp fan]
+\hypertarget{tag-03KL}{}\label{series:IV:C}
+\StatementRecord{series:IV:C}{proved}{03KL}{\SeriesRef{night:P3K.64}, \SeriesRef{night:P3K.67}, \SeriesRef{night:P3K.73}, \SeriesRef{night:P3K.74}, \SeriesRef{night:P3K.77}, \SeriesRef{night:P3K.87}, \SeriesRef{night:P3K.91}, \SeriesRef{iv:correction:P3K.36}}
+Fix one of the fixed-source, whole-zero $I_1$ sphere families
+of \cref{night:P3K.26,night:P3K.28,iv:correction:P3K.32}, with
+its Cartier line, source translation, finite characters, full annular
+cochain and forward ordinary endpoint. Write $\lambda=r^{M_0}$.
+For its positive $r$-loop put $c_{\rm cov}=1$; for its constructed
+shorter loop $w=r^b$ put $c_{\rm cov}=b$, using the complete
+endpoint of \cref{night:P3K.67}. Set
+\[
+ J=M_0/c_{\rm cov},\quad \widehat H=H/c_{\rm cov},\quad
+ \widehat\chi=\chi/c_{\rm cov}.
+\]
+Every $T(P)$ has an integer return computed by the terminating
+canonical fan word and target-prism algorithm of
+\cref{night:P3K.73}. Its vertical value is
+\[
+ A(T_j)=\widehat H/2-\widehat\chi-Jj(j-1)/2.
+\]
+At each directed native step the doubled ordinary variation
+$F$ and derivative $\Delta$ give the single-loop addition
+$(\Delta_i-F_{ii})/4$ before reduction modulo $28$.
+All target invariants and additions are integral; $\widehat H$ and
+$\widehat\chi$ may be rational.
+
+For the original coprime family the literal shorter parameter is
+$w_h=e^{-\pi i c/(KL)}=r^6$ and
+$u=\kappa w_h^{2KL}$, with
+$(J,\widehat H,\widehat\chi)=(2KL,KL/3,KL/6)$.
+At $K=L=1$, the $T_2$ return is $26$, and varying the basis
+fan realizes all twenty-eight classes. For the fixed-source
+Liu--Rollenske data, the closed parameter is $u=w^2$:
+$(J,\widehat H,\widehat\chi)=(2,1,1/2)$ gives reference class zero
+and $T_2$ class $26$; \SeriesRef{ii:LR:covering} proves that
+one positive $u$-turn has no biholomorphic endpoint identification
+for those fixed data.
+For the primitive OS45 family, the fans $T_0,T_2$ both have
+$S=1$ and have respective returns $3,2$. Thus its return map
+$P\mapsto A(T(P))$ does not factor through $P\mapsto S(P)$: the
+two fans have equal norm and unequal return.
+
+For the component-supported OS49 source
+\[
+ y^2=x^3-3t^3(t-1)x+2t^4(t-1)(t-\tfrac12),\quad G=(t^2,t^2),
+\]
+use $\mathcal O([G]-[O])$, translation by $-3G$ and the stated
+root/collar maps. With one cap $m=3k$, $k>0$, either primitive
+norm and any specified character, the shorter parameter is
+$w=r^3$, $\lambda=w^k$. Its vertical return is
+$-k(j-1)^2$, and its complete fan image is
+$\gcd(k,28)\mathbb Z/28$.
+For two caps put $m=3k$, $h=6l+1$, $k,l>0$, and use the
+full norm vectors $n_A(\gamma-u)+d_A\delta$ and
+$n_B\gamma+d_B\delta$, with integral entries.
+At finitely many fixed marked smooth discs use the ordinary-to-disc
+clutches of \cref{night:P3K.78},
+\[
+ \Phi_i(x,z_i)=x+\frac{\log z_i}{2\pi i}\Pi(z_i)\ell_i+u_i(z_i).
+\]
+Here $\Pi$ is the period map, each $\ell_i\in\mathbb Z^4$ is
+transported along its marked cut, and $u_i$ includes its full
+single-valued Lie and line terms. In the basis $(\gamma,u,w,\delta)$
+set $\psi=(1,0,0,0)$ and $\sigma=\sum_i\psi(\ell_i)$.
+Impose $D_+=hn_A+mn_B+mh\sigma=\epsilon\in\{1,-1\}$ and put
+$\Delta=D_+-2mh\sigma$. Each fibre $X$ has fundamental group
+$\mathbb Z/|\Delta|$ and is a sphere exactly on $\sigma=0$.
+Its scalar windings admitting holomorphic endpoints are exactly
+$\nu kh$, $\nu\in\mathbb Z$. The loop $w=r^3$, $\lambda=w^{kh}$
+has the full physical return $\mathcal R_P$ and inverse constructed
+in \cref{night:P3K.91}; the winding-$\nu kh$ return has class
+$[\mathcal R_P]^\nu$ in $\pi_0\operatorname{Diff}^+(X)$.
+On the sphere locus the positive-fan pair is
+$(2kh,8k(3l+1))$, the vertical return is $kl-kh(j-1)^2$,
+and the full component-line algorithm of
+\cref{night:P3K.87,night:P3K.91} computes every basis fan.
+The canonical tuple $(3,7,1,-2,0,0)$ has all twenty-eight fan values.
+
+\end{maintheorem}
+
+\textit{Mechanism.} Integral changes of characters carry the full periods through
+a finite fan word, and the selected face fixes the unique target-prism solution.
+\textit{Literature status.} New ordered-fan return algorithm for the periodic fillings of
+\cite[Proposition~2.8, pp.~6--7]{Engel2026}; the reference fixed-set input is
+\cite[Proposition~9.24 and Remarks~9.25--9.26, pp.~82--83]{AC26}.
+
+\hypertarget{main-IV-D}{}
+\begin{maintheorem}[The marked source loops and their exact parameter degrees]
+\hypertarget{tag-03KM}{}\label{series:IV:D}
+\StatementRecord{series:IV:D}{proved}{03KM}{\SeriesRef{night:P3K.86}, \SeriesRef{night:P3K.88}, \SeriesRef{night:P3K.90}, \SeriesRef{night:P3K.92}, \SeriesRef{night:P3K.93}, \SeriesRef{night:P3K.96}, \SeriesRef{night:P3K.97}, \SeriesRef{night:P3K.98}}
+For the E7 source-zero family
+\[
+ Y^2=X^3+(1-2v)X^2+TX+v^2,\quad G=(0,v),\quad q=T-(v^2-2v),
+\]
+take $(a,b)=(1,2)$ or $(2,1)$, the point line
+$\mathcal O([aG]-[O])$, translation by $-bG$, cap order
+$m=4p-a+1$, $p\ge1$, either primitive norm, every allowed
+finite character and the complete annular reference. On a positive
+$v$-loop use $\lambda=v^{km}\lambda_0$, $k\ge0$, with the stated
+contracting scalar and endpoint. The terminating algorithm of
+\cref{night:P3K.90} computes every basis fan. On $T_j$ put
+\[
+ \mu_0=2-a+6pk,\qquad
+ A_j=2b\binom{j+1}{3}+(3-b)\binom{j+1}{2}
+       +k(a-1)(3p-1)-km\binom j2.
+\]
+Its physical pair is $(\mu_0+6A_j,4\mu_0)$ and return is $A_j$.
+Both fixed-scalar branches have initial class zero and all
+twenty-eight classes over their explicit basis-fan witnesses.
+
+For the corresponding fixed-scalar positive infinity loop use
+\[
+ y^2=x^3+(-2+3\epsilon^2)x^2+tx+\epsilon^2(1-\epsilon^2)^2,
+ \quad G=(0,\epsilon(1-\epsilon^2)),
+\]
+and selected height $q_*=t-(1-\epsilon^2)(1-3\epsilon^2)$,
+with the full source/root closing of \cref{night:P3K.92}.
+Its class on $T(P)$ is
+\[
+ I_a(P)=1-a-3(a-1)(S(P)-1)
+        -\frac{2a+1}{4}(S(P)-1)(S(P)-3)\pmod{28}.
+\]
+The exact images are
+$\{0,6,8,10,14,20,22,24\}$ for $a=1$ and
+$\{5,7,9,13,19,21,23,27\}$ for $a=2$.
+With $J_{\rm ref}=\operatorname{diag}(-1,1)$, its boundary
+relation is $I_a(P)=-Z_a(P)-Z_a(J_{\rm ref}P)-C(P)$, where
+$Z_a$ is the fixed-scalar source-zero return and $C$ is the
+specified selected-cusp return of \cref{night:P3K.71}.
+
+For the E6 source $E_r$ use either complete progression
+$(a,b;m)=(6,1;3l+2)$, $l\ge0$, or $(2,3;3l)$, $l\ge1$,
+both primitive norms, and all the same marked cap data.
+On the ordered cover
+\[
+ r=\frac{3-2w^2}{(w^2-3)^2},\qquad
+ t_c=\frac{w^2-1}{(w^2-3)^3},\qquad q=t-t_c,
+\]
+the positive selected-cusp loop near $w=0$ has physical pair
+$(-6-18j(j-1),0)$ on $T_j$ and return $-1-3j(j-1)$;
+every basis fan is computed by the algorithm of \cref{night:P3K.71} through \cref{night:P3K.98}. This loop has degree four
+over $r-1/3=-w^4/[3(w^2-3)^2]$.
+For every prescribed fan, the unselected loops near $w^2=3/2$
+and the native infinity loops near $w^2=3$ extend over the
+specified proper disc families and have return zero. The latter
+have degree two over $1/r=(w^2-3)^2/(3-2w^2)$.
+
+\end{maintheorem}
+
+\textit{Mechanism.} The complete root and Cartier maps identify the boundary loops,
+and their integral prism systems transport the marked source return.
+\textit{Literature status.} New marked source-loop returns and exact parameter degrees
+for elliptic quotients constructed as in
+\cite[Section~2, pp.~3--8; Remark~8.5, p.~24]{Engel2026}.
+
+\hypertarget{main-IV-E}{}
+\begin{maintheorem}[The E6 order-three loops with sixteen fan values]
+\hypertarget{tag-03KN}{}\label{series:IV:E}
+\StatementRecord{series:IV:E}{proved}{03KN}{\SeriesRef{night:P3K.99}, \SeriesRef{night:P3K.100}, \SeriesRef{night:P3K.103}, \SeriesRef{night:P3K.107}}
+Put $s=1/4-r$ in the marked E6 source $E_r$. Choose
+$\rho^2=1-3r$ with $\rho$ near $1/2$ and
+\[
+ t_+(s)=\frac{1-3\rho^2+2\rho^3}{27},\quad
+ t_+(0)=1/54,\quad q=t-t_+(s),\quad
+ P_{\rm sel}(0)=e^{-2\pi i/3}.
+\]
+Use one positive original $s$-circle with its identity source
+closing, the prescribed scalar root and the full annular reference.
+For $M_6$ and translation by $-G$, use every reduced cap
+$m=3l+2$, $l\ge0$; for $M_2$ and the three chronological
+translations by $-G$, use every good cap $m=3l$, $l\ge1$.
+Both primitive norm signs and all allowed finite characters have
+the stated scope. In the $M_2$ family of \cref{night:P3K.107}, the Hom section is
+\label{layout:IV:1}
+\[
+\begin{gathered}
+f_2=\frac{y-t-x/2}{x-s},\quad T(p)=p-G,\qquad
+ \\
+B_{2,3}(p)=f_2(p)f_2(T^3p)f_2(Tp)^2f_2(T^2p)^2,
+ \quad B_{\rm sel}=qB_{2,3}/t^3.
+\end{gathered}
+\]
+The $M_6$ family preserves its full Miller section
+$B_{\rm sel}=qB_6/t^3$ from \cref{night:P3K.99}.
+
+On the initial fan and every $T_j$, the two families have respectively
+\[
+\begin{array}{c|c|c|c}
+ & (k_M,\ell_M)&(m_{\rm native},n_{\rm native})&A_M\\\hline
+M_6&(-27,-12)&(-3,-24)&-4\\
+M_2&(-3,-12)&(-3,0)&0.
+\end{array}
+\]
+On any basis fan their integer returns are
+\[
+ A_6(P)=-4+\frac32(S(P)-1)-\frac{27}{8}(S(P)^2-1),\qquad
+ A_2(P)=-\frac38(S(P)-1)(S(P)-3).
+\]
+Each has the exact image
+$\{0,3,4,5,7,10,11,12,14,17,18,19,21,24,25,26\}$ modulo $28$.
+The cap comparisons preserve $k_M$ and $\ell_M$ separately and
+carry the full native fan maps and endpoint data.
+
+\end{maintheorem}
+
+\textit{Mechanism.} The complete point-line and moving-cap comparison determines
+the reference pair, and the two directed prism identities telescope to the norm polynomials.
+\textit{Literature status.} New characteristic pairs and sixteen-element fan images
+for the marked elliptic quotients of
+\cite[Remark~8.5, p.~24]{Engel2026}, evaluated by the transfer in Theorem~A.
+
+\hypertarget{main-IV-F}{}
+\begin{maintheorem}[The E6 selected-infinity loops and all odd residues]
+\hypertarget{tag-03KO}{}\label{series:IV:F}
+\StatementRecord{series:IV:F}{proved}{03KO}{\SeriesRef{night:P3K.101}, \SeriesRef{night:P3K.102}, \SeriesRef{night:P3K.104}, \SeriesRef{night:P3K.105}}
+On the original E6 source $E_r$ use the full marked parameter
+\[
+ \epsilon=w^{-1},\quad d=1-3\epsilon^2,\qquad
+ r=\frac{\epsilon^2(3\epsilon^2-2)}{d^2},\quad
+ t_{
+ \rm selected}=\frac{\epsilon^4(1-\epsilon^2)}{d^3}.
+\]
+Traverse one positive full $\epsilon$-circle, using the
+original selected height, physical line, scalar root, finite
+character and full source/root closing. Use either
+$(M_a,b;m)=(M_6,1;3l+2)$, $l\ge0$, or
+$(M_2,3;3l)$, $l\ge1$, with either primitive norm and every
+allowed annular reference. Each cap uses the common strict
+contraction range with its quadratic or cubic reference.
+The initial physical pair and native pair are
+\[
+ (k_M,\ell_M)=(-4,8),\qquad(m_{\rm native},n_{\rm native})=(2,-6).
+\]
+On every signed vertical fan they are
+\[
+ (k_{M,j},\ell_{M,j})=(-4-12j(j-1),8),\qquad
+ (m_j,n_j)=(2,-6-12j(j-1)),
+\]
+and the return is $-1-2j(j-1)$.
+Let $\mathscr C(P)$ be the full integer path sum of
+\cref{night:P3K.71} on the same canonical fan, before reduction
+modulo $28$. For every basis fan the return is
+\[
+ \left[\frac23\bigl(\mathscr C(P)+1\bigr)-S(P)\right]_{28}.
+\]
+The full affine morphism of the two prism systems proves that
+$\tfrac23(\mathscr C(P)+1)$ is even integral. The exact fan image
+is all fourteen odd residues in $\mathbb Z/28$. The map to the
+original $r$ disc has local degree two; the theorem preserves the
+stated full $\epsilon$ endpoint.
+
+\end{maintheorem}
+
+\textit{Mechanism.} The complete moving-cap calculation fixes the physical pair,
+and an explicit affine morphism of integral prism systems transports every fan.
+\textit{Literature status.} New selected-infinity pairs, cap comparisons and odd-residue
+fan image, using \cite[Remark~8.5, p.~24]{Engel2026} and
+\cite[Theorem~4.9, p.~24; Lemma~6.2, p.~35]{Jin2026}.
+
+\hypertarget{main-IV-G}{}
+\begin{maintheorem}[The selected-I3 loop realizes every class for every reduced cap]
+\hypertarget{tag-03KP}{}\label{series:IV:G}
+\StatementRecord{series:IV:G}{proved}{03KP}{\SeriesRef{night:P3K.106}, \SeriesRef{night:P3K.108}, \SeriesRef{iv:i3_all_reduced_caps}}
+On $E_r$ put $s=1/4-r$, use $M_6=\mathcal O([6G]-[O])$
+and translation by $-G$, and select the node tending to $t=0$:
+\[
+ t_c(s)=\frac{1-36s-(1+12s)^{3/2}}{108},\qquad q=t-t_c(s),
+\]
+where the square root has value one at zero. Use the unit-$+1$
+Tate marking of \cref{night:P3K.106}, one positive original
+$s$-circle and identity source closing. For every reduced cap
+$m=3l+2$, $l\ge0$, every primitive norm $n=\pm1$, each allowed
+finite character and its entire prescribed annular reference, fix
+the original scalar in the common strict contraction range with
+the quadratic norm-one reference.
+
+The cap comparison of \cref{iv:i3_all_reduced_caps} preserves
+both physical characteristic
+integers separately and every native selected-fan map. The initial
+pair and fixed-$C_0$ native pair are $(47,-4)$ and $(-1,48)$.
+On each signed vertical fan $T_j$ they are
+\[
+\begin{aligned}
+ (k_j,\ell_j)&=(47-2j^3+18j^2-52j,-4),\\
+ (m_j,n_j)&=(-1,48-2j^3+18j^2-52j),
+\end{aligned}
+\]
+and the integer return is
+\[
+ A_j=8-\frac{j(j^2-9j+26)}3.
+\]
+For every basis fan the complete integer algorithm of
+\cref{night:P3K.106} computes the return. Its twenty-eight
+witness words, each from $T_0$ with at most seven native flops,
+realize every element of $\Theta_7$ for each cap, norm and
+reference in this scope. The word $C_0,C_1$ reaches
+$P=\left(\begin{smallmatrix}2&-1\\-1&1\end{smallmatrix}\right)$
+with additions $48,300$, hence integer $356$ and class $20$.
+The full source and point-line reflection
+$(Z,V)\mapsto(Z^{-1},P_{\rm T}^6V)$, followed by its target period
+to $(Q/Z,V)$, carries the other selected branch and corresponding
+fan. It sends the signed vertical value to $A_{1-j}$.
+
+\end{maintheorem}
+
+\textit{Mechanism.} The complete fixed-stratum and moving-cap calculation gives
+$(47,-4)$, and proper relative cap products carry both integers and all native fan witnesses.
+\textit{Literature status.} New selected-$I_3$ pair and surjectivity for every stated
+reduced cap, using \cite[Remark~8.5, p.~24]{Engel2026} and
+\cite[Theorem~4.9, p.~24; Lemma~6.2, p.~35]{Jin2026}.
+
+
+\paragraph{Further results.}
+\begin{itemize}[leftmargin=*]
+\item \cref{night:P3F.24} identifies the oriented mapping torus with
+$(S^1\times S^6)\#\Sigma_\Phi$ and determines its two spin invariants.
+\item \cref{maps:src:B.6.1} gives the kernel, image and every fibre
+of the degree-six covering homomorphism on $\Theta_7$.
+\item \cref{night:P3F.42} computes the orbit homology and fundamental
+group for its six cap sectors and identifies the primitive sphere members.
+\item \cref{night:P3K.70} constructs an OS45 fan reached by two
+directed flops, with successive return classes $3,21,11$.
+\item \cref{rem:IV:parameter-covers} gives the positive-cover
+classes for the scalar and source loops of Theorems A--G.
+\end{itemize}
+
+\subsection{The proofs in outline}
+
+\hypertarget{outline-IV-A}{}
+\subsubsection*{Theorem A: The physical transfer and the reference return}
+\begin{enumerate}[label=\arabic*.,leftmargin=*]
+
+\item\hypertarget{step-IV-A-1}{} The regular-binding page has the specified elliptic section
+and normal line. In the $(3,4)$ reference case its relative values
+are $p_{\rm rel}=-24$ and $s_\delta=-2$; the coprime page preserves
+the same reference fan and collar marking.
+\cref{push:src:C.3.24}, \cref{night:P3F.17}.
+
+\item\hypertarget{step-IV-A-2}{} The spin-c surgery coboundary gives
+$\mu(\lambda(f))=(4k-\ell)/672$. Its signed boundary identification
+and the coordinate $(8,8)$ therefore give $+1/28$ for the specified
+generator.
+\cref{night:P3F.22}.
+
+\item\hypertarget{step-IV-A-3}{} The nonzero-vector inverse map satisfies $D(cv)=c^{-1}D(v)$.
+The positive spinor and quaternionic cap comparison carry the
+physical circle to this dual circle and prove $x_U=-x_M$ while
+preserving the quotient orientation.
+\cref{night:P3K.68}.
+
+\item\hypertarget{step-IV-A-4}{} The ordered Hopf pieces give
+$\lambda_M(F)=-\Sigma_{F^{-1}}$ and
+$\lambda_U(F)=\Sigma_{F^{-1}}$. Cancelling the opposite product
+collars identifies $\Sigma_{F^{-1}}=-\Sigma_F$, which fixes the
+physical return and its two odd characteristic pairings.
+\cref{night:P3K.68}.
+
+\item\hypertarget{step-IV-A-5}{} Substitute the reference-page values into
+$(p_{\rm rel}-12s_\delta)/24$. Equivalently transport the page pair
+to $(3H,24\chi)$, giving $H/2-\chi$. The stated coprime reference
+families have cancellation in this exact marking.
+\cref{night:P3K.69}, \cref{iv:correction:P3K.30}, \cref{night:P3K.7}, \cref{night:P3K.8}.
+
+\end{enumerate}
+
+\hypertarget{outline-IV-B}{}
+\subsubsection*{Theorem B: Primitive generators, the source catalogue and the fixed-edge flop}
+\begin{enumerate}[label=\arabic*.,leftmargin=*]
+
+\item\hypertarget{step-IV-B-1}{} The source section and its line lift have page-line square
+$-d$ and intersection $(dG)\cdot O=(d-2)/2$. Their full finite,
+cusp and ordinary cap maps construct the ten sphere profiles in
+the stated reference fan.
+\cref{iv:correction:P3K.22}.
+
+\item\hypertarget{step-IV-B-2}{} The degree-two Mayer--Vietoris sequence contains the
+injective term $\bigoplus_i(\mathbb Z/m_i)^2$. Vanishing of the
+sphere's $H_2$ forces $m_i=1$; the same gluing matrices give the
+signed norm condition.
+\cref{iv:correction:P3K.22}.
+
+\item\hypertarget{step-IV-B-3}{} Theorem A with $H=d,\chi=1$ gives $(3d,24)$ and $d/2-1$.
+For the explicit OS45 equation the value is $3$; a
+positive degree-$N$ parameter pullback composes the return $N$ times,
+giving $3N$ and hence every residue.
+\cref{iv:correction:P3K.10}, \cref{iv:correction:P3K.22}.
+
+\item\hypertarget{step-IV-B-4}{} The weighted OS47 local filling uses the integral rank-two
+specialization map and its Cartier cross class. Its page has
+$s_\delta=-14,p_{\rm rel}=-72$, so the physical index is
+$(-72+168)/24=4$.
+\cref{iv:rank_two_specialization}, \cref{night:P3F.21}, \cref{iv:correction:P3F.25}.
+
+\item\hypertarget{step-IV-B-5}{} The native relative flop, with its exterior reset, acts by
+$(m,n,A)\mapsto(m+2n,-n,A+n)$. In the reference framing
+$n=3H-6\chi=6A$, so the directed central value is $7A$.
+\cref{iv:correction:P3K.23}, \cref{night:P3K.68}.
+
+\item\hypertarget{step-IV-B-6}{} The source-pair and root tables give the thirty-one
+branches and their determinant tests. Substitution of each page's
+$H$ and $\chi$ gives its physical entry; the explicit
+mapping-torus criterion detects each nonzero return with its two
+spin structures.
+\cref{iv:correction:P3F.53}, \cref{night:P3F.24}.
+
+\end{enumerate}
+
+\hypertarget{outline-IV-C}{}
+\subsubsection*{Theorem C: Scalar returns on every ordered cusp fan}
+\begin{enumerate}[label=\arabic*.,leftmargin=*]
+
+\item\hypertarget{step-IV-C-1}{} The literal character maps identify every lattice-basis fan
+with a unique signed vertical seed followed by a finite word in
+$Q_0=\left(\begin{smallmatrix}1&-1\\0&1\end{smallmatrix}\right)$
+and $Q_1=\left(\begin{smallmatrix}1&0\\-1&1\end{smallmatrix}\right)$.
+Integer subtraction decreases the positive pair of first-row entries,
+so this algorithm terminates.
+\cref{night:P3F.35}, \cref{night:P3K.71}.
+
+\item\hypertarget{step-IV-C-2}{} The full vertical maps $Z_j=Z$, $V_j=Z^{-j}V$,
+$h_j=hB^j$, $B_j=B$, together with their endpoint maps, give
+$A(T_j)=\widehat H/2-\widehat\chi-Jj(j-1)/2$. The shorter
+family is constructed before its characteristic integrals are
+pulled back by the positive covering.
+\cref{night:P3K.64}, \cref{night:P3K.67}, \cref{night:P3K.72}.
+
+\item\hypertarget{step-IV-C-3}{} At a nonvertical target, the two integral prism equations and
+$F'_{22}=F_{ii}$, $\Delta'_2=2F_{ii}-\Delta_i$ have a unique
+rational solution. The transported target family supplies
+integral classes with those values. The native reset adds
+$(\Delta_i-F_{ii})/4$ in the free relative group.
+\cref{night:P3K.73}.
+
+\item\hypertarget{step-IV-C-4}{} The exact original and Liu--Rollenske endpoint morphisms give
+the stated shorter parameters and their inputs. At $T_2$ their
+$J=2$ loops subtract two. The original twenty-eight explicit fan
+words and the OS45 pair of fans give the surjectivity and the
+norm-polynomial counterexample.
+\cref{iv:correction:P3K.31}, \cref{iv:correction:P3K.33}, \cref{iv:correction:P3K.36}, \cref{night:P3K.74}.
+
+\item\hypertarget{step-IV-C-5}{} The one-cap OS49 period matrix and both outer Cox maps give
+positive class zero and negative class $-k$ on its shorter
+loop. Its target-prism recurrence has seed $-k(j-1)^2$; the
+explicit witnesses and linearity in $k$ give the stated subgroup.
+\cref{night:P3K.65}, \cref{night:P3K.76}, \cref{night:P3K.77}.
+
+\item\hypertarget{step-IV-C-6}{} In the full two-cap sector
+$D_+=hn_A+mn_B+mh\sigma=\pm1$, the integral attachment maps
+give $\Delta=D_+-2mh\sigma$ and $\pi_1=\mathbb Z/|\Delta|$.
+The root, cusp and parameter maps give minimum winding $kh$
+and every positive or negative return on each member.
+The sphere locus is $\sigma=0$. Its degree-three descent has
+positive pair $(2kh,8k(3l+1))$ and integer $kl$; the complete
+component-line fan maps transport this seed.
+\cref{night:P3K.84}, \cref{night:P3K.85}, \cref{night:P3K.87}, \cref{night:P3K.91}.
+
+
+\item\hypertarget{step-IV-C-7}{} For the specified fixed-source marked cap-data variations,
+the full family morphism satisfies
+$F_0\Phi_XF_0^{-1}=A^{-1}\Phi_Y$, where $A$ is the extending
+physical action with a path to the identity. Thus a winding-$N$
+iterate has $N$ times the stated return, and the specified
+fixed-scalar loops have zero return.
+\cref{iv:correction:P3K.41}, \cref{iv:correction:P3K.43}, \cref{iv:correction:P3K.44}.
+
+\end{enumerate}
+
+\hypertarget{outline-IV-D}{}
+\subsubsection*{Theorem D: The marked source loops and their exact parameter degrees}
+\begin{enumerate}[label=\arabic*.,leftmargin=*]
+
+\item\hypertarget{step-IV-D-1}{} The complete source-zero normal clutch is zero in the fixed
+scalar case. Its initial physical pairs are $(1,4)$ and
+$(0,0)$, so both initial returns are zero. Full Cartier and cap
+maps give the signed vertical polynomial and its scalar contribution.
+\cref{night:P3K.86}, \cref{night:P3K.89}, \cref{night:P3K.90}.
+
+\item\hypertarget{step-IV-D-2}{} The two fan generators carry the whole source-zero
+period matrix, variation and derivative data. The target-prism
+algorithm reaches every basis fan, and the two complete witness
+tables realize all twenty-eight fixed-scalar residues.
+\cref{night:P3K.88}, \cref{night:P3K.90}.
+
+\item\hypertarget{step-IV-D-3}{} The branch reflection and infinity rescaling retain the root
+endpoint and its inverse scalar path. Their exact four-boundary
+groupoid gives $I_a(P)=-Z_a(P)-Z_a(J_{\rm ref}P)-C(P)$.
+\cref{night:P3K.92}.
+
+\item\hypertarget{step-IV-D-4}{} Adding the two reflected source-zero prism systems and twice
+the selected-cusp system gives winding $-8I$. The unique solution
+and its seed yield the displayed polynomial. Primitivity
+makes $S(P)$ odd, and finite residue reduction with explicit
+B\'ezout fan witnesses gives both eight-element images.
+\cref{night:P3K.93}.
+
+\item\hypertarget{step-IV-D-5}{} The E6 source, point-line, theta and finite-root maps on the
+ordered $w$ cover identify its selected-cusp normal and cap systems
+with the stated selected-cusp algorithm. The complete vertical pair
+is $(-6-18j(j-1),0)$, and the explicit source-coordinate map has
+local degree four.
+\cref{night:P3K.95}, \cref{night:P3K.98}.
+
+\item\hypertarget{step-IV-D-6}{} The full cap progressions extend across the unselected
+$r=0$ collision and each native infinity point. Proper disc
+families with identity closing give zero returns; the written
+maps to the original $r$ coordinate retain the exact local degrees.
+\cref{night:P3K.94}, \cref{night:P3K.96}, \cref{night:P3K.97}.
+
+\end{enumerate}
+
+\hypertarget{outline-IV-E}{}
+\subsubsection*{Theorem E: The E6 order-three loops with sixteen fan values}
+\begin{enumerate}[label=\arabic*.,leftmargin=*]
+
+\item\hypertarget{step-IV-E-1}{} The exact original selected height, Miller divisors and
+point-to-theta coefficients determine the entire source-line
+suspension. The $M_2$ map is the stated six-factor chronological
+product, including its derivative coefficient.
+\cref{night:P3K.99}, \cref{night:P3K.107}.
+
+\item\hypertarget{step-IV-E-2}{} For $M_6$ the compact fixed strata contribute $(-45,120)$
+and the four closed lower doubles contribute $(72,-108)$.
+The inner total is $(27,12)$; the interval reversal and
+physical Hopf maps give $(-27,-12)$.
+\cref{night:P3K.99}.
+
+\item\hypertarget{step-IV-E-3}{} For $M_2$ the closed generic and compact corner strata contribute
+$(-3,24)$, and the six lower/reference doubles contribute $(6,-12)$. The
+order-three cube frame is essential in this calculation.
+The oriented interval reversal gives $(-3,-12)$.
+\cref{night:P3K.107}.
+
+\item\hypertarget{step-IV-E-4}{} The full cap root, finite character and reference-relative
+annular maps extend over the source disc. Their proper relative
+products match the prescribed ordinary boundary. On each
+five-dimensional quotient body the two pulled-back degree-six
+forms vanish, so both characteristic integrals agree separately
+throughout the stated cap progressions.
+\cref{night:P3K.103}, \cref{night:P3K.107}.
+
+\item\hypertarget{step-IV-E-5}{} The native products give respectively $(-3,-24)$ and
+$(-3,0)$, with the same values on each vertical fan. Every
+directed ruling carries the free coordinates and central value by
+$(m,n,A)\mapsto(m+2n,-n,A+n)$. Its full coefficient and
+target-prism identities telescope to the two displayed polynomials.
+\cref{night:P3K.100}, \cref{night:P3K.107}.
+
+\item\hypertarget{step-IV-E-6}{} Primitivity makes $S(P)$ odd, which proves integrality of
+both polynomials. Reduction modulo $112$ bounds their possible
+residues, and the complete determinant-one basis witnesses attain
+all sixteen listed values.
+\cref{night:P3K.100}, \cref{night:P3K.107}.
+
+\end{enumerate}
+
+\hypertarget{outline-IV-F}{}
+\subsubsection*{Theorem F: The E6 selected-infinity loops and all odd residues}
+\begin{enumerate}[label=\arabic*.,leftmargin=*]
+
+\item\hypertarget{step-IV-F-1}{} The full original-source coordinate map is
+$(x_o,y_o,t_o)=(\epsilon^2d^{-2}x,\epsilon^3d^{-3}y,
+\epsilon^4d^{-3}t)$, hence
+$q_o=\epsilon^4d^{-3}q_e$. The point-line, Miller, root and
+annular maps retain every factor in this equality.
+\cref{night:P3K.101}.
+
+\item\hypertarget{step-IV-F-2}{} The compact fixed strata contribute $(0,18)$ in the
+calculated hyperplane-line convention. The moving-cap
+bordism gives $c_1(E_c)=0$, $c_2(E_c)=-4$ and
+$p_1(TF_c)=-6$, hence moving pair $(-4,-10)$.
+The explicit dual-line and boundary arrows yield physical total
+$(-4,8)$ and index $-1$.
+\cref{night:P3K.101}.
+
+\item\hypertarget{step-IV-F-3}{} The literal vertical line comparison and its complete
+Euler collar give $(-4-12j(j-1),8)$. The full tangent derivative
+preserves the second integer, and the native product gives
+$(2,-6-12j(j-1))$.
+\cref{night:P3K.102}.
+
+\item\hypertarget{step-IV-F-4}{} On nonvertical canonical fans, the full systems satisfy
+$V_\infty=\tfrac43V_6$ and
+$\delta_{\infty,i}-\tfrac43\delta_{6,i}=8D/w_i$,
+where $w=(x,y,-x-y)$ and $D=w_0w_1w_2$.
+Both directed generators preserve this exact affine relation,
+which gives the displayed integer path sum.
+\cref{night:P3K.102}.
+
+\item\hypertarget{step-IV-F-5}{} The higher reduced roots and the good-cap quotient graphs
+retain the original point-line sections, the two Cartier
+corrections and the chronological norm maps. Their signed
+primitive lifts satisfy $A^m=B^n$ and $(A^n)^m=B$.
+A weighted norm gives the compact strict quotient.
+\cref{night:P3K.104}, \cref{night:P3K.105}.
+
+\item\hypertarget{step-IV-F-6}{} Relative products with the prescribed common boundary make
+both degree-six characteristic forms pullbacks from a
+five-dimensional body. Matching exterior and collar connections
+preserves the two integers separately and carries every native
+fan map throughout both cap progressions.
+\cref{night:P3K.104}, \cref{night:P3K.105}.
+
+\item\hypertarget{step-IV-F-7}{} The integral affine relation makes its first term even,
+and $S(P)$ is odd for a primitive pair. The fourteen complete
+fan words in the reference calculation attain every odd residue;
+the cap morphisms carry the same words and values.
+\cref{night:P3K.102}, \cref{night:P3K.104}, \cref{night:P3K.105}.
+
+\end{enumerate}
+
+\hypertarget{outline-IV-G}{}
+\subsubsection*{Theorem G: The selected-I3 loop realizes every class for every reduced cap}
+\begin{enumerate}[label=\arabic*.,leftmargin=*]
+
+\item\hypertarget{step-IV-G-1}{} The exact selected-height map identifies the original
+source with the unit-$+1$ Tate marking. Its full point-to-tensor
+Cartier maps and common fan refinements retain the physical line,
+finite-root character and all period units.
+\cref{night:P3K.106}.
+
+\item\hypertarget{step-IV-G-2}{} The compact fixed strata contribute $(-63,453)$; the four
+closed lower doubles contribute $(72,-348)$. The moving
+cap has $c_1^2=-75$, $c_2(E_c)=-19$, $c_2(E_r)=0$ and relative
+pair $(-56,-101)$. Their inner sum is $(-47,4)$.
+\cref{night:P3K.106}.
+
+\item\hypertarget{step-IV-G-3}{} The full parameter-square comparison and the physical
+inverse-clutch map turn that inner pair into $(47,-4)$ for the
+original fixed-scalar source loop. The exact vertical height
+inverse, line tensor and outward Euler collar give
+$\Delta(k,\ell)=(-2j^3+18j^2-52j,0)$.
+\cref{night:P3K.106}, \cref{night:P3K.68}.
+
+\item\hypertarget{step-IV-G-4}{} For $m=3l+2$ the original root map gives
+$Y^2=X^3+rz^{2l+2}X^2+z^{l+2}X+z^2$ and its full $UV=X^3$
+resolution. The normalized graph of $(\tau',z^{2l+1})$ carries
+the two separate Cartier generators through coincidence.
+The complete selected-height ratio has an analytic deck-invariant
+$m$-th root, retaining all norm and reference coefficients.
+\cref{night:P3K.108}.
+
+\item\hypertarget{step-IV-G-5}{} The exact sector maps give $A^m=B^n$ and
+$(A^n)^m=B$. The weighted norm constructs the proper cap quotient.
+The signed meridian map has the literal comparison
+$\left(\begin{smallmatrix}m&1\\n&0\end{smallmatrix}\right)
+\left(\begin{smallmatrix}n&0\\2-mn&1\end{smallmatrix}\right)
+=\left(\begin{smallmatrix}2&1\\1&0\end{smallmatrix}\right)$.
+Relative products match the same original ordinary boundary.
+\cref{night:P3K.108}.
+
+\item\hypertarget{step-IV-G-6}{} On the product of each five-dimensional physical quotient
+body with the source circle, the pulled-back forms $x^3$ and
+$p_1x$ vanish separately. The complete collar line and tangent
+maps match their connections and transgressions to the identical
+exterior. Thus both completed characteristic integers agree
+with the quadratic reference.
+\cref{night:P3K.108}.
+
+\item\hypertarget{step-IV-G-7}{} The selected tube and every full Cox/reset map remain the
+same. Solving the target-prism system and adding
+$(\delta_i-V_{ii})/4$ therefore carries the entire integer
+algorithm and all twenty-eight witnesses to every cap.
+The literal source reflection carries the second branch with
+its full point-line factor and corresponding fan.
+\cref{night:P3K.106}, \cref{night:P3K.108}.
+
+\end{enumerate}
+
+\subsection{Known and new}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule Theorem & Status and inputs\\\midrule
+A & New physical transfer and page formula; spin bordism and native generators:
+\cite[Proposition~3.1, p.~10; Lemmas~4.4 and~4.8, pp.~16, 23; Theorem~4.9, p.~24; Lemma~6.2, p.~35]{Jin2026}.\\
+B & New primitive and flop values; source lattices:
+\cite[Main Theorem, p.~85]{OguisoShioda1991}; height and base change:
+\cite[Theorem~8.6, p.~228; Proposition~8.12, p.~231]{Shioda1990}.\\
+C & New fan-return algorithm; periodic fillings:
+\cite[Proposition~2.8, pp.~6--7]{Engel2026}; reference fixed sets:
+\cite[Proposition~9.24 and Remarks~9.25--9.26, pp.~82--83]{AC26}.\\
+D & New source-loop returns and degrees; quotient construction:
+\cite[Section~2, pp.~3--8; Remark~8.5, p.~24]{Engel2026}.\\
+E & New source pairs, cap comparisons and sixteen-element fan images;
+construction input: \cite[Remark~8.5, p.~24]{Engel2026}; transfer: Theorem~A.\\
+F & New selected-infinity pair and odd-residue fan image;
+construction input: \cite[Remark~8.5, p.~24]{Engel2026}; transfer: Theorem~A.\\
+G & New selected-$I_3$ pair and surjectivity for every stated cap;
+construction input: \cite[Remark~8.5, p.~24]{Engel2026}; transfer: Theorem~A.\\
+\bottomrule
+\end{tabularx}\end{center}
+\subsection{Methodology}
+This text is AI-authored. GPT-5.6 Sol (OpenAI), in Codex at reasoning
+effort ultra, produced the working edition during
+24 August--9 September 2026. GPT-6 Astra (OpenAI), in ChatGPT Pro
+mode, carried out research on 12--16 November, independent
+re-derivation on 16--18 November, writing on 16--20 November,
+and publication revisions on 20--30 November 2026.
+From 30 November 2026, GPT-6 Astra (OpenAI), in ChatGPT Pro mode,
+continued the publication revision.
+The revision compared the current proofs and their suppliers and
+recomputed the specified exact calculations.
+Claude Fable 5.2 (Anthropic), at effort high and at effort max, and
+Claude Opus 5.5 (Anthropic), at effort max, performed readings,
+source comparisons and recomputations during 12--20 November.
+Claude Opus 5.5, at effort max, also revised Paper V's abstract and
+introduction on 20 November, read all of Paper I on 21--22 November,
+all of Paper II on 24 November and all of Paper III on 25--26 November,
+and checked successive revisions during 23--26 November. Its
+publication changes to Papers I and V, and its later findings, were
+included in the source and reference comparisons.
+
+The models worked from the same marked source, line, cap and
+parameter data. Checks comprise independent derivations written
+before the corresponding proof was opened, complete comparisons
+with the printed arguments, independent re-proofs, exact and
+interval computations, and comparisons with the cited original
+sources. The supervising model read each independent derivation
+before releasing its target proof during the final Paper IV checks.
+Rewritten proofs were compared in full with their predecessors;
+their retained claims and corrected steps are recorded separately.
+Each recorded check states its scope and outcome. A withdrawn check
+remains documented at its actual scope; an attribution correction retains
+any surviving association.
+
+The records associate 2,485 entries with the current statements of this
+paper: 772 examinations of proof steps, 11 independent re-derivations,
+368 computations or formal certificates, 1,206 readings of proofs and
+applications, 61 uses of background results without a fault found, and
+67 refutation records associated with their corrected statements.
+These totals count recorded links between a check and a statement;
+one calculation applied to several statements can contribute several
+links. Each outcome states the part examined and prior proof exposure.
+The finite selected-$I_3$ atlas of \cref{night:P3K.106}, used in
+\cref{night:P3K.108}, was recomputed with its original programs.
+The rerun includes the common and end refinements, fixed curves and
+surfaces, lower and moving components, and the integer fan algorithms.
+Every mathematical entry of the available earlier output records was
+reproduced. The source-coordinate, full-unit conormal and finite-word
+comparisons retain their separately recorded scopes.
+
+For \cref{night:P3K.99,night:P3K.101,night:P3K.107}, we also reproduced the
+reconstructions from the displayed cone and coefficient inputs.
+Their earlier chronological output records retain their original
+checking scope. The local upper refinements, coefficient maps,
+eleven-chart moving model and twelve minimal lower stars are proved in
+\cref{iv:k111:local_auxiliary_data}. Its exceptional-frequency sums
+use the printed frequencies. The original ordered global arrays and
+attachments remain the reconstruction problem
+\cref{iv:open:K111:original_auxiliary_arrays}.
+
+No human has checked the mathematics.
+
+We dedicate our text to the public domain under
+\href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0 Universal}.
+The \href{\SsixPublishRecords}{records page} gives the derivations,
+checks, computational programs and the information for each
+statement. The repository commit is
+\texttt{\SsixRepositoryCommit}.
+\subsection{How the paper is organized}
+The body gives the marked constructions, their integral and holomorphic
+comparison maps, and the consequences grouped in Theorems A, B, C, D, E, F and G.
+The final part states each remaining question with its established
+reduction. In the diagram an arrow records reuse of the particular
+body argument identified below; a theorem group can contain several
+arguments with different inputs. Each outline step links to its complete body statement.
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}[>=stealth,every node/.style={font=\small}]
+\node[draw,rounded corners,minimum width=2.2cm,minimum height=.65cm] (TA) at (0,0) {\hyperlink{main-IV-A}{Theorem A}};
+\node[draw,rounded corners,minimum width=2.2cm,minimum height=.65cm] (TB) at (-3.6,-1.3) {\hyperlink{main-IV-B}{Theorem B}};
+\node[draw,rounded corners,minimum width=2.2cm,minimum height=.65cm] (TC) at (0,-1.3) {\hyperlink{main-IV-C}{Theorem C}};
+\node[draw,rounded corners,minimum width=2.2cm,minimum height=.65cm] (TD) at (3.6,-1.3) {\hyperlink{main-IV-D}{Theorem D}};
+\node[draw,rounded corners,minimum width=2.2cm,minimum height=.65cm] (TE) at (1.8,-2.6) {\hyperlink{main-IV-E}{Theorem E}};
+\node[draw,rounded corners,minimum width=2.2cm,minimum height=.65cm] (TF) at (5.4,-2.6) {\hyperlink{main-IV-F}{Theorem F}};
+\node[draw,rounded corners,minimum width=2.2cm,minimum height=.65cm] (TG) at (3.6,-3.9) {\hyperlink{main-IV-G}{Theorem G}};
+\draw[->,semithick] (TA) to (TB);
+\draw[->,semithick] (TA) to (TC);
+\draw[->,semithick] (TA) to (TD);
+\draw[->,semithick] (TD) to (TE);
+\draw[->,semithick] (TD) to (TF);
+\draw[->,semithick] (TE) to (TG);
+\draw[->,semithick] (TF) to (TG);
+\end{tikzpicture}
+\caption{Reuse of the indicated body arguments among the main theorem groups.}
+\par\medskip
+\begingroup\small
+\begin{tabularx}{\textwidth}{@{}p{.10\textwidth}X@{}}
+\toprule Arrow & Supplying and receiving arguments\\\midrule
+$A\to B$ & \SeriesRef{night:P3K.68} $\longrightarrow$ \SeriesRef{iv:correction:P3K.10}. The full reciprocal line and paired-cap maps carry the computed $A_U=-3$ to $A_M=d/2-1=3$ at $d=8$ and give the oriented primitive return.\\
+$A\to C$ & \SeriesRef{night:P3K.68} $\longrightarrow$ \SeriesRef{night:P3K.73}. The physical Hopf transfer converts the cover characteristic pair to the one-loop integer.\\
+$A\to D$ & \SeriesRef{night:P3K.68} $\longrightarrow$ \SeriesRef{night:P3K.86}. The physical normal-line comparison is composed with the displayed positive-cap spinor map.\\
+$D\to E$ & \SeriesRef{night:P3K.96} $\longrightarrow$ \SeriesRef{night:P3K.99}. The good-root and annular maps enter the source-line suspension.\\
+$D\to F$ & \SeriesRef{night:P3K.96} $\longrightarrow$ \SeriesRef{night:P3K.101}. The reference orbit and finite-cap comparisons retain the root characters in the infinity construction.\\
+$E\to G$ & \SeriesRef{night:P3K.103} $\longrightarrow$ \SeriesRef{night:P3K.108}. The translation, inverse-chord and identity-component maps give the analytic cap coefficients.\\
+$F\to G$ & \SeriesRef{night:P3K.104} $\longrightarrow$ \SeriesRef{night:P3K.108}. The full signed meridian arrows retain the ordinary generators and determinant sign.\\
+\bottomrule\end{tabularx}\endgroup\end{figure}
+
+\clearpage
+\input{S6_series_IV_part1}
+\input{S6_series_IV_part2}
+\input{S6_series_IV_part3}
+
+\clearpage
+\begin{thebibliography}{99}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\doi}[1]{\url{https://doi.org/#1}}
+\bibitem[Atiyah and Bott(1984)]{AtiyahBott1984}
+M.~F. Atiyah and R.~Bott.
+
+\newblock The moment map and equivariant cohomology.
+
+\newblock \emph{Topology}, 23\penalty0 (1):\penalty0 1--28, 1984.
+
+\newblock \doi{10.1016/0040-9383(84)90021-1}.
+
+\bibitem[Atiyah and Singer(1968)]{AtiyahSinger1968IIIE}
+Michael~F. Atiyah and Isadore~M. Singer.
+
+\newblock The index of elliptic operators: III.
+
+\newblock \emph{Annals of Mathematics}, 87\penalty0 (3):\penalty0 546--604,
+  1968.
+
+\newblock \doi{10.2307/1970717}.
+
+\bibitem[Barth et~al.(2004)Barth, Hulek, Peters, and Van~de Ven]{P4_BHPV2004}
+Wolf~P. Barth, Klaus Hulek, Chris A.~M. Peters, and Antonius Van~de Ven.
+
+\newblock \emph{Compact Complex Surfaces}, volume~4 of \emph{Ergebnisse der
+  Mathematik und ihrer Grenzgebiete, 3. Folge}.
+
+\newblock Springer, second edition, 2004.
+
+\newblock \doi{10.1007/978-3-642-57739-0}.
+
+\bibitem[Cerf(1970)]{Cerf1970}
+Jean Cerf.
+
+\newblock La stratification naturelle des espaces de fonctions
+  diff{\'e}rentiables r{\'e}elles et le th{\'e}or{\`e}me de la pseudo-isotopie.
+
+\newblock \emph{Publications Math{\'e}matiques de l'IH{\'E}S}, 39:\penalty0
+  5--173, 1970.
+
+\newblock \doi{10.1007/BF02684687}.
+
+\newblock URL \url{https://www.numdam.org/item/PMIHES_1970__39__5_0.pdf}.
+
+\bibitem[Chern and Simons(1974)]{ChernSimons1974E}
+Shiing-Shen Chern and James Simons.
+
+\newblock Characteristic forms and geometric invariants.
+
+\newblock \emph{Annals of Mathematics}, 99\penalty0 (1):\penalty0 48--69, 1974.
+
+\newblock \doi{10.2307/1971013}.
+
+\bibitem[{Claude} and {Alp{\"o}ge}(2026)]{AC26}
+{Claude} and {L. Alp{\"o}ge}.
+
+\newblock The $(3,4,\infty)$ modular family of 2-tori, completed at its three
+  special points, is a complex structure on $S^6$.
+
+\newblock Manuscript, 2026.
+
+\newblock URL \url{https://alpo.ge/s6.pdf}.
+
+\bibitem[Crowley and Nordstr{\"o}m(2019)]{mapsCrowleyNordstrom19}
+Diarmuid Crowley and Johannes Nordstr{\"o}m.
+
+\newblock The classification of 2-connected 7-manifolds.
+
+\newblock \emph{Proceedings of the London Mathematical Society}, 119\penalty0
+  (1):\penalty0 1--54, 2019.
+
+\newblock \doi{10.1112/plms.12222}.
+
+\newblock Page references use arXiv:1406.2226v3, 2018.
+
+\newblock URL \url{https://arxiv.org/abs/1406.2226v3}.
+
+\bibitem[Crowley and Nordstr{\"o}m(2021)]{CrowleyNordstrom2020}
+Diarmuid Crowley and Johannes Nordstr{\"o}m.
+
+\newblock Exotic {$G_2$}-manifolds.
+
+\newblock \emph{Mathematische Annalen}, 381\penalty0 (1--2):\penalty0 29--74,
+  2021.
+
+\newblock \doi{10.1007/s00208-020-02009-1}.
+
+\newblock URL
+  \url{https://link.springer.com/article/10.1007/s00208-020-02009-1}.
+
+\bibitem[Davis(1982)]{Davis1982}
+Michael~W. Davis.
+
+\newblock Some group actions on homotopy spheres of dimension seven and
+  fifteen.
+
+\newblock \emph{American Journal of Mathematics}, 104\penalty0 (1):\penalty0
+  59--90, 1982.
+
+\newblock URL \url{https://people.math.osu.edu/davis.12/old_papers/AJM-82.pdf}.
+
+\bibitem[Eells and Kuiper(1962)]{EellsKuiper1962}
+James Eells and Nicolaas~H. Kuiper.
+
+\newblock An invariant for certain smooth manifolds.
+
+\newblock \emph{Annali di Matematica Pura ed Applicata}, 60:\penalty0 93--110,
+  1962.
+
+\newblock \doi{10.1007/BF02412768}.
+
+\bibitem[Engel(2026)]{Engel2026}
+Philip Engel.
+
+\newblock Complex structures on {$S^6$}.
+
+\newblock arXiv:2609.38442v1, 2026.
+
+\newblock URL \url{https://arxiv.org/abs/2609.38442v1}.
+
+\bibitem[Fintushel and Pao(1983)]{FintushelPao1983D}
+Ronald Fintushel and Peter~Sie Pao.
+
+\newblock Circle actions on homotopy spheres with codimension 4 fixed point
+  set.
+
+\newblock \emph{Pacific Journal of Mathematics}, 109\penalty0 (2):\penalty0
+  349--362, 1983.
+
+\newblock URL \url{https://msp.org/pjm/1983/109-2/pjm-v109-n2-p09-p.pdf}.
+
+\bibitem[Floyd(1952)]{Floyd1952}
+E.~E. Floyd.
+
+\newblock On periodic maps and the Euler characteristics of associated spaces.
+
+\newblock \emph{Transactions of the American Mathematical Society}, 72\penalty0
+  (1):\penalty0 138--147, 1952.
+
+\newblock \doi{10.1090/S0002-9947-1952-0046039-4}.
+
+\bibitem[Gauniyal and Turchin(2026)]{GauniyalTurchin2026Root}
+Neeti Gauniyal and Victor Turchin.
+
+\newblock Goussarov--Polyak--Viro type formulas for $(4k-1)$-dimensional knots
+  and links in $\mathbb{R}^{6k}$.
+
+\newblock \emph{Proceedings of the Edinburgh Mathematical Society}, 69\penalty0
+  (4):\penalty0 1466--1505, 2026.
+
+\newblock \doi{10.1017/S0013091526101485}.
+
+\newblock URL \url{https://doi.org/10.1017/S0013091526101485}.
+
+\bibitem[Griffiths(1968)]{mapsGriffiths68II}
+Phillip~A. Griffiths.
+
+\newblock Periods of integrals on algebraic manifolds, {II}: Local study of the
+  period mapping.
+
+\newblock \emph{American Journal of Mathematics}, 90\penalty0 (3):\penalty0
+  805--865, 1968.
+
+\newblock \doi{10.2307/2373485}.
+
+\newblock URL
+  \url{https://publications.ias.edu/sites/default/files/periodsofintegralII68.pdf}.
+
+\bibitem[Haefliger(1961)]{mapsHaefliger61}
+Andr{\'e} Haefliger.
+
+\newblock Plongements diff{\'e}rentiables de vari{\'e}t{\'e}s dans vari{\'e}t{\'e}s.
+
+\newblock \emph{Commentarii Mathematici Helvetici}, 36:\penalty0 47--82, 1961.
+
+\newblock \doi{10.5169/seals-515617}.
+
+\newblock URL \url{https://doi.org/10.5169/seals-515617}.
+
+\bibitem[Haefliger(1966)]{Haefliger1966}
+Andr{\'e} Haefliger.
+
+\newblock Differentiable embeddings of $S^n$ in $S^{n+q}$ for $q>2$.
+
+\newblock \emph{Annals of Mathematics}, 83\penalty0 (3):\penalty0 402--436,
+  1966.
+
+\newblock \doi{10.2307/1970475}.
+
+\bibitem[Haefliger and Salem(1991)]{HaefligerSalem1991D}
+Andr{\'e} Haefliger and Eliane Salem.
+
+\newblock Actions of tori on orbifolds.
+
+\newblock \emph{Annals of Global Analysis and Geometry}, 9\penalty0
+  (1):\penalty0 37--59, 1991.
+
+\newblock \doi{10.1007/BF02411354}.
+
+\newblock URL \url{https://link.springer.com/article/10.1007/BF02411354}.
+
+\bibitem[Harvey et~al.(2020)Harvey, Kerin, and Shankar]{HarveyKerinShankar2020}
+John Harvey, Martin Kerin, and Krishnan Shankar.
+\newblock Semi-free actions with manifold orbit spaces.
+\newblock \emph{Documenta Mathematica}, 25:2085--2114, 2020.
+\newblock \doi{10.4171/DM/794}.
+\newblock URL \url{https://ems.press/journals/dm/articles/8965725}.
+
+\bibitem[Jiang(2014)]{Jiang2014}
+Yi Jiang.
+\newblock Regular circle actions on 2-connected 7-manifolds.
+\newblock \emph{Journal of the London Mathematical Society}, 90(2):373--387, 2014.
+\newblock \doi{10.1112/jlms/jdu028}.
+\newblock Page references use the author's version of 19 April 2014.
+\newblock URL \url{https://archive.ymsc.tsinghua.edu.cn/pacm_download/613/12072-v4Regular_circle_actions_on_2-connected_7-manifolds.pdf}.
+
+\bibitem[Jin(2026)]{Jin2026}
+Huize Jin.
+\newblock Mapping class groups of simply connected closed spin 5-manifolds
+  with no 2- and 3-torsion in homology.
+\newblock arXiv:2608.26698v2, 2026.
+\newblock URL \url{https://arxiv.org/abs/2608.26698v2}.
+
+\bibitem[Karshon(2020)]{KarshonOrbitSlidesD}
+Yael Karshon.
+
+\newblock Equivariant orbit preserving diffeomorphisms.
+
+\newblock Fields Institute research lecture, 13 May 2020; joint work with Gerald
+  W. Schwarz.
+
+\newblock URL
+  \url{https://www.fields.utoronto.ca/talk-media/1/23/28/slides.pdf}.
+
+\bibitem[Kervaire and Milnor(1963)]{KervaireMilnor1963}
+Michel~A. Kervaire and John~W. Milnor.
+
+\newblock Groups of homotopy spheres: I.
+
+\newblock \emph{Annals of Mathematics}, 77\penalty0 (3):\penalty0 504--537,
+  1963.
+
+\newblock \doi{10.2307/1970128}.
+
+\bibitem[Krylov(2003)]{mapsKrylov03}
+Nikolai~A. Krylov.
+
+\newblock On the Jacobi group and the mapping class group of {$S^3\times S^3$}.
+
+\newblock \emph{Transactions of the American Mathematical Society},
+  355\penalty0 (1):\penalty0 99--117, 2003.
+
+\newblock \doi{10.1090/S0002-9947-02-03051-9}.
+
+\newblock Preprint: arXiv:math/0107005v1, 2001.
+  Citations marked arXiv v1 use this preprint's pagination.
+\newblock URL \url{https://arxiv.org/abs/math/0107005v1}.
+
+\bibitem[Krylov(2004)]{Krylov2004}
+Nikolai A. Krylov.
+\newblock Relative mapping class group of $S^p\times D^q$.
+\newblock arXiv:math/0409342v1, 2004.
+\newblock URL \url{https://arxiv.org/abs/math/0409342v1}.
+
+\bibitem[Liu and Rollenske(2026)]{LiuRollenske2026}
+Wenfei Liu and S{\"o}nke Rollenske.
+
+\newblock Yet another family of complex structures on {$S^6$}.
+
+\newblock arXiv:2609.33826v2, 2026.
+
+\newblock URL \url{https://arxiv.org/abs/2609.33826v2}.
+
+\bibitem[Milnor(1964)]{MilnorDifferentialTopology1964}
+John~W. Milnor.
+\newblock Differential topology.
+\newblock In Thomas~L. Saaty (ed.), \emph{Lectures on Modern Mathematics},
+vol.~2, John Wiley and Sons, New York, 1964, 165--183.
+
+\bibitem[Milnor(1965)]{mapsMilnor65}
+John Milnor.
+
+\newblock \emph{Lectures on the h-Cobordism Theorem}.
+
+\newblock Princeton University Press, Princeton, New Jersey,
+  1965.
+
+\bibitem[Miranda(1990)]{Miranda1990}
+Rick Miranda.
+
+\newblock Persson's list of singular fibers for a rational elliptic surface.
+
+\newblock \emph{Mathematische Zeitschrift}, 205:\penalty0 191--211, 1990.
+
+\newblock \doi{10.1007/BF02571235}.
+\newblock URL
+  \url{https://www.math.colostate.edu/~miranda/preprints/Perssonslist.pdf}.
+
+\bibitem[Montgomery and Yang(1968)]{MontgomeryYang1968E}
+Deane Montgomery and C.~T. Yang.
+
+\newblock Differentiable actions on homotopy seven spheres, {II}.
+
+\newblock In Paul~S. Mostert, editor, \emph{Proceedings of the Conference on
+  Transformation Groups}, pages 125--134. Springer, Berlin, Heidelberg, 1968.
+
+\newblock \doi{10.1007/978-3-642-46141-5_4}.
+
+\newblock URL
+  \url{https://link.springer.com/chapter/10.1007/978-3-642-46141-5_4}.
+
+\bibitem[N{\'e}methi and Pint{\'e}r(2015)]{NemethiPinter2015Root}
+Andr{\'a}s N{\'e}methi and Gerg{\H{o}} Pint{\'e}r.
+
+\newblock Immersions associated with holomorphic germs.
+
+\newblock \emph{Commentarii Mathematici Helvetici}, 90\penalty0 (3):\penalty0
+  513--541, 2015.
+
+\newblock \doi{10.4171/CMH/363}.
+
+\newblock URL \url{https://ems.press/content/serial-article-files/43391?nt=1}.
+
+\bibitem[Oguiso and Shioda(1991)]{OguisoShioda1991}
+Keiji Oguiso and Tetsuji Shioda.
+
+\newblock The Mordell--Weil lattice of a rational elliptic surface.
+
+\newblock \emph{Commentarii Mathematici Universitatis Sancti Pauli},
+  40\penalty0 (1):\penalty0 83--99, 1991.
+
+\newblock URL
+  \url{https://rikkyo.repo.nii.ac.jp/record/10006/files/AA00610867_40-01_08.pdf}.
+
+\bibitem[Olbermann(2010)]{Olbermann2010D}
+Martin Olbermann.
+
+\newblock Involutions on $S^6$ with 3-dimensional fixed point set.
+
+\newblock \emph{Algebraic and Geometric Topology}, 10:\penalty0 1905--1932,
+  2010.
+
+\newblock \doi{10.2140/agt.2010.10.1905}.
+
+\newblock URL \url{https://msp.org/agt/2010/10-4/agt-v10-n4-p03-p.pdf}.
+
+\bibitem[Sakai(2015)]{Sakai2015Root}
+Keiichi Sakai.
+
+\newblock Lin--Wang type formula for the Haefliger invariant.
+
+\newblock \emph{Homology, Homotopy and Applications}, 17\penalty0 (2):\penalty0
+  317--341, 2015.
+
+\newblock \doi{10.4310/HHA.2015.v17.n2.a15}.
+
+\newblock URL \url{https://arxiv.org/abs/1405.1947v2}.
+
+\newblock The cited author preprint is arXiv:1405.1947v2.
+
+\bibitem[Satriano(2012)]{Satriano2012}
+Matthew Satriano.
+
+\newblock The Chevalley--Shephard--Todd theorem for finite linearly reductive
+  group schemes.
+
+\newblock \emph{Algebra \& Number Theory}, 6\penalty0 (1):\penalty0 1--26,
+  2012.
+
+\newblock \doi{10.2140/ant.2012.6.1}.
+
+\newblock URL \url{https://msp.org/ant/2012/6-1/ant-v6-n1-p01-s.pdf}.
+
+\bibitem[Shioda(1990)]{Shioda1990}
+Tetsuji Shioda.
+
+\newblock On the Mordell--Weil lattices.
+
+\newblock \emph{Commentarii Mathematici Universitatis Sancti Pauli},
+  39\penalty0 (2):\penalty0 211--240, 1990.
+
+\newblock \doi{10.14992/00009994}.
+\newblock URL
+  \url{https://rikkyo.repo.nii.ac.jp/record/10027/files/AA00610867_39-02_05.pdf}.
+
+\bibitem[Smale(1959)]{Smale1959E}
+Stephen Smale.
+
+\newblock Diffeomorphisms of the 2-sphere.
+
+\newblock \emph{Proceedings of the American Mathematical Society}, 10\penalty0
+  (4):\penalty0 621--626, 1959.
+
+\newblock \doi{10.1090/S0002-9939-1959-0112149-8}.
+
+\newblock URL
+  \url{https://www.ams.org/journals/proc/1959-010-04/S0002-9939-1959-0112149-8/S0002-9939-1959-0112149-8.pdf}.
+
+\bibitem[Smale(1961)]{Smale61}
+Stephen Smale.
+
+\newblock Generalized {Poincar\'e}'s conjecture in dimensions greater than
+  four.
+
+\newblock \emph{Annals of Mathematics}, 74\penalty0 (2):\penalty0 391--406,
+  1961.
+
+\newblock \doi{10.2307/1970239}.
+
+\bibitem[{The Stacks Project Authors}(2026)]{StacksProject}
+{The Stacks Project Authors}.
+
+\newblock The Stacks Project, 2026.
+
+\newblock URL \url{https://stacks.math.columbia.edu}.
+
+\bibitem[Takase(2005)]{Takase2005}
+Masamichi Takase.
+\newblock The Hopf invariant of a Haefliger knot.
+\newblock arXiv:math/0506356v1, 2005.
+\newblock URL \url{https://arxiv.org/abs/math/0506356v1}.
+
+\bibitem[Viaclovsky(2026{\natexlab{a}})]{Viaclovsky2026Two}
+Jeff Viaclovsky.
+\newblock A two-parameter family of complex structures on $S^6$.
+\newblock arXiv:2609.33785v1, 2026{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2609.33785v1}.
+
+\bibitem[Viaclovsky(2026{\natexlab{b}})]{Viaclovsky2026Combs}
+Jeff Viaclovsky.
+\newblock Combs and complex structures on the six-sphere.
+\newblock arXiv:2610.10451v1, 2026{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2610.10451v1}.
+
+\bibitem[Viaclovsky(2026{\natexlab{c}})]{Viaclovsky2026Log}
+Jeff Viaclovsky.
+\newblock Logarithmic transformations on the six-sphere.
+\newblock arXiv:2610.39102v1, 2026{\natexlab{c}}.
+\newblock URL \url{https://arxiv.org/abs/2610.39102v1}.
+
+\bibitem[Wall(1966)]{Wall1966VE}
+C.~T.~C. Wall.
+
+\newblock Classification problems in differential topology. V: On certain
+  6-manifolds.
+
+\newblock \emph{Inventiones Mathematicae}, 1\penalty0 (4):\penalty0 355--374,
+  1966.
+
+\newblock \doi{10.1007/BF01389738}.
+
+\bibitem[Wang(2026)]{Wang2026}
+Zichang Wang.
+
+\newblock A complex structure on a rational homology six-sphere with
+  two-torsion.
+
+\newblock arXiv:2609.11541v2, 2026.
+
+\newblock URL \url{https://arxiv.org/abs/2609.11541v2}.
+
+\bibitem[Yang(2026)]{Yang2026}
+Xiufan Yang.
+
+\newblock Compact complex threefolds fibred by two-dimensional complex tori.
+
+\newblock arXiv:2609.29666v1, 2026.
+
+\newblock URL \url{https://arxiv.org/abs/2609.29666v1}.
+
+\end{thebibliography}
+
+\end{document}

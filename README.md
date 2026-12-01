@@ -5,17 +5,20 @@ Levent Alpöge ([AC26], <https://alpo.ge/s6.pdf>). The main result of the work i
 (3,4,∞) family. The repository also holds the research runs behind them, their programs and check records, and the
 earlier workbench, course and survey.
 
-State of this page: 22 November 2026.
+State of this page: 1 December 2026.
 
 ## The five papers: *The (3,4,∞) family of complex six-spheres*
 
-| Paper | State | Newest source here |
-|---|---|---|
-| I. Periods, moduli and the two ends | Revision and checks finished on 21 November; submitted to Hexagon on 22 November and not yet published | [TeX](pro_returns/S6_SERIES_PUBLISH_checkpoint_34_20261122T1301Z/S6_SERIES_PUBLISH_I.tex), [PDF](pro_returns/S6_SERIES_PUBLISH_checkpoint_21_20261122T0026Z/S6_SERIES_PUBLISH_I.pdf) |
-| II. Torus-fibred threefolds and the sign theorem | All 198 required further checks done; editing and the page-by-page reading are under way | [TeX](pro_returns/S6_SERIES_PUBLISH_checkpoint_34_20261122T1301Z/S6_SERIES_PUBLISH_II.tex) (the [PDF of 20 November](pro_returns/S6_SERIES_GRIND_checkpoint_10_20261120T0211Z/S6_SERIES_GRIND_II.pdf) is older) |
-| III. Maps and the resulting manifolds | Consolidated draft of 20 November; publication revision not begun | [TeX](pro_returns/S6_SERIES_PUBLISH_checkpoint_34_20261122T1301Z/S6_SERIES_PUBLISH_III.tex), [PDF](pro_returns/S6_SERIES_GRIND_checkpoint_10_20261120T0211Z/S6_SERIES_GRIND_III.pdf) |
-| IV. Smooth monodromy in the group of homotopy seven-spheres | Consolidated draft of 20 November; publication revision not begun | [TeX](pro_returns/S6_SERIES_PUBLISH_checkpoint_34_20261122T1301Z/S6_SERIES_PUBLISH_IV.tex), [PDF](pro_returns/S6_SERIES_GRIND_checkpoint_10_20261120T0211Z/S6_SERIES_GRIND_IV.pdf) |
-| V. Complex fourfolds from the family | Published: [hexagon:2611.00742](https://hexagonmath.org/2611.00742); version 3 submitted | [TeX](pro_returns/S6_SERIES_PUBLISH_checkpoint_34_20261122T1301Z/S6_SERIES_PUBLISH_V.tex), [PDF](pro_returns/S6_SERIES_PUBLISH_checkpoint_21_20261122T0026Z/S6_SERIES_PUBLISH_V.pdf) |
+| Paper | Hexagon | Pages | Statements | Recorded checks |
+|---|---|---:|---:|---:|
+| [I. Periods, moduli and the two ends](papers/I/README.md) | [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 2 in preparation | 343 | 333 | 2,370 |
+| [II. Torus-fibred threefolds and the sign theorem](papers/II/README.md) | Hexagon, version 1 in preparation | 787 | 482 | 3,484 |
+| [III. Maps and the resulting manifolds](papers/III/README.md) | Hexagon, version 1 in preparation | 705 | 249 | 1,357 |
+| [IV. Smooth monodromy in the group of homotopy seven-spheres](papers/IV/README.md) | Hexagon, version 1 in preparation | 1,822 | 232 | 2,485 |
+| [V. Complex fourfolds from the family](papers/V/README.md) | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 4 in preparation | 177 | 120 | 1,003 |
+
+[`papers/`](papers/README.md) has, for each paper, the deposited text, its statements with permanent tags, every recorded check, the
+sources and the programs.
 
 [`RECORDS.md`](RECORDS.md) gives, for each paper and version, the commit, the records, the programs and their
 checksums. It is the address the papers cite.
@@ -28,12 +31,12 @@ versions of the statements.
 **Every proof here was produced by AI and has been checked only by AI. No human mathematician has checked the
 mathematics.**
 
-- Each paper has a check record (`S6_SERIES_PUBLISH_checks_<paper>.md`), and
-  [`CHECK_EVENTS.tsv`](pro_returns/S6_SERIES_PUBLISH_checkpoint_34_20261122T1301Z/CHECK_EVENTS.tsv) lists every check
-  by statement, with the model, the kind of check and its outcome. A targeted proof check, an independent
+- For each paper, `CHECK_EVENTS.tsv` in its folder of [`papers/`](papers/README.md) lists every check by the statement's
+  tag, with the model, its setting, the kind of check and its outcome. A targeted proof check, an independent
   re-derivation and a computation are different events and are recorded as such.
-- Refuted statements are recorded with their corrections. In Paper II, the revision of 22 November refuted two
-  earlier statements by one explicit compact fibration (tag P205) and corrected both: an elliptic conductor has one
+- Refuted statements are recorded with their corrections: in the check events, 107 refutations of earlier forms. Paper IV prints 31
+  theorems whose earlier forms had a wrong sign, value or scope; the printed statements are the corrected ones. In Paper II, the
+  revision of 22 November refuted two earlier statements by one explicit compact fibration (tag P205) and corrected both: an elliptic conductor has one
   or two image curves, where the draft said one (tag 02Y6), and the exclusion of ordinary double curves needs
   positive Euler number (tag 02XE).
 - In the material of August to October, "verified", "proved" and "closed" are that workbench's own labels. It
@@ -62,11 +65,16 @@ The construction is not ours. These works are credited in the papers statement b
 - Liu and Rollenske, *Yet another family of complex structures on S^6*:
   [arXiv:2609.33826](https://arxiv.org/abs/2609.33826).
 - Mandal: [arXiv:2609.27929](https://arxiv.org/abs/2609.27929).
+- Guo, Fang and Lu, *A complex structure on S^2×S^4*: [arXiv:2609.05504](https://arxiv.org/abs/2609.05504).
+- Liang, Liu and Zhang, *Remarks on the complex structures on P^3 and S^2×S^4*: [arXiv:2608.29651](https://arxiv.org/abs/2608.29651).
+- Popovici and Ugarte, *Higher-page Jacobian and Albanese tori*: [arXiv:2610.02109](https://arxiv.org/abs/2610.02109); their
+  Question 1.5 is answered by Proposition 13.14 of Paper I.
+- Liu, Xia and Xu, *Exotic complex structure on CP^6*: [arXiv:2611.38819](https://arxiv.org/abs/2611.38819).
 
 The complete bibliography is
-[`S6_SERIES_PUBLISH_references.bib`](pro_returns/S6_SERIES_PUBLISH_checkpoint_34_20261122T1301Z/S6_SERIES_PUBLISH_references.bib).
+[`S6_SERIES_PUBLISH_references.bib`](pro_returns/S6_SERIES_PUBLISH_final_20261201T1240Z/S6_SERIES_PUBLISH_references.bib).
 
-## The runs, 12 to 22 November 2026
+## The runs, 12 November to 1 December 2026
 
 All are by GPT-6 Astra (OpenAI, ChatGPT Pro mode). Each folder has the prompt as sent.
 
@@ -83,7 +91,8 @@ All are by GPT-6 Astra (OpenAI, ChatGPT Pro mode). Each folder has the prompt as
 | S6_09_PAPERS | Three papers with the proofs in them | [final](pro_returns/S6_09_PAPERS_final_20261117T0601Z/) |
 | S6_10_PAPERS | The papers rewritten for their readers | [checkpoint 15](pro_returns/S6_10_PAPERS_checkpoint_15_20261119T1045Z/) |
 | S6_SERIES_GRIND | Everything consolidated into the series of five | [checkpoint 10](pro_returns/S6_SERIES_GRIND_checkpoint_10_20261120T0211Z/) |
-| S6_SERIES_PUBLISH | Publication revision and further checks, still running | [checkpoint 34](pro_returns/S6_SERIES_PUBLISH_checkpoint_34_20261122T1301Z/) |
+| S6_SERIES_PUBLISH | Publication revision and further checks of all five papers | [final](pro_returns/S6_SERIES_PUBLISH_final_20261201T1240Z/) |
+| S6_PAPER_V4 | Version 4 of Paper V, adjusted to the texts of Papers I to IV | [final](pro_returns/S6_PAPER_V4_final_20261130T2122Z/) |
 
 [`pro_returns/Q03_DEPOSIT_20261115T0022Z/`](pro_returns/Q03_DEPOSIT_20261115T0022Z/) is a separate result on
 scheduling, unrelated to S^6. It was not submitted, because Jansen
@@ -107,6 +116,7 @@ The notes written when the first two runs returned, with their results and revie
 
 | Folder | Contents |
 |---|---|
+| [`papers/`](papers/README.md) | The five papers as deposited, with their statements, checks, sources and programs |
 | [`RECORDS.md`](RECORDS.md) | The standing records page of the five papers |
 | [`pro_returns/`](pro_returns/) | The returns, one folder per prompt or checkpoint. From 22 November a new folder holds the deliverables: papers, reports, registers and programs |
 | [`reviews/`](reviews/) | Claude's intakes, reviews and recomputations, with the series design and the route notes |
