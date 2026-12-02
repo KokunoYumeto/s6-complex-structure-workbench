@@ -12,11 +12,11 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 | Paper | Version | Commit of the records |
 |---|---|---|
-| [I](#paper-i) | [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 2 (prepared 1 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402`; version 1: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
-| [II](#paper-ii) | Hexagon, version 1 (prepared 1 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
-| [III](#paper-iii) | Hexagon, version 1 (prepared 1 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
-| [IV](#paper-iv) | Hexagon, version 1 (prepared 1 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
-| [V](#paper-v) | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 4 (prepared 1 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402`; versions 1 to 3: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
+| [I](#paper-i) | [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 2 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402`; version 1: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
+| [II](#paper-ii) | [hexagon:2612.00159](https://hexagonmath.org/2612.00159), version 1 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
+| [III](#paper-iii) | [hexagon:2612.00163](https://hexagonmath.org/2612.00163), version 1 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
+| [IV](#paper-iv) | [hexagon:2612.00165](https://hexagonmath.org/2612.00165), version 1 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
+| [V](#paper-v) | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 4 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402`; versions 1 to 3: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
 
 ## Paper I
 
@@ -235,7 +235,7 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 ## Paper II
 
-*Torus-fibred threefolds and the sign theorem.* Hexagon. Read it: [page](papers/II/README.md), [PDF](papers/II/v1/S6_series_II.pdf).
+*Torus-fibred threefolds and the sign theorem.* [hexagon:2612.00159](https://hexagonmath.org/2612.00159). Read it: [page](papers/II/README.md), [PDF](papers/II/v1/S6_series_II.pdf).
 
 ### Version 1 (2 December 2026)
 
@@ -419,7 +419,7 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 ## Paper III
 
-*Maps and the resulting manifolds.* Hexagon. Read it: [page](papers/III/README.md), [PDF](papers/III/v1/S6_series_III.pdf).
+*Maps and the resulting manifolds.* [hexagon:2612.00163](https://hexagonmath.org/2612.00163). Read it: [page](papers/III/README.md), [PDF](papers/III/v1/S6_series_III.pdf).
 
 ### Version 1 (2 December 2026)
 
@@ -623,7 +623,7 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 ## Paper IV
 
-*Smooth monodromy in the group of homotopy seven-spheres.* Hexagon. Read it: [page](papers/IV/README.md), [PDF](papers/IV/v1/S6_series_IV.pdf).
+*Smooth monodromy in the group of homotopy seven-spheres.* [hexagon:2612.00165](https://hexagonmath.org/2612.00165). Read it: [page](papers/IV/README.md), [PDF](papers/IV/v1/S6_series_IV.pdf).
 
 ### Version 1 (2 December 2026)
 

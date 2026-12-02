@@ -5,17 +5,17 @@ Levent Alpöge ([AC26], <https://alpo.ge/s6.pdf>). The main result of the work i
 (3,4,∞) family. The repository also holds the research runs behind them, their programs and check records, and the
 earlier workbench, course and survey.
 
-State of this page: 1 December 2026.
+State of this page: 2 December 2026.
 
 ## The five papers: *The (3,4,∞) family of complex six-spheres*
 
 | Paper | Hexagon | Pages | Statements | Recorded checks |
 |---|---|---:|---:|---:|
-| [I. Periods, moduli and the two ends](papers/I/README.md) | [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 2 in preparation | 343 | 333 | 2,370 |
-| [II. Torus-fibred threefolds and the sign theorem](papers/II/README.md) | Hexagon, version 1 in preparation | 787 | 482 | 3,484 |
-| [III. Maps and the resulting manifolds](papers/III/README.md) | Hexagon, version 1 in preparation | 705 | 249 | 1,357 |
-| [IV. Smooth monodromy in the group of homotopy seven-spheres](papers/IV/README.md) | Hexagon, version 1 in preparation | 1,822 | 232 | 2,485 |
-| [V. Complex fourfolds from the family](papers/V/README.md) | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 4 in preparation | 177 | 120 | 1,003 |
+| [I. Periods, moduli and the two ends](papers/I/README.md) | [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 2 | 343 | 333 | 2,370 |
+| [II. Torus-fibred threefolds and the sign theorem](papers/II/README.md) | [hexagon:2612.00159](https://hexagonmath.org/2612.00159), version 1 | 787 | 482 | 3,484 |
+| [III. Maps and the resulting manifolds](papers/III/README.md) | [hexagon:2612.00163](https://hexagonmath.org/2612.00163), version 1 | 705 | 249 | 1,357 |
+| [IV. Smooth monodromy in the group of homotopy seven-spheres](papers/IV/README.md) | [hexagon:2612.00165](https://hexagonmath.org/2612.00165), version 1 | 1,822 | 232 | 2,485 |
+| [V. Complex fourfolds from the family](papers/V/README.md) | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 4 | 177 | 120 | 1,003 |
 
 [`papers/`](papers/README.md) has, for each paper, the deposited text, its statements with permanent tags, every recorded check, the
 sources and the programs.
