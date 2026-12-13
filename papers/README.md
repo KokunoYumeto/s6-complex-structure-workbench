@@ -11,6 +11,9 @@
 | [V. Complex fourfolds from the family](V/README.md) | 177 | 120 | 1,003 | 44 | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 4: deposited 2 December 2026 |
 | **together** | 3,834 | 1,416 | 10,699 | 687 | |
 
+
+**Newer versions.** [I](I/README.md): version 3, [hexagon:2611.00851](https://hexagonmath.org/2611.00851) version 5 on Hexagon, 13 December 2026; 418 pages, 359 statements; [V](V/README.md): version 5, [hexagon:2611.00742](https://hexagonmath.org/2611.00742) version 6 on Hexagon, 13 December 2026; 203 pages, 120 statements. Each version's `PROVENANCE.md` says what changed and who wrote and checked it. The table above gives the versions of 2 December 2026.
+
 | Paper | Main result | Uses |
 |---|---|---|
 | I | Exact periods, moduli, fibre strata and the two ends | |
