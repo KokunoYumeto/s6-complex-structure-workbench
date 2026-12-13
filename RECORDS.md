@@ -12,15 +12,24 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 | Paper | Version | Commit of the records |
 |---|---|---|
-| [I](#paper-i) | [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 2 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402`; version 1: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
+| [I](#paper-i) | [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 3 (13 December 2026; version 5 on Hexagon) | `f12169ef2ed208810e2480e6dc8b2dd00cc379e0`; version 2: `49c514675670f2b67f81876b9e40985bea45a402`; version 1: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
 | [II](#paper-ii) | [hexagon:2612.00159](https://hexagonmath.org/2612.00159), version 1 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
 | [III](#paper-iii) | [hexagon:2612.00163](https://hexagonmath.org/2612.00163), version 1 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
 | [IV](#paper-iv) | [hexagon:2612.00165](https://hexagonmath.org/2612.00165), version 1 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
-| [V](#paper-v) | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 4 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402`; versions 1 to 3: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
+| [V](#paper-v) | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 5 (13 December 2026; version 6 on Hexagon) | `f12169ef2ed208810e2480e6dc8b2dd00cc379e0`; version 4: `49c514675670f2b67f81876b9e40985bea45a402`; versions 1 to 3: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
 
 ## Paper I
 
-*Periods, moduli and the two ends.* [hexagon:2611.00851](https://hexagonmath.org/2611.00851). Read it: [page](papers/I/README.md), [PDF](papers/I/v2/S6_series_I.pdf).
+*Periods, moduli and the two ends.* [hexagon:2611.00851](https://hexagonmath.org/2611.00851). Read it: [page](papers/I/README.md), [PDF](papers/I/v3/S6_series_I.pdf).
+
+### Version 3 (13 December 2026)
+
+- Text and records: [`papers/I/v3`](papers/I/README.md): 418 pages, 359 statements; version 5 of [hexagon:2611.00851](https://hexagonmath.org/2611.00851), deposited 13 December 2026.
+- Commit of the files: `f12169ef2ed208810e2480e6dc8b2dd00cc379e0`.
+- The paper prints the commit of version 2's records, `49c514675670f2b67f81876b9e40985bea45a402`. The records and programs at that commit (the section below) concern the statements in their version 2 form.
+- The statement numbers of version 2 and version 3, tag by tag: [`papers/I/v3/NUMBERS_FROM_v2.tsv`](papers/I/v3/NUMBERS_FROM_v2.tsv). Every statement of version 2 is still in version 3 under its tag; 26 statements are new (E050, IA29 to IA33, IE01 to IE20).
+- What changed, and who wrote and checked what: [`papers/I/v3/PROVENANCE.md`](papers/I/v3/PROVENANCE.md). No human has checked the mathematics.
+- Checksums: [`papers/I/v3/MANIFEST.sha256`](papers/I/v3/MANIFEST.sha256).
 
 ### Version 2 (2 December 2026)
 
@@ -878,7 +887,16 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 ## Paper V
 
-*Complex fourfolds from the family.* [hexagon:2611.00742](https://hexagonmath.org/2611.00742). Read it: [page](papers/V/README.md), [PDF](papers/V/v4/S6_series_V.pdf).
+*Complex fourfolds from the family.* [hexagon:2611.00742](https://hexagonmath.org/2611.00742). Read it: [page](papers/V/README.md), [PDF](papers/V/v5/S6_series_V.pdf).
+
+### Version 5 (13 December 2026)
+
+- Text and records: [`papers/V/v5`](papers/V/README.md): 203 pages, 120 statements; version 6 of [hexagon:2611.00742](https://hexagonmath.org/2611.00742), deposited 13 December 2026.
+- Commit of the files: `f12169ef2ed208810e2480e6dc8b2dd00cc379e0`.
+- The paper prints the commit of version 4's records, `49c514675670f2b67f81876b9e40985bea45a402`. The records and programs at that commit (the section below) concern the statements in their version 4 form.
+- The statement numbers of version 4 and version 5, tag by tag: [`papers/V/v5/NUMBERS_FROM_v4.tsv`](papers/V/v5/NUMBERS_FROM_v4.tsv). Every statement of version 4 is still in version 5 under its tag; no statement is new.
+- What changed, and who wrote and checked what: [`papers/V/v5/PROVENANCE.md`](papers/V/v5/PROVENANCE.md). No human has checked the mathematics.
+- Checksums: [`papers/V/v5/MANIFEST.sha256`](papers/V/v5/MANIFEST.sha256).
 
 ### Version 4 (2 December 2026)
 
@@ -1051,6 +1069,7 @@ The numbers and pages are those of the editions of 20 November.
 - 22 November 2026: checksum lists for Papers I and V, the folder of version 2's revision, and Paper V's
   cross-references added.
 - 1 December 2026: the five papers in the versions of 2 December, with their records in `papers/`; the sections of the earlier versions of Papers I and V stand below the new ones, unchanged.
+- 13 December 2026: version 3 of Paper I and version 5 of Paper V, with their files in `papers/` and the correspondence of statement numbers; the sections of the earlier versions stand below the new ones, unchanged.
 
 ---
 
