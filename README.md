@@ -78,6 +78,11 @@ The complete bibliography is
 
 All are by GPT-6 Astra (OpenAI, ChatGPT Pro mode). Each folder has the prompt as sent.
 
+The folders in [`pro_returns/`](pro_returns/) are raw records: each run's checkpoints and returns as they came back, kept
+for provenance. They are not papers. They hold earlier versions of the statements, and many of their texts cite works by the
+runs' own keys with no bibliography entry. The papers are in [`papers/`](papers/README.md), each with its complete
+bibliography; cite those.
+
 | Run | What it did | Newest here |
 |---|---|---|
 | S6_01_INVARIANTS | Hodge, Bott–Chern and Aeppli numbers, tangent cohomology, Picard twists | [return](pro_returns/S6_01_INVARIANTS/) |
