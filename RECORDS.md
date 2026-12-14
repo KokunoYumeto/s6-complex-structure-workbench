@@ -3,6 +3,7 @@
 This page is the standing address for the records and programs of the five papers *The (3,4,∞) family of complex
 six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and the papers' references to one another lead here.
 
+- Find an archived program by filename in the [program index for Papers III, IV and V](papers/programs/README.md).
 - The text of each paper, its statements with permanent tags, its checks, sources and programs are in [`papers/`](papers/README.md).
 - For each version this page gives a pinned commit of `main`, the records and programs at that commit, and a SHA-256 list of the files the version
   names. The list identifies the files independently of any commit.
