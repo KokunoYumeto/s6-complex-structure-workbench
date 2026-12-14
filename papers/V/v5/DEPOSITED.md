@@ -1,1 +1,3 @@
 Deposited as hexagon:2611.00742, version 6 on Hexagon (version 5 of paper V in this repository), on 13 December 2026. This folder is not edited any more: a correction is a new version.
+
+One exception, on 14 December 2026: two lines were removed from the bibliography of `S6_series_V.tex`, the addresses of online copies of two books (Freudenthal's *Selecta*, given with his 1942 paper, and the *Topological Library*, Part I, given with Pontrjagin's 1955 monograph). The entries themselves are unchanged. `S6_series_V.pdf` and the deposit still print the addresses; the next version drops them. `MANIFEST.sha256` gives the new checksums. The files as deposited are at the commit named in `RECORDS.md`.
