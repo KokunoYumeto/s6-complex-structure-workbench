@@ -1,8 +1,49 @@
 # Paper IV: Smooth monodromy in the group of homotopy seven-spheres
 
-*The (3,4,∞) family of complex six-spheres*, paper IV of five. Version 1, [hexagon:2612.00165](https://hexagonmath.org/2612.00165): deposited 2 December 2026. 1822 pages, 232 numbered statements, 2,485 recorded checks.
+*The (3,4,∞) family of complex six-spheres*, paper IV of five. Version 2: published on [openmaths.org](https://openmaths.org/research/papers/s6-iv/) on 14 December 2026, with its title page and abstract changed on 15 December 2026; not on Hexagon. 1949 pages, 413 numbered statements. Title of this version: *IV. All twenty-eight Kervaire–Milnor classes from Engel's cusp fans and Jin's transfer to the Eells–Kuiper invariant*. Version 1, [hexagon:2612.00165](https://hexagonmath.org/2612.00165): deposited 2 December 2026. 1822 pages, 232 numbered statements, 2,485 recorded checks.
 
-We compute smooth monodromy of marked torus-fibred complex six-spheres as elements of the group of oriented homotopy seven-spheres, $\Theta_7\simeq\mathbb Z/28$. The physical circle line and an oriented cap construction express the return as $(4k-\ell)/24$ modulo $28$, where $k$ is its cubic Chern number and $\ell$ its mixed Pontryagin number. Explicit source, line and endpoint maps determine these integers for scalar loops and loops in the elliptic source. For every ordered lattice-basis cusp fan, a terminating sequence of integral prism calculations computes the return. We construct scalar and source families whose fans realize all twenty-eight classes, families whose fan images have sixteen or eight elements, and selected-infinity families whose image is exactly the fourteen odd residues. The formulas include both primitive norm signs, the specified finite characters and complete annular reference maps. We determine the exact parameter degrees, the classes induced by positive covers, and the resulting obstructions to product mapping tori. The final part records the remaining attachment questions and their proved reductions.
+Varying the cusp fan in the selected $I_3$ family realizes all twenty-eight Kervaire–Milnor classes for every reduced cap allowed in Theorem G.
+
+For cubic and mixed Pontryagin numbers $(k,\ell)$ of the physical circle line, the return is $A=(4k-\ell)/24$ modulo $28$, with Eells–Kuiper invariant $A/28$ modulo $\mathbb Z$. A terminating integral fan algorithm gives every class; other stated families give sixteen, eight or the fourteen odd classes. The fixed Liu–Rollenske data require two parameter turns. Viaclovsky's comb smoothing has identity return.
+
+## Version 2 (14 December 2026)
+
+The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on [openmaths.org](https://openmaths.org/research/papers/s6-iv/) as version 2, the same PDF as here. 1949 pages, 413 numbered statements, 183 of them new. Its title page, abstract and PDF metadata title were changed on 15 December 2026: the title page and the metadata title carry only the title, and the abstract keeps its result sentences without those that only say whose theorems are used. Not deposited on Hexagon.
+
+What changed since version 1, and who wrote and checked what: [`v2/PROVENANCE.md`](v2/PROVENANCE.md). No human has checked the mathematics.
+
+### Main theorems
+
+- **Theorem A** (tag `03KJ`, p. 8): The physical transfer and the reference return
+- **Theorem B** (tag `03KK`, p. 9): Primitive generators, the source catalogue and the fixed-edge flop
+- **Theorem C** (tag `03KL`, p. 10): Scalar returns on every ordered cusp fan
+- **Theorem D** (tag `03KM`, p. 11): The marked source loops and their exact parameter degrees
+- **Theorem E** (tag `03KN`, p. 12): The E6 order-three loops with sixteen fan values
+- **Theorem F** (tag `03KO`, p. 13): The E6 selected-infinity loops and all odd residues
+- **Theorem G** (tag `03KP`, p. 13): The selected-I3 loop realizes every class for every reduced cap
+- **Theorem H** (tag `03K8`, p. 14): The Liu–Rollenske covering parameter
+
+### Left open in the paper
+
+- Open problem 32.1 (tag `02VN`, p. 1914): Remaining attachments
+
+### Files of this version (`v2/`)
+
+| File | What it is |
+|---|---|
+| [`S6_series_IV.tex`](v2/S6_series_IV.tex) | the source |
+| [`xref_in.tex`](v2/xref_in.tex) | the labels of the other papers that this one cites, as web links |
+| [`S6_series_IV.pdf`](v2/S6_series_IV.pdf) | the paper, with all its links |
+| [`computations/C2_K107_replay/`](v2/computations/C2_K107_replay/) | the replay suite the paper names, with its README |
+| [`moved_out/`](v2/moved_out/) | the two sections that left the paper, to which it points |
+| [`STATEMENTS.tsv`](v2/STATEMENTS.tsv) | every numbered statement with its permanent tag |
+| [`NUMBERS_FROM_v1.tsv`](v2/NUMBERS_FROM_v1.tsv) | each tag's statement number in the previous version and in this one |
+| [`PROGRAMS.tsv`](v2/PROGRAMS.tsv) | the programs it names: path in this repository, SHA-256 and size |
+| [`PROVENANCE.md`](v2/PROVENANCE.md) | who wrote and checked what, and what changed |
+| [`PUBLISHED.md`](v2/PUBLISHED.md) | where it was published |
+| [`MANIFEST.sha256`](v2/MANIFEST.sha256) | checksums |
+
+The sections below describe version 1; its folder `v1/` also holds that version's check records, sources and programs.
 
 ## Main theorems
 

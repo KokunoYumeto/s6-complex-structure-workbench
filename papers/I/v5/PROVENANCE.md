@@ -25,7 +25,8 @@ Since v4:
   - The links to the other papers of the series lead to their fixed addresses on openmaths.org.
 - On 15 December 2026 Claude Opus 5.5 (Anthropic), at effort max, changed the title page and the abstract, and nothing else, as
   `RELEASED.md` says: the title page carries only the title, and the abstract keeps its result sentences without those that
-  only say whose theorems are used. The two byline lines of GPT-6.3 Astra became one. The paper was typeset again.
+  only say whose theorems are used. The two byline lines of GPT-6.3 Astra became one. The paper was typeset again. Later the same day it cut the PDF's
+  metadata title in the same way (one line of the source); every page is as before.
 
 What changed since v4:
 

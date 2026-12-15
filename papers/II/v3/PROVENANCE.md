@@ -31,7 +31,8 @@ Since v2:
 - On 15 December 2026 Claude Opus 5.5 (Anthropic), at effort max, changed the title page and the abstract, as `RELEASED.md` says:
   the title page carries only the title, and the abstract keeps its result sentences without those, and one clause, that only
   say whose theorems are used. It removed the address of a fourth copy of a book put online by others, tome 2 of SGA 4 retyped
-  on a third person's page; the citation stays. The paper was typeset again.
+  on a third person's page; the citation stays. The paper was typeset again. Later the same day it cut the PDF's
+  metadata title in the same way (one line of the source); every page is as before.
 
 What changed since v2:
 

@@ -6,7 +6,7 @@ We construct a holomorphic family of complex structures on $`3\mathbb{HP}^2\#(-\
 
 ## Version 7 (14 December 2026)
 
-The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on [openmaths.org](https://openmaths.org/research/papers/s6-v/) as version 7, the same PDF as here. 205 pages, 120 numbered statements. Its title page and abstract were changed on 15 December 2026: the title page carries only the title, and the abstract keeps its result sentences without those that only say whose theorems are used. There is no version 6. Not deposited on Hexagon.
+The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on [openmaths.org](https://openmaths.org/research/papers/s6-v/) as version 7, the same PDF as here. 205 pages, 120 numbered statements. Its title page, abstract and PDF metadata title were changed on 15 December 2026: the title page and the metadata title carry only the title, and the abstract keeps its result sentences without those that only say whose theorems are used. There is no version 6. Not deposited on Hexagon.
 
 What changed since version 5, and who wrote and checked what: [`v7/PROVENANCE.md`](v7/PROVENANCE.md). No human has checked the mathematics.
 

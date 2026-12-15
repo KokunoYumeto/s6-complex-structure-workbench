@@ -1,8 +1,50 @@
 # Paper III: Maps and the resulting manifolds
 
-*The (3,4,∞) family of complex six-spheres*, paper III of five. Version 1, [hexagon:2612.00163](https://hexagonmath.org/2612.00163): deposited 2 December 2026. 705 pages, 249 numbered statements, 1,357 recorded checks.
+*The (3,4,∞) family of complex six-spheres*, paper III of five. Version 2: published on [openmaths.org](https://openmaths.org/research/papers/s6-iii/) on 14 December 2026, with its title page and abstract changed on 15 December 2026; not on Hexagon. 787 pages, 258 numbered statements. Title of this version: *III. Twelve marked elliptic profiles admit unbounded sphere multiplicities*. Version 1, [hexagon:2612.00163](https://hexagonmath.org/2612.00163): deposited 2 December 2026. 705 pages, 249 numbered statements, 1,357 recorded checks.
 
-We compute the homotopy classes of three maps associated with the $(3,4,\infty)$ family of complex six-spheres. The torus quotient represents the element of order two in $\pi_6(S^3)$, the holomorphic map to $\mathbb P^1$ is null-homotopic, and the cusp map that keeps the angular coordinate represents the nonzero element of $\pi_6(S^4)$. Normal framings and integral attaching maps give these classes and a finite cell model. For every cyclic universal cover we calculate the integral cohomology ring and the complete smooth classification invariant. We classify the natural section-line sphere fillings over twenty-one elliptic profiles: there are $59$ marked patterns on $50$ initial data, with twelve profiles admitting unbounded multiplicity. We also determine weighted smooth types and the homology of every free affine cap over the elliptic surface with fibres $IV^*,II,I_2$, including its additional three-primary torsion. A weighted member over the surface with fibres $I_8,4I_1$ has zero refined Pontryagin class, as follows from an embedded Hopf sphere and its critical-cycle linking number. The local Kummer cover has no smooth compact global extension at degree greater than one; an explicit finite flat normal extension has additional components above the cusp. Finally, moving the zero of the line-bundle linearization gives a conifold smoothing diffeomorphic to $S^3\times S^3$, of algebraic dimension one.
+Twelve of the twenty-one marked rational elliptic profiles admit unbounded sphere multiplicities in the section-line construction with component-supported zeros. Four allow only logarithmic order one, and five admit no sphere filling. This answers Viaclovsky's Question (4) (2026a, §1.1, p. 2) and the stated sector of Engel's question (2026a, Remark 8.5, p. 24).
+
+For the $(3,4,\infty)$ sphere family, the elliptic map to $\mathbb P^1$ is null-homotopic. Engel's torus quotient, with the prescribed cusp replacement, has order two in $\pi_6(S^3)$. Keeping the angle gives the nonzero class in $\pi_6(S^4)$. We determine the integral cohomology and smooth cyclic-cover types. For $N>1$, the local Kummer map of degree $N^3$ occurs on one cusp component of a normal finite cover, but cannot extend to a finite map from a smooth compact complex threefold. A moving linearization zero gives a conifold smoothing of algebraic dimension one; Wall's recognition criterion (Burklund et al., 2023, Theorem 2.6, v3 p. 8) identifies its smooth type as $S^3\times S^3$.
+
+## Version 2 (14 December 2026)
+
+The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on [openmaths.org](https://openmaths.org/research/papers/s6-iii/) as version 2, the same PDF as here. 787 pages, 258 numbered statements, 9 of them new. Its title page, abstract and PDF metadata title were changed on 15 December 2026: the title page and the metadata title carry only the title, and the abstract keeps its result sentences without those that only say whose theorems are used. Not deposited on Hexagon.
+
+What changed since version 1, and who wrote and checked what: [`v2/PROVENANCE.md`](v2/PROVENANCE.md). No human has checked the mathematics.
+
+### Main theorems
+
+- **Theorem A** (tag `03KB`, p. 8): Relative realization of the sphere quotient
+- **Theorem B** (tag `03KC`, p. 9): The quotient and algebraic-reduction classes
+- **Theorem C** (tag `03KD`, p. 9): The cusp map and an integral cell model
+- **Theorem D** (tag `03KE`, p. 10): Local Kummer maps and global extensions
+- **Theorem E** (tag `03KF`, p. 10): The cyclic universal covers
+- **Theorem F** (tag `03KG`, p. 11): Elliptic sphere fillings and weighted smooth types
+- **Theorem G** (tag `03KH`, p. 12): A conifold smoothing on $S^3\times S^3$
+
+### Left open in the paper
+
+- Open problem 27.2 (tag `Q30Z`, p. 759): Degree-zero lines and sphere multiplicities
+- Open problem 27.3 (tag `Q30U`, p. 759): Smooth compactifications of finite cusp covers
+- Open problem 27.4 (tag `Q30V`, p. 759): Unstable classes of the conical quotient maps
+- Open problem 27.5 (tag `02LG`, p. 760): Remaining filling and smooth classification
+
+### Files of this version (`v2/`)
+
+| File | What it is |
+|---|---|
+| [`S6_series_III.tex`](v2/S6_series_III.tex) | the source |
+| [`xref_in.tex`](v2/xref_in.tex) | the labels of the other papers that this one cites, as web links |
+| [`S6_series_III.pdf`](v2/S6_series_III.pdf) | the paper, with all its links |
+| [`computations/`](v2/computations/) | the twelve programs that are new in this version, with their README |
+| [`STATEMENTS.tsv`](v2/STATEMENTS.tsv) | every numbered statement with its permanent tag |
+| [`NUMBERS_FROM_v1.tsv`](v2/NUMBERS_FROM_v1.tsv) | each tag's statement number in the previous version and in this one |
+| [`PROGRAMS.tsv`](v2/PROGRAMS.tsv) | the programs it names: path in this repository, SHA-256 and size |
+| [`PROVENANCE.md`](v2/PROVENANCE.md) | who wrote and checked what, and what changed |
+| [`PUBLISHED.md`](v2/PUBLISHED.md) | where it was published |
+| [`MANIFEST.sha256`](v2/MANIFEST.sha256) | checksums |
+
+The sections below describe version 1; its folder `v1/` also holds that version's check records, sources and programs.
 
 ## Main theorems
 

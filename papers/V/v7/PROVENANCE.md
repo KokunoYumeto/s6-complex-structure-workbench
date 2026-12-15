@@ -28,7 +28,8 @@ Since v5:
   December as the list of addresses grew.
 - On 15 December 2026 Claude Opus 5.5 (Anthropic), at effort max, changed the title page and the abstract, and nothing else, as
   `PUBLISHED.md` says: the title page carries only the title, and the abstract keeps its result sentences word for word, without the
-  sentences, and one clause, that only say whose theorems are used. Every author they named is credited in the text.
+  sentences, and one clause, that only say whose theorems are used. Every author they named is credited in the text. Later the
+  same day it cut the PDF's metadata title in the same way (one line of the source); every page is as before.
 
 What changed since v5, as read on 14 December:
 
@@ -94,3 +95,6 @@ No human has checked the mathematics.
 | `NUMBERS_FROM_v5.tsv` | each tag's statement number in v5 and in v7 |
 | `PUBLISHED.md` | where it was published |
 | `MANIFEST.sha256` | checksums |
+
+The text, programs and check records are dedicated to the public domain under CC0 1.0 Universal
+(https://creativecommons.org/publicdomain/zero/1.0/).

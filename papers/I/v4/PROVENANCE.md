@@ -23,7 +23,7 @@ Since v3:
     citation stays.
   - It typeset the paper.
   - The links to the other papers of the series lead to their fixed addresses on openmaths.org.
-- Where it was published: on openmaths.org, on 14 December 2026, at about 16:08 UTC.
+- Where it was published: on openmaths.org, on 14 December 2026, at 15:34 UTC (time corrected on 15 December 2026).
 - On Hexagon (corrected on 15 December 2026): its Sections 23–26 and the appendices were posted as a separate part, S6 I.2, on the
   record hexagon:2612.01905. The first submission (2612.01905v1, 14 December, 02:33 UTC) was paused by us before Hexagon's review;
   the second (2612.01905v2, committed 14 December at 05:25 UTC) became public on 15 December 2026 at 07:32:53 UTC. The first part,

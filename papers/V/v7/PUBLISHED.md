@@ -2,4 +2,6 @@ Published on openmaths.org on 14 December 2026, at about 16:08 UTC, as version 7
 
 The copy here was typeset on 15 December 2026 with the shared list of copy addresses of that day: the addresses of six copies of books put online by others are not printed (the citations stay). On 15 December 2026 the title page and the abstract were changed, and nothing else: the title page carries only the series title and the paper's title, and the abstract keeps its result sentences word for word and leaves out the sentences, and one clause, that only say whose theorems are used; every author they named is credited in the text and the bibliography. The change was made by Claude Opus 5.5 (Anthropic), at effort max.
 
-This folder is not edited any more: a correction is a new version.
+Later on 15 December 2026 the PDF's metadata title, which PDF viewers and browsers show, was cut in the same way: it still carried the long title with its list of names, and now carries the series title and the paper's title. Only that line of the source (`\hypersetup`) changed; the PDF was typeset again, with every page, link and bookmark as before. The change was made by Claude Opus 5.5 (Anthropic), at effort max.
+
+After that change this folder is not edited any more: a correction is a new version.

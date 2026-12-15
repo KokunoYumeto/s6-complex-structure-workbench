@@ -35,7 +35,7 @@ Since v1:
     - Tate's 1995 article on non-archimedean elliptic functions, in a collection.
   - It typeset the paper.
   - The links to the other papers of the series lead to their fixed addresses on openmaths.org.
-- This version was published on openmaths.org on 14 December 2026, at about 16:08 UTC. The copy there was typeset before the shared
+- This version was published on openmaths.org on 14 December 2026, at 15:34 UTC (time corrected on 15 December 2026). The copy there was typeset before the shared
   list of copy addresses grew that evening, so it still printed the Woods Hole and Tate addresses.
 
 What changed since v1:
