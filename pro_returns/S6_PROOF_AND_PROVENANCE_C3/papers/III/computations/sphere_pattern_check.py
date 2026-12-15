@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Exact bounded audit of Paper III's 59 sphere patterns.
 
-Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, /root/i_arithmetic_edit,
-S6_PROOF_AND_PROVENANCE_C2, 13 December 2026.
+Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2,
+13 December 2026.
 
 The only mathematical input data read are the actual Q110 elliptic matrices
 and cocycles in paper.tex. Cyclic component equations are tested literally;
@@ -248,7 +248,7 @@ folded=[('III*',[[-2,1,0,0,0],[1,-2,1,0,0],[0,1,-2,2,0],[0,0,1,-2,1],[0,0,0,1,-2
 for name,rows,W,minor in folded:
  Q=sp.Matrix(rows);w=sp.Matrix(W);n=len(W)
  check(f'{name}:folded primitive kernel and rank',Q*w==sp.zeros(n,1) and Q.rank()==n-1 and Q[:n-1,:n-1].det()==minor and math.gcd(*W)==1)
-receipt={'run':'S6_PROOF_AND_PROVENANCE_C2','agent':'/root/i_arithmetic_edit','credit':'GPT-6 Astra (OpenAI), ChatGPT Pro mode','recorded_utc':datetime.now(timezone.utc).isoformat(),'scope':__doc__,'paper':str(PAPER),'paper_sha256':hashlib.sha256(PAPER.read_bytes()).hexdigest(),'input_fragment_sha256':hashlib.sha256(INPUT.encode()).hexdigest(),'printed_table_sha256':hashlib.sha256(TABLE.encode()).hexdigest(),'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(c['pass'] for c in CHECKS),'total':len(CHECKS),'checks':CHECKS,'natural_rows':NATURAL,'minimal_patterns':MINIMAL,'general_patterns':GENERAL,'simply_connected_patterns':SIMPLE,'sphere_patterns':SPHERES,'excluded_common_order_patterns':sorted(set(MINIMAL)-set(SIMPLE))}
+receipt={'run':'S6_PROOF_AND_PROVENANCE_C2','agent':'GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2','credit':'GPT-6 Astra (OpenAI), ChatGPT Pro mode','recorded_utc':datetime.now(timezone.utc).isoformat(),'scope':__doc__,'paper':str(PAPER),'paper_sha256':hashlib.sha256(PAPER.read_bytes()).hexdigest(),'input_fragment_sha256':hashlib.sha256(INPUT.encode()).hexdigest(),'printed_table_sha256':hashlib.sha256(TABLE.encode()).hexdigest(),'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(c['pass'] for c in CHECKS),'total':len(CHECKS),'checks':CHECKS,'natural_rows':NATURAL,'minimal_patterns':MINIMAL,'general_patterns':GENERAL,'simply_connected_patterns':SIMPLE,'sphere_patterns':SPHERES,'excluded_common_order_patterns':sorted(set(MINIMAL)-set(SIMPLE))}
 OUT=_args.receipt;_save_receipt(receipt)
 print(json.dumps({'passed':receipt['passed'],'total':receipt['total'],'receipt':(str(OUT) if OUT else None),'counts':{'natural':len(NATURAL),'minimal':len(MINIMAL),'simple':len(SIMPLE),'sphere':len(SPHERES)}},indent=2))
 if receipt['passed']!=receipt['total']:

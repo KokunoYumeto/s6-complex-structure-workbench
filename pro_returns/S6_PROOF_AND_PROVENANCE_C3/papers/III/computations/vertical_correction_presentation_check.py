@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Exact bounded audit of the sixteen III02LS vertical-correction fillings.
 
-Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, /root/i_arithmetic_edit,
-S6_PROOF_AND_PROVENANCE_C2, 13 December 2026.
+Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2,
+13 December 2026.
+
+Requires Python 3 and SymPy 1.14 or later.
 
 Reads the actual Q110 OS45/default matrices and cocycles, constructs the
 singular-first 23-by-59 integer bar presentation from the printed formulas,
@@ -125,7 +127,7 @@ for a,b in [(2,4),(4,2)]:
       factors=smith(M)
       check(f'{a,b,selected,e}:full23by59 integer presentation',M.shape==(23,59) and factors==[1]*22+[b],{'shape':M.shape,'nonzero_smith':factors})
       check(f'{a,b,selected,e}:integrality',all(sp.denom(x)==1 for x in M))
-RECEIPT={'run':'S6_PROOF_AND_PROVENANCE_C2','agent':'/root/i_arithmetic_edit','credit':'GPT-6 Astra (OpenAI), ChatGPT Pro mode','recorded_utc':datetime.now(timezone.utc).isoformat(),'scope':__doc__,'paper_sha256':hashlib.sha256(PAPER.read_bytes()).hexdigest(),'input_fragment_sha256':hashlib.sha256(INPUT.encode()).hexdigest(),'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(x['pass'] for x in CHECKS),'total':len(CHECKS),'checks':CHECKS}
+RECEIPT={'run':'S6_PROOF_AND_PROVENANCE_C2','agent':'GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2','credit':'GPT-6 Astra (OpenAI), ChatGPT Pro mode','recorded_utc':datetime.now(timezone.utc).isoformat(),'scope':__doc__,'paper_sha256':hashlib.sha256(PAPER.read_bytes()).hexdigest(),'input_fragment_sha256':hashlib.sha256(INPUT.encode()).hexdigest(),'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(x['pass'] for x in CHECKS),'total':len(CHECKS),'checks':CHECKS}
 out=_args.receipt;_save_receipt(RECEIPT)
 print(json.dumps({'passed':RECEIPT['passed'],'total':RECEIPT['total'],'receipt':(str(out) if out else None)},indent=2))
 if RECEIPT['passed']!=RECEIPT['total']:

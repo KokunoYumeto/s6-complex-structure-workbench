@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Exact bounded checks of the finite arithmetic in III 02LL.
 
-Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, /root/i_arithmetic_edit,
-S6_PROOF_AND_PROVENANCE_C2, 13 December 2026.
+Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2,
+13 December 2026.
 
 Reads the actual ordered profile definition. Derives the seven critical-cycle
 degrees from its rank-one data and the stated geometric degree formulas;
@@ -70,7 +70,7 @@ check('cusp wall inverse in both directions',all(sum(A[i][k]*B[k][j] for k in ra
 bivectors=[(0,0,0,-12,0,5),(3,0,1,-12,0,4),(5,-24,-8,0,4,-19),(0,0,0,0,0,1),(0,4,0,0,0,1)]
 values=[5*v[0]-4*v[5] for v in bivectors]
 check('five explicit physical preimages have printed degrees',values==[-20,-1,101,-4,-4] and sum(values)==72,values)
-receipt=dict(run='S6_PROOF_AND_PROVENANCE_C2',agent='/root/i_arithmetic_edit',credit='GPT-6 Astra (OpenAI), ChatGPT Pro mode',recorded_utc=datetime.now(timezone.utc).isoformat(),scope=__doc__,paper_sha256=hashlib.sha256(PAPER.read_bytes()).hexdigest(),input_fragment_sha256=hashlib.sha256(INPUT.encode()).hexdigest(),script_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),passed=sum(c['pass_'] for c in checks),total=len(checks),checks=checks)
+receipt=dict(run='S6_PROOF_AND_PROVENANCE_C2',agent='GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2',credit='GPT-6 Astra (OpenAI), ChatGPT Pro mode',recorded_utc=datetime.now(timezone.utc).isoformat(),scope=__doc__,paper_sha256=hashlib.sha256(PAPER.read_bytes()).hexdigest(),input_fragment_sha256=hashlib.sha256(INPUT.encode()).hexdigest(),script_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),passed=sum(c['pass_'] for c in checks),total=len(checks),checks=checks)
 out=_args.receipt
 _save_receipt(receipt)
 print(json.dumps({k:receipt[k] for k in ['passed','total']}))

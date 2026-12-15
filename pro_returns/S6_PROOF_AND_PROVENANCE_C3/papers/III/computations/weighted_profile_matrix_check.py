@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Bounded exact input and polynomial checks for III02LA/02LD/02LH.
 
-Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, /root/i_arithmetic_edit,
-S6_PROOF_AND_PROVENANCE_C2, 13 December 2026.
+Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2,
+13 December 2026.
 
 Reads actual Q110 matrices/cocycles, derives natural rows from literal component
 equations, checks the21 universal primitive profile images and172 weight-one
@@ -134,7 +134,7 @@ p1=E0*s[3];p2=E1*s[3];p5=-E0*s[4]-E1*s[5]-d*p1+4*d*p2;p6=2*d*p1-E0*s[5]-p5;p3=E1
 check('Weighted Engel five displayed wedge preimages',all(sp.simplify(x-y)==sp.zeros(6,1) for x,y in [(p1,s[0]),(p2,s[1]),(p5,s[4]),(p6,s[5]),(p3,s[2]+6*d*s[3])]))
 T=sp.eye(4);T[0,1]=1;T[2,3]=d;E=wedge(T)-sp.eye(6);Q=sp.Matrix([[1,0,0,0,0,0],[0,0,-d,1,0,0],[0,0,0,0,1,0],[0,0,0,0,0,1]]);section=sp.Matrix.hstack(s[0],s[3],s[4],s[5])
 check('All-weight cusp quotient and exact relation preimages',Q*section==sp.eye(4) and sp.simplify(Q*E)==sp.zeros(4,6) and E*s[3]==s[1] and sp.simplify(E*(s[4]-d*s[3]))==s[2]+d*s[3])
-receipt={'run':'S6_PROOF_AND_PROVENANCE_C2','agent':'/root/i_arithmetic_edit','credit':'GPT-6 Astra (OpenAI), ChatGPT Pro mode','recorded_utc':datetime.now(timezone.utc).isoformat(),'scope':__doc__,'paper_sha256':hashlib.sha256(PAPER.read_bytes()).hexdigest(),'input_fragment_sha256':hashlib.sha256(INPUT.encode()).hexdigest(),'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(c['pass'] for c in CHECKS),'total':len(CHECKS),'checks':CHECKS}
+receipt={'run':'S6_PROOF_AND_PROVENANCE_C2','agent':'GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2','credit':'GPT-6 Astra (OpenAI), ChatGPT Pro mode','recorded_utc':datetime.now(timezone.utc).isoformat(),'scope':__doc__,'paper_sha256':hashlib.sha256(PAPER.read_bytes()).hexdigest(),'input_fragment_sha256':hashlib.sha256(INPUT.encode()).hexdigest(),'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(c['pass'] for c in CHECKS),'total':len(CHECKS),'checks':CHECKS}
 out=_args.receipt;_save_receipt(receipt);print(json.dumps({'passed':receipt['passed'],'total':receipt['total'],'receipt':(str(out) if out else None)},indent=2))
 if receipt['passed']!=receipt['total']:
  print(json.dumps([c for c in CHECKS if not c['pass']],indent=2));raise SystemExit(1)

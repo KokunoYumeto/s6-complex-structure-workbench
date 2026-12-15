@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Exact bounded audit of the weighted OS45 manuscript unit III02LV.
 
-Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, /root/i_arithmetic_edit,
-S6_PROOF_AND_PROVENANCE_C2, 13 December 2026.
+Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2,
+13 December 2026.
+
+Requires Python 3 and SymPy 1.14 or later.
 
 Reads actual Q110 data; derives the nonprimitive cusp kernel from its full
 sixteen-cell group-ring presentation; constructs the complete23by59 integer
@@ -172,7 +174,7 @@ for i in range(16):
   want=(-1)**si*(int(si==sj and (rj-ri)%8==1)+int(si==sj and (ri-rj)%8==1)-2*int(i==j))
   check(f'primitive half cubic{i,j}',sum(cubic(i,j,k) for k in range(1,16,2))==2*want and sum(cubic(i,j,k) for k in range(16))==0)
 for i in range(16):check(f'primitive y square{i}',sum(cubic(i,j,k) for j in range(1,16,2) for k in range(1,16,2))==0)
-RECEIPT={'run':'S6_PROOF_AND_PROVENANCE_C2','agent':'/root/i_arithmetic_edit','credit':'GPT-6 Astra (OpenAI), ChatGPT Pro mode','recorded_utc':datetime.now(timezone.utc).isoformat(),'scope':__doc__,'paper_sha256':hashlib.sha256(PAPER.read_bytes()).hexdigest(),'input_fragment_sha256':hashlib.sha256(INPUT.encode()).hexdigest(),'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(x['pass'] for x in CHECKS),'total':len(CHECKS),'checks':CHECKS}
+RECEIPT={'run':'S6_PROOF_AND_PROVENANCE_C2','agent':'GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2','credit':'GPT-6 Astra (OpenAI), ChatGPT Pro mode','recorded_utc':datetime.now(timezone.utc).isoformat(),'scope':__doc__,'paper_sha256':hashlib.sha256(PAPER.read_bytes()).hexdigest(),'input_fragment_sha256':hashlib.sha256(INPUT.encode()).hexdigest(),'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(x['pass'] for x in CHECKS),'total':len(CHECKS),'checks':CHECKS}
 out=_args.receipt;_save_receipt(RECEIPT)
 print(json.dumps({'passed':RECEIPT['passed'],'total':RECEIPT['total'],'receipt':(str(out) if out else None)},indent=2))
 if RECEIPT['passed']!=RECEIPT['total']:

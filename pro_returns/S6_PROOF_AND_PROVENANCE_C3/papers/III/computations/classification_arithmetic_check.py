@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Bounded exact arithmetic for the actual Paper III classification tables.
 
-Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, /root/i_arithmetic_edit,
-S6_PROOF_AND_PROVENANCE_C2, 13 December 2026.
+Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2,
+13 December 2026.
 
 This program reads the actual Q110 table, checks its integral matrices and
 cocycles, and independently enumerates the stated natural/vertical section
@@ -181,7 +181,7 @@ for (F,H),(osid,N,b,B,a,expected_det,expected_delta) in zip(models,deformations)
     check(f"02KN/OS{osid}:Jacobian determinant", actual_det==expected_det, str(actual_det))
 
 receipt = {
-    "run": "S6_PROOF_AND_PROVENANCE_C2", "agent": "/root/i_arithmetic_edit",
+    "run": "S6_PROOF_AND_PROVENANCE_C2", "agent": "GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2",
     "credit": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
     "recorded_utc": datetime.now(timezone.utc).isoformat(),
     "paper": str(PAPER), "paper_sha256": hashlib.sha256(PAPER.read_bytes()).hexdigest(),

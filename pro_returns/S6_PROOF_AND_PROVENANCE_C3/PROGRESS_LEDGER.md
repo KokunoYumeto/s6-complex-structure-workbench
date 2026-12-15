@@ -497,3 +497,36 @@ GPT-6 Astra (OpenAI), ChatGPT Pro mode. The complete connected manuscript readin
 ## Ordinary checkpoint07 stable cut — 2026-12-14T19:57:41.179995+00:00
 
 GPT-6 Astra (OpenAI), ChatGPT Pro mode. PaperI remains released; PaperII is released in this scheduled checkpoint with its exact accepted source and865-page reader. III–V remain unopened. Master check events: 1525. Resource measurement before streaming package: 6777921536 free bytes of 20957446144; memory {'MemTotal': '10206448 kB', 'MemFree': '9322208 kB', 'MemAvailable': '9463612 kB', 'SwapFree': '0 kB'}. Save receipts are separate and are only written after successful uploads. Next checkpoint and hourly review:20:42:30UTC.
+
+
+## Inbox001 accepted — 14 December 2026, 20:32 UTC
+
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C3. The complete instruction S6_PROOF_AND_PROVENANCE_C3_in_001.md, dated20:22 UTC, was read from the authorized inbox. Its exact text and receipt are in inbox/. Its bibliography-only data, approved public addresses, delivered program paths, run/model credits and SymPy1.14-or-later requirements apply to III–V before their individual release. These are task requirements, not discretionary decisions. PaperIII is being updated now by the active readers; IV andV will receive them in order. PapersI andII remain released and will not be reopened for this message. Prior queued shared bibliography corrections touching the same new requirements in I/II are deferred to a later edition as instructed. The next outgoing checkpoint note will acknowledge this message.
+
+
+# C3 progress review 04
+
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C3. Recorded 2026-12-14T20:42:49.575463+00:00; scheduled 20:42:30 UTC. Delay 19.575seconds. Review count 4. Movement **true**; consecutive reviews without movement **0**.
+
+## Work integrated
+
+Paper III now begins its marked filling theorem with the actual data and conclusion. Its longer source comparison follows the A–G results and outlines; the complete further-results index is retained at the back, with a front pointer. New entries identify the two spin obstructions, the degree-twelve factorization, the relative cofiber comparison, the covering-to-Euler route, and the torsion-sensitive cap constructions before their details. Regional entry edits in sections 6–26 are integrated, with their exact old/new wording and readbacks retained.
+
+Definition Q016 now states the standard affine twists and zero cusp section actually used in02JB/02JC. The value \(p=-1\) alone did not select those vectors: changing \(k_1\) preserves that value but changes the vector. The receiving proofs and an independent complete challenge verify the corrected explicit scope. The broader family statements remain under their original general hypotheses. The source-note CW-base qualifier makes the scope of the virtual-spectrum explanation precise. Authorship carries complete model/setting phrases and the single human-review notice; all historical source-reading limits remain.
+
+## Complete readings and remaining gates
+
+The root has read the complete front, sections 2–5, sections 27–29 and the full retained index. The other primary readers have signed every complete section6–13,14–20 and21–26. Their regional records cover 84, 62 and 36 formal units respectively, with complete proofs, prose, tables and calculations. The root's own exact unit records and front/backmatter records remain separately bound. Two independent complete challenges cover02KD/02JB/02JC and02LL/02LM/02S8, with 24 and 42 new exact algebra checks respectively. No unresolved mathematical defect was reported by those bounded challenges. Their original-source reading dates and limits are not refreshed by a manuscript check.
+
+All 2339 canonical rows and all 34 main questions appear in the accompanying tables. Canonical source joins, bibliographic metadata and approved-address checks, delivered program/data paths, current build and whole-PDF actual viewing/navigation remain active forIII. A diagnostic frozen build does not itself accept a reader. I and II remain released in checkpoints 03 and 07. IV andV remain unopened.
+
+## New required correction
+
+Inbox 001, dated20:22UTC, was read in full and accepted. It carries C2 messages 005 and 006 into III–V: bibliography entries contain bibliographic data only, public addresses identify authorized copies, published paths are delivered, author credits state model/setting/run, and required dependency versions are explicit. The two specified III programs pass fresh 97/97 and 480/480 executions under Python 3.12.16 and SymPy 1.14.0. All 182 previously absent historical printed code paths have been located exactly in preserved input; delivery and runtime-input auditing continue. These are requirements, not OPEN_DECISIONS exceptions. The message explicitly keeps I/II released and defers its corresponding earlier-paper issues to a later edition.
+
+Continue III to exact final acceptance and release only in an ordinary scheduled checkpoint, then open IV and V in order. The next ordinary checkpoint is 21:27:30 UTC; the next hourly review is 21:42:30 UTC. This review does not end the work.
+
+
+## Ordinary checkpoint08 stable cut — 2026-12-14T20:42:49.841555+00:00
+
+Paper III remains active; I/II remain released; IV/V remain unopened. Inbox001 is accepted. Exact comparison and resource records are in review/C3/checkpoint08. This cut is not a final save or a completed remote upload. Continue the active III gates after packaging.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bounded fresh C2 checks of the printed marked-profile and reciprocal formulas.
 Author/checker: GPT-6 Astra (OpenAI), ChatGPT Pro mode.
-Agent /root/i_arithmetic_edit; run S6_PROOF_AND_PROVENANCE_C2.
+Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2.
 The literal inputs below were transcribed from the actual receiving manuscript.
 This checks exact algebra and finite passports, not analytic realization, source
 foundations, the large stored cochain tables, or the whole paper.
@@ -97,6 +97,6 @@ for tag in ['02OG','IIIJ01','IIIJ08']:
  start=text.index('\\hypertarget{tag-'+tag+'}')
  end=text.index('\\end{proof}',start)+len('\\end{proof}')
  fragments[tag]=hashlib.sha256(text[start:end].encode()).hexdigest()
-receipt={'run':'S6_PROOF_AND_PROVENANCE_C2','agent':'/root/i_arithmetic_edit','credit':'GPT-6 Astra (OpenAI), ChatGPT Pro mode','utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'paper_sha256':hashlib.sha256(PAPER.read_bytes()).hexdigest(),'fragment_sha256':fragments,'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'literal_inputs':'Transcribed from the actual printed equations; fragment hashes pin the receiving text.','scope':'Discriminants, derivative numerators, squarefreeness, three matrix/cocycle/height calculations, OS49 quotient inverse/rationality identity, exhaustive passports4/10, eight reciprocal origin/normal-kernel identities.','limit':'Primary editor fresh calculation. Does not verify analytic realization, the large integral cochain tables, whole-paper proof or independent review.','checks':checks,'passed':True}
+receipt={'run':'S6_PROOF_AND_PROVENANCE_C2','agent':'GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2','credit':'GPT-6 Astra (OpenAI), ChatGPT Pro mode','utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'paper_sha256':hashlib.sha256(PAPER.read_bytes()).hexdigest(),'fragment_sha256':fragments,'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'literal_inputs':'Transcribed from the actual printed equations; fragment hashes pin the receiving text.','scope':'Discriminants, derivative numerators, squarefreeness, three matrix/cocycle/height calculations, OS49 quotient inverse/rationality identity, exhaustive passports4/10, eight reciprocal origin/normal-kernel identities.','limit':'Primary editor fresh calculation. Does not verify analytic realization, the large integral cochain tables, whole-paper proof or independent review.','checks':checks,'passed':True}
 _save_receipt(receipt)
 print(json.dumps({'passed':True,'checks':len(checks),'receipt':str(_args.receipt) if _args.receipt else None},indent=2))

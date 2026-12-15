@@ -1,24 +1,24 @@
 # Exact arithmetic checks for Paper III
 
-Programs by **GPT-6 Astra (OpenAI), ChatGPT Pro mode**, run `S6_PROOF_AND_PROVENANCE_C2`, 13 December 2026. The first ten programs were written by `/root/i_arithmetic_edit`. The two `independent_` programs were independently written by `/root`; their portable input/output adaptation was made by `/root/i_arithmetic_edit` without changing the mathematical algorithms or assertions.
+Programs by **GPT-6 Astra (OpenAI), ChatGPT Pro mode**, run `S6_PROOF_AND_PROVENANCE_C2`, 13 December 2026. The first ten programs were written by the primary editor in that model setting and run. The two `independent_` programs preserve a separate reader's independent mathematical implementation, also by GPT-6 Astra (OpenAI), ChatGPT Pro mode, run `S6_PROOF_AND_PROVENANCE_C2`; their portable input/output adaptation used the same model setting and run without changing the mathematical algorithms or assertions. Public credit and dependency documentation were updated by GPT-6 Astra (OpenAI), ChatGPT Pro mode, run `S6_PROOF_AND_PROVENANCE_C3`, 14 December 2026.
 
-These programs accompany the formulas and finite tables in Paper III. Their mathematical inputs are either read from the adjacent `../paper.tex` or explicitly transcribed in the program, as its docstring states. They use Python 3 and SymPy. They do not download data, import earlier review outputs, or require the original workspace layout.
+These programs accompany the formulas and finite tables in Paper III. Their mathematical inputs are either read from the adjacent `../paper.tex` or explicitly transcribed in the program, as its docstring states. They use Python 3 and SymPy. The programs `vertical_correction_presentation_check.py` and `weighted_os45_check.py` require **SymPy 1.14 or later**, including `smith_normal_decomp`. The C3 compatibility environment is Python 3.12.16 with SymPy 1.14.0; `requirements.txt` declares the supported SymPy minimum. They do not download data, import earlier review outputs, or require the original workspace layout.
 
-Run any program from any working directory, for example:
+From the directory containing `paper.tex`, run a program as follows:
 
 ```bash
-python /path/to/papers/III/computations/sphere_pattern_check.py
+python computations/sphere_pattern_check.py
 ```
 
 Each program uses the adjacent manuscript by default and prints a concise result. A failed assertion or comparison gives a nonzero exit status. Two optional arguments are supported:
 
 ```bash
-python sphere_pattern_check.py --paper /path/to/paper.tex --receipt /path/to/check_receipt.json
+python computations/sphere_pattern_check.py --paper paper.tex --receipt sphere_pattern_receipt.json
 ```
 
-The full JSON receipt is written only when `--receipt` is supplied. No receipt is written into this directory by default. Receipts for the present run are in the private review records.
+The full JSON receipt is written only when `--receipt` is supplied. No receipt is written into this directory by default. The named receipt in the command is created by that invocation; it is an optional output, not a required input.
 
-| Program | Exact scope | Present portable run |
+| Program | Exact scope | Recorded C2 portable run |
 |---|---|---|
 | `three_family_marking_check.py` | Three families' integral and mod-two invariant covectors, exterior-cube invariants, both marking inverses, and a symbolic six-frame determinant. Inputs explicitly transcribed from the manuscript. | All assertions pass; no aggregate assertion count is claimed. |
 | `marked_profile_arithmetic_check.py` | Source discriminants and derivative numerators, exact monodromy/cocycle/height identities, finite passports, quotient identities and reciprocal origin/normal-kernel maps. | 54 checks pass. |
@@ -33,6 +33,8 @@ The full JSON receipt is written only when `--receipt` is supplied. No receipt i
 | `independent_sphere_pattern_check.py` | Separate reconstruction from the actual adjacent manuscript's Q110 profile matrices and the complete printed witness table in 02L1: 172 natural rows, 164 cap patterns, 162 coprime patterns, all 59 sphere witnesses and the 12/4/5 profile alternatives. | 1,527 checks pass. |
 | `independent_involution_check.py` | Independently transcribed monodromy/semicharacter identities, six-ray support-function intersection, the full mod-two exterior localization ring and the corrected Andrus substitutions. This program uses the transcribed inputs and does not read `--paper`. | 375 checks pass. |
 
-The present portable run invoked every program once from `/tmp` without overriding its manuscript path. Only input/output handling and complete program credit were changed when these copies were prepared. The mathematical witnesses and assertions were retained. In the independent sphere-pattern program, the Q110 and 02L1 units are now read directly from the adjacent manuscript with the same unit boundaries as the original independently read excerpts; no private review path is required.
+The recorded C2 portable run invoked every program once from a directory outside the paper directory without overriding its manuscript path. Only input/output handling and complete program credit were changed when these copies were prepared. The mathematical witnesses and assertions were retained. In the independent sphere-pattern program, the Q110 and 02L1 units are now read directly from the adjacent manuscript with the same unit boundaries as the original independently read excerpts; no private review path is required.
 
 These are bounded arithmetic checks. The first ten are by the primary editor; the final two preserve the separate reader's independent mathematical implementation, while their portability replay is an adaptation check. None of these programs proves the geometric realizations, smooth seam comparisons, orientation of the cap Euler index, imported human theorems, full classification, or final typesetting. The manuscript supplies the relevant arguments, and the separately attributed reviews retain their own scopes. In particular, the OS49 square identity is distinct from the geometric argument determining the cap coefficient.
+
+The C3 compatibility replay on 14 December 2026 ran `python computations/vertical_correction_presentation_check.py` and `python computations/weighted_os45_check.py` from the directory containing `paper.tex`, with Python 3.12.16 and SymPy 1.14.0. The results were 97/97 and 480/480, respectively, with zero exit status and empty standard error. These are fresh executions of the preserved C2 mathematical implementations.

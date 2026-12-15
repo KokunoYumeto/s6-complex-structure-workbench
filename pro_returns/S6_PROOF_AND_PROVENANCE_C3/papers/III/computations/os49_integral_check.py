@@ -2,7 +2,7 @@
 """Exact bounded audit of the printed OS49 matrices and period identities.
 
 Program written and run by GPT-6 Astra (OpenAI), ChatGPT Pro mode,
-/root/i_arithmetic_edit, S6_PROOF_AND_PROVENANCE_C2, 13 December 2026.
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2, S6_PROOF_AND_PROVENANCE_C2, 13 December 2026.
 Reads the receiving manuscript rather than a separately transcribed data file.
 It checks arithmetic witnesses; it does not certify geometric realization,
 the specialization theorem, or the full OS49 classification argument.
@@ -158,13 +158,13 @@ def main():
     test('all k blocks plus cap give the exact square', S.expand(k*(-2)-6*k), -8*k)
 
     result = dict(credit='GPT-6 Astra (OpenAI), ChatGPT Pro mode',
-                  agent='/root/i_arithmetic_edit', run='S6_PROOF_AND_PROVENANCE_C2',
+                  agent='GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2', run='S6_PROOF_AND_PROVENANCE_C2',
                   timestamp_utc=datetime.now(timezone.utc).isoformat(),
                   paper=str(args.paper), manuscript_sha256=hashlib.sha256(text.encode()).hexdigest(),
                   actual_OS49_fragment_sha256=hashlib.sha256(unit.encode()).hexdigest(),
                   actual_positive_diagonal_fragment_sha256=hashlib.sha256(page_unit.encode()).hexdigest(),
                   checks=checks, total=len(checks), passed=sum(c['passed'] for c in checks),
-                  scope='Actual printed integral parabolic matrices in all three exterior degrees; exact image pivots and contractions; source-cubic arithmetic; symbolic OS49 period/angle/root identities; one exceptional intersection square; actual twelve-column general-block Poincare dual identity and b-square for every k.',
+                  scope='Actual printed integral parabolic matrices in all three exterior degrees; exact image pivots and contractions; source-cubic arithmetic; symbolic OS49 period/angleGPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2 identities; one exceptional intersection square; actual twelve-column general-block Poincare dual identity and b-square for every k.',
                   limits='No independent geometric specialization, cap comparison, parabolic sheaf identification, or full classification certification. This is a new bounded same-editor arithmetic check.')
     if args.receipt:
         args.receipt.write_text(json.dumps(result, indent=2)+'\n')

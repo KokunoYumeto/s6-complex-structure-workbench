@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Exact bounded check of the actual 02KY normal-closure tables.
 
-GPT-6 Astra (OpenAI), ChatGPT Pro mode; /root/i_arithmetic_edit;
-S6_PROOF_AND_PROVENANCE_C2, 13 December 2026.
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2,
+13 December 2026.
 Reads actual Q110 and 02KY TeX rows. Checks every displayed Bezout witness,
 its natural-row count, the primitive cusp matrices for every accepted pair,
 and both exceptional odd-star bases and square monodromies. This is not a
@@ -73,7 +73,7 @@ for a,b,w,H,Hi in [(1,4,s.Matrix([2,0,1,0]),s.Matrix.hstack(s.Matrix([2,0,1,0]),
  check(f'odd star{a}:inverse basis',H*Hi==s.eye(4) and H.det()==1)
  check(f'odd star{a}:square',Hi*T*T*H==E)
  check(f'odd star{a}:new relation kills residual Z3',math.gcd(3,int(w[0]))==1)
-receipt={'run':'S6_PROOF_AND_PROVENANCE_C2','agent':'/root/i_arithmetic_edit','credit':'GPT-6 Astra (OpenAI), ChatGPT Pro mode','recorded_utc':datetime.now(timezone.utc).isoformat(),'paper_sha256':hashlib.sha256(PAPER.read_bytes()).hexdigest(),'fragment_sha256':hashlib.sha256(block.encode()).hexdigest(),'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(c['pass'] for c in checks),'total':len(checks),'scope':__doc__,'checks':checks}
+receipt={'run':'S6_PROOF_AND_PROVENANCE_C2','agent':'GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2','credit':'GPT-6 Astra (OpenAI), ChatGPT Pro mode','recorded_utc':datetime.now(timezone.utc).isoformat(),'paper_sha256':hashlib.sha256(PAPER.read_bytes()).hexdigest(),'fragment_sha256':hashlib.sha256(block.encode()).hexdigest(),'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'passed':sum(c['pass'] for c in checks),'total':len(checks),'scope':__doc__,'checks':checks}
 p=_args.receipt;_save_receipt(receipt)
 print(json.dumps({'passed':receipt['passed'],'total':receipt['total'],'rows':rows,'receipt':(str(p) if p else None)}))
 if receipt['passed']!=receipt['total']:

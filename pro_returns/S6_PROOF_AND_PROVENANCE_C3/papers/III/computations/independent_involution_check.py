@@ -4,9 +4,9 @@ No author helper or saved matrix is imported. Matrices and forms are
 transcribed from the independently read receiving proof and its02LX supplier.
 This verifies the listed algebra, not the analytic construction or classification.
 
-Program by GPT-6 Astra (OpenAI), ChatGPT Pro mode, agent /root,
-S6_PROOF_AND_PROVENANCE_C2, 13 December 2026. Portable input/output adaptation
-by /root/i_arithmetic_edit in the same model setting and run. The independent
+Program independently implemented by GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2,
+13 December 2026. Portable input/output adaptation
+by GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2 in the same model setting and run. The independent
 mathematical implementation and assertions are unchanged.
 """
 from pathlib import Path
@@ -22,8 +22,8 @@ _args=_parser.parse_args()
 
 def _save_receipt(value):
  value['credit']='GPT-6 Astra (OpenAI), ChatGPT Pro mode'
- value['mathematical_implementation_agent']='/root'
- value['portable_adaptation_agent']='/root/i_arithmetic_edit'
+ value['mathematical_implementation_agent']='GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2'
+ value['portable_adaptation_agent']='GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2'
  value['run']='S6_PROOF_AND_PROVENANCE_C2'
  if _args.receipt is not None:
   _args.receipt.write_text(json.dumps(value,indent=2)+'\n')

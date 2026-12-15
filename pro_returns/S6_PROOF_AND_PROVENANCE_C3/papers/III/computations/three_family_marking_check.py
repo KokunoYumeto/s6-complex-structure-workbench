@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""GPT-6 Astra (OpenAI), ChatGPT Pro mode; /root/i_arithmetic_edit;
-S6_PROOF_AND_PROVENANCE_C2, 13 December 2026.
+"""GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2,
+13 December 2026.
 Fresh bounded exact checks of the explicitly printed matrices in III 02JA.
 Independent literal transcription; no imports of earlier review scripts or outputs.
 Checks inverses, rational fixed spaces, all sixteen mod-two covectors, exterior
@@ -60,7 +60,7 @@ paper=_args.paper
 receipt['paper_sha256']=hashlib.sha256(paper.read_bytes()).hexdigest()
 receipt['scope']=__doc__
 receipt['credit']='GPT-6 Astra (OpenAI), ChatGPT Pro mode'
-receipt['agent']='/root/i_arithmetic_edit'
+receipt['agent']='GPT-6 Astra (OpenAI), ChatGPT Pro mode, run S6_PROOF_AND_PROVENANCE_C2'
 receipt['run']='S6_PROOF_AND_PROVENANCE_C2'
 receipt['script_sha256']=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
 _save_receipt(receipt)
