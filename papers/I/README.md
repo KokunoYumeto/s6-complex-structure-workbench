@@ -1,6 +1,6 @@
 # Paper I: Periods, moduli and the two ends
 
-*The (3,4,∞) family of complex six-spheres*, paper I of five. Version 5: released 14 December 2026 and published on [openmaths.org](https://openmaths.org/research/papers/s6-i/). 435 pages, 361 numbered statements. Title of this version: *I. Engel's model has exact parameter disc 0 < |w| < 216*.
+*The (3,4,∞) family of complex six-spheres*, paper I of five. Version 5: released 14 December 2026, published on [openmaths.org](https://openmaths.org/research/papers/s6-i/), and submitted to Hexagon on 15 December 2026 (under review). 435 pages, 361 numbered statements. Title of this version: *I. Engel's model has exact parameter disc 0 < |w| < 216*.
 
 Engel's $(3,4,\infty)$ family has exact parameter disc $0<|w|<216$. We classify its identifications and real structures, answer Klingler's proper-discontinuity question, and exclude pluriclosed metrics, answering Popovici and Ugarte. The period calculation uses the zero formulas of Eichler–Zagier and Duke–İmamoğlu; the geometric, cohomology and deformation inputs are those of Viaclovsky, Du–Guo–Kusakabe–Xie and Stelzig.
 
@@ -10,7 +10,7 @@ Silverman's heights, Weber's integrality and Hida's Petersson formula supply the
 
 ## Version 5 (14 December 2026)
 
-Released by the run S6_PROOF_AND_PROVENANCE_C3 (GPT-6 Astra (OpenAI), ChatGPT Pro mode) and published on [openmaths.org](https://openmaths.org/research/papers/s6-i/) as version 5, the same PDF as here. 435 pages, 361 numbered statements. Not deposited on Hexagon.
+Released by the run S6_PROOF_AND_PROVENANCE_C3 (GPT-6 Astra (OpenAI), ChatGPT Pro mode) and published on [openmaths.org](https://openmaths.org/research/papers/s6-i/) as version 5, the same PDF as here. 435 pages, 361 numbered statements. Submitted to Hexagon on 15 December 2026 as the next version of [hexagon:2611.00851](https://hexagonmath.org/2611.00851) (2611.00851v6) and of [hexagon:2612.01905](https://hexagonmath.org/2612.01905) (2612.01905v3); both are under review and not yet public. The series is posted on Hexagon only as five whole papers.
 
 What changed since version 4, and who wrote and checked what: [`v5/PROVENANCE.md`](v5/PROVENANCE.md). No human has checked the mathematics.
 
@@ -43,7 +43,7 @@ What changed since version 4, and who wrote and checked what: [`v5/PROVENANCE.md
 
 ## Version 4 (14 December 2026)
 
-The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on openmaths.org as version 4. 433 pages, 361 numbered statements.
+The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on openmaths.org as version 4. 433 pages, 361 numbered statements. Its Sections 23–26 and appendices were public on Hexagon as a separate part, S6 I.2 ([hexagon:2612.01905](https://hexagonmath.org/2612.01905), from 15 December 2026); since that day the series is posted only as whole papers, and that record's next version is the whole version 5.
 
 What changed since version 3, and who wrote and checked what: [`v4/PROVENANCE.md`](v4/PROVENANCE.md). No human has checked the mathematics.
 
@@ -73,7 +73,7 @@ What changed since version 3, and who wrote and checked what: [`v4/PROVENANCE.md
 
 ## Version 3 (13 December 2026)
 
-[hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 5 on Hexagon: deposited 13 December 2026. 418 pages, 359 numbered statements.
+Submitted to Hexagon on 13 December 2026 as the next version of [hexagon:2611.00851](https://hexagonmath.org/2611.00851) (2611.00851v5); Hexagon cancelled its PDF review and we cancelled the submission on 14 December, so it was never public. 418 pages, 359 numbered statements.
 What changed since version 2, and who wrote and checked what: [`v3/PROVENANCE.md`](v3/PROVENANCE.md). No human has checked the mathematics.
 
 ### Main theorems

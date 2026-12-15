@@ -1,3 +1,5 @@
 Deposited as hexagon:2611.00851, version 5 on Hexagon (version 3 of paper I in this repository), on 13 December 2026. This folder is not edited any more: a correction is a new version.
 
 One exception, on 14 December 2026: one line was removed from the bibliography of `S6_series_I.tex`, the address of an online copy of a book (Gelfand, Graev and Vilenkin, *Generalized functions*, vol. 5). The entry itself is unchanged. `S6_series_I.pdf` and the deposit still print the address; the next version drops it. `MANIFEST.sha256` gives the new checksums. The files as deposited are at the commit named in `RECORDS.md`.
+
+A second exception, on 15 December 2026, to complete the record of the deposit: this submission (2611.00851v5) never became public. Hexagon cancelled its PDF review on 13 December, and we cancelled the submission on 14 December. hexagon:2611.00851 shows version 2 of this paper until its next submission, version 5 of this repository (2611.00851v6, 15 December 2026, under review), is published. `MANIFEST.sha256` gives the new checksum of this file.

@@ -1,6 +1,6 @@
 # Paper II: Torus-fibred threefolds and the sign theorem
 
-*The (3,4,∞) family of complex six-spheres*, paper II of five. Version 3: released 14 December 2026 and published on [openmaths.org](https://openmaths.org/research/papers/s6-ii/). 865 pages, 505 numbered statements. Title of this version: *II. A compact threefold fibred by complex two-tori with $b_1=b_2=0$ has Euler number zero or two*. Version 1, [hexagon:2612.00159](https://hexagonmath.org/2612.00159): deposited 2 December 2026.
+*The (3,4,∞) family of complex six-spheres*, paper II of five. Version 3: released 14 December 2026 and published on [openmaths.org](https://openmaths.org/research/papers/s6-ii/). 865 pages, 505 numbered statements. Title of this version: *II. A compact threefold fibred by complex two-tori with $b_1=b_2=0$ has Euler number zero or two*. Version 1, [hexagon:2612.00159](https://hexagonmath.org/2612.00159): deposited 2 December 2026; version 3 was submitted to Hexagon on 15 December 2026 as that record's next version (2612.00159v2, under review).
 
 Let a smooth connected compact complex threefold with $b_1=b_2=0$ map holomorphically onto a smooth compact curve with connected fibres. If the general fibre is a complex two-torus, every reduced fibre support has nonnegative Euler number and the threefold has Euler number zero or two. We treat arbitrary multiplicities and support singularities and construct a compact fibration with three doubled nodal supports. The boundary calculation uses A'Campo's trace theorem and Steenbrink's logarithmic comparison. The fibre and component classifications use Enriques–Kodaira theory as presented by Peters, Bogomolov's class-VII classification with complete proofs credited to Teleman and to Li, Yau and Zheng, the period and elliptic-surface inputs of Borcea, Brînzănescu, Moraru, Inoue and Kawai, and the Kähler criterion of Buchdahl and Lamari. Their remaining field, foliation and boundary inputs are due to Guillot, Rebelo, Potters, Dloussky, Oeljeklaus, Toma, Enoki and Kohler; the corrected Hopf normal forms are due to Namba, Wehler and Khaled.
 
@@ -10,7 +10,7 @@ We prove persistence of the fibrations and smoothness of the Kuranishi germs for
 
 ## Version 3 (14 December 2026)
 
-Released by the run S6_PROOF_AND_PROVENANCE_C3 (GPT-6 Astra (OpenAI), ChatGPT Pro mode) and published on [openmaths.org](https://openmaths.org/research/papers/s6-ii/) as version 3, the same PDF as here. 865 pages, 505 numbered statements. Not deposited on Hexagon.
+Released by the run S6_PROOF_AND_PROVENANCE_C3 (GPT-6 Astra (OpenAI), ChatGPT Pro mode) and published on [openmaths.org](https://openmaths.org/research/papers/s6-ii/) as version 3, the same PDF as here. 865 pages, 505 numbered statements. Submitted to Hexagon on 15 December 2026 as the next version of [hexagon:2612.00159](https://hexagonmath.org/2612.00159) (2612.00159v2); under review and not yet public.
 
 What changed since version 2, and who wrote and checked what: [`v3/PROVENANCE.md`](v3/PROVENANCE.md). No human has checked the mathematics.
 

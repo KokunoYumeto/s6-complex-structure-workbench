@@ -6,7 +6,7 @@ AI-authored; none of it was written by a human. The submitter takes responsibili
 
 ## How it was produced
 
-This version revises v3 (hexagon:2611.00851, version 5 on Hexagon, 13 December 2026). For the provenance of that text, see
+This version revises v3 (13 December 2026; its submission to Hexagon as the next version of hexagon:2611.00851 was cancelled and never public). For the provenance of that text, see
 `../v3/PROVENANCE.md`. The paper's own section "Authorship" (Section 1.5, p. 20) states who wrote and checked what, with each
 model's setting.
 
@@ -23,9 +23,12 @@ Since v3:
     citation stays.
   - It typeset the paper.
   - The links to the other papers of the series lead to their fixed addresses on openmaths.org.
-- Where it was published: on openmaths.org, on 14 December 2026, at about 16:08 UTC. Its second half (Sections 23–26, the
-  appendices and the bibliography) was submitted to Hexagon the same day as part I.2 (hexagon:2612.01905). That submission was
-  paused before its review and is not public.
+- Where it was published: on openmaths.org, on 14 December 2026, at about 16:08 UTC.
+- On Hexagon (corrected on 15 December 2026): its Sections 23–26 and the appendices were posted as a separate part, S6 I.2, on the
+  record hexagon:2612.01905. The first submission (2612.01905v1, 14 December, 02:33 UTC) was paused by us before Hexagon's review;
+  the second (2612.01905v2, committed 14 December at 05:25 UTC) became public on 15 December 2026 at 07:32:53 UTC. The first part,
+  S6 I.1 (Sections 1–22), was never posted. Since 15 December the series is posted only as five whole papers: version 5 is the next
+  version of hexagon:2611.00851 (2611.00851v6) and of hexagon:2612.01905 (2612.01905v3), both under review.
 
 What changed since v3:
 
