@@ -13,15 +13,36 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 | Paper | Version | Commit of the records |
 |---|---|---|
-| [I](#paper-i) | [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 3 (13 December 2026; version 5 on Hexagon) | `f12169ef2ed208810e2480e6dc8b2dd00cc379e0`; version 2: `49c514675670f2b67f81876b9e40985bea45a402`; version 1: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
-| [II](#paper-ii) | [hexagon:2612.00159](https://hexagonmath.org/2612.00159), version 1 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
+| [I](#paper-i) | version 5 (14 December 2026; [openmaths.org](https://openmaths.org/research/papers/s6-i/)); version 4 (14 December 2026); [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 3 (13 December 2026; version 5 on Hexagon) | versions 4 and 5: `bd2ef34e5814b097d70a560b85b611505aaa41d1`; version 3: `f12169ef2ed208810e2480e6dc8b2dd00cc379e0`; version 2: `49c514675670f2b67f81876b9e40985bea45a402`; version 1: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
+| [II](#paper-ii) | version 3 (14 December 2026; [openmaths.org](https://openmaths.org/research/papers/s6-ii/)); version 2 (14 December 2026); [hexagon:2612.00159](https://hexagonmath.org/2612.00159), version 1 (2 December 2026) | versions 2 and 3: `bd2ef34e5814b097d70a560b85b611505aaa41d1`; version 1: `49c514675670f2b67f81876b9e40985bea45a402` |
 | [III](#paper-iii) | [hexagon:2612.00163](https://hexagonmath.org/2612.00163), version 1 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
 | [IV](#paper-iv) | [hexagon:2612.00165](https://hexagonmath.org/2612.00165), version 1 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
 | [V](#paper-v) | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 5 (13 December 2026; version 6 on Hexagon) | `f12169ef2ed208810e2480e6dc8b2dd00cc379e0`; version 4: `49c514675670f2b67f81876b9e40985bea45a402`; versions 1 to 3: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
 
 ## Paper I
 
-*Periods, moduli and the two ends.* [hexagon:2611.00851](https://hexagonmath.org/2611.00851). Read it: [page](papers/I/README.md), [PDF](papers/I/v3/S6_series_I.pdf).
+*Periods, moduli and the two ends.* [hexagon:2611.00851](https://hexagonmath.org/2611.00851); versions 4 and 5 on [openmaths.org](https://openmaths.org/research/papers/s6-i/). Read it: [page](papers/I/README.md), [PDF](papers/I/v5/S6_series_I.pdf).
+
+### Version 5 (14 December 2026)
+
+- Text and records: [`papers/I/v5`](papers/I/README.md): 435 pages, 361 statements. Released by the run S6_PROOF_AND_PROVENANCE_C3 and published on [openmaths.org](https://openmaths.org/research/papers/s6-i/) on 14 December 2026; not deposited on Hexagon.
+- Commit of the files: `bd2ef34e5814b097d70a560b85b611505aaa41d1`.
+- The paper prints the commit of version 2's records, `49c514675670f2b67f81876b9e40985bea45a402`. The records and programs at that commit (the section on version 2 below) concern the statements in their version 2 form.
+- The statement numbers of version 4 and version 5, tag by tag: [`papers/I/v5/NUMBERS_FROM_v4.tsv`](papers/I/v5/NUMBERS_FROM_v4.tsv). Every statement of version 4 is still in version 5 under its tag; no statement is new.
+- The 85 programs the paper names, with their paths and SHA-256: [`papers/I/v5/PROGRAMS.tsv`](papers/I/v5/PROGRAMS.tsv). 63 of them have been in `pro_returns/` since earlier versions; the other 22 are in [`papers/I/v5/programs/`](papers/I/v5/programs/).
+- The run's check events for the paper's statements: [`papers/I/v5/CHECK_EVENTS.tsv`](papers/I/v5/CHECK_EVENTS.tsv); its account of its reading of the whole paper: [`papers/I/v5/PROOFREAD.md`](papers/I/v5/PROOFREAD.md).
+- What changed, and who wrote and checked what: [`papers/I/v5/PROVENANCE.md`](papers/I/v5/PROVENANCE.md). No human has checked the mathematics.
+- Checksums: [`papers/I/v5/MANIFEST.sha256`](papers/I/v5/MANIFEST.sha256).
+
+### Version 4 (14 December 2026)
+
+- Text and records: [`papers/I/v4`](papers/I/README.md): 433 pages, 361 statements. The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on openmaths.org on 14 December 2026.
+- Commit of the files: `bd2ef34e5814b097d70a560b85b611505aaa41d1`.
+- The paper prints the commit of version 2's records, `49c514675670f2b67f81876b9e40985bea45a402`. The records and programs at that commit (the section on version 2 below) concern the statements in their version 2 form.
+- The statement numbers of version 3 and version 4, tag by tag: [`papers/I/v4/NUMBERS_FROM_v3.tsv`](papers/I/v4/NUMBERS_FROM_v3.tsv). Every statement of version 3 is still in version 4 under its tag; 2 statements are new (IA35, IA36).
+- The programs the paper names, with their paths and SHA-256: [`papers/I/v4/PROGRAMS.tsv`](papers/I/v4/PROGRAMS.tsv), the same 85 as in version 5.
+- What changed, and who wrote and checked what: [`papers/I/v4/PROVENANCE.md`](papers/I/v4/PROVENANCE.md). No human has checked the mathematics.
+- Checksums: [`papers/I/v4/MANIFEST.sha256`](papers/I/v4/MANIFEST.sha256).
 
 ### Version 3 (13 December 2026)
 
@@ -245,7 +266,28 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 ## Paper II
 
-*Torus-fibred threefolds and the sign theorem.* [hexagon:2612.00159](https://hexagonmath.org/2612.00159). Read it: [page](papers/II/README.md), [PDF](papers/II/v1/S6_series_II.pdf).
+*Torus-fibred threefolds and the sign theorem.* [hexagon:2612.00159](https://hexagonmath.org/2612.00159); versions 2 and 3 on [openmaths.org](https://openmaths.org/research/papers/s6-ii/). Read it: [page](papers/II/README.md), [PDF](papers/II/v3/S6_series_II.pdf).
+
+### Version 3 (14 December 2026)
+
+- Text and records: [`papers/II/v3`](papers/II/README.md): 865 pages, 505 statements. Released by the run S6_PROOF_AND_PROVENANCE_C3 and published on [openmaths.org](https://openmaths.org/research/papers/s6-ii/) on 14 December 2026; not deposited on Hexagon.
+- Commit of the files: `bd2ef34e5814b097d70a560b85b611505aaa41d1`.
+- The paper prints the commit of version 1's records, `49c514675670f2b67f81876b9e40985bea45a402`, except for the program that checks Section 15.9, which is in [`papers/II/v2/checks/`](papers/II/v2/checks/). The records and programs at that commit (the section on version 1 below) concern the statements in their version 1 form.
+- The statement numbers of version 2 and version 3, tag by tag: [`papers/II/v3/NUMBERS_FROM_v2.tsv`](papers/II/v3/NUMBERS_FROM_v2.tsv). Every statement of version 2 is still in version 3 under its tag; one statement is new (IIA3).
+- The 164 programs the paper names, with their paths and SHA-256: [`papers/II/v3/PROGRAMS.tsv`](papers/II/v3/PROGRAMS.tsv). 159 of them have been in this repository since version 1; four are in [`papers/II/v3/computations/`](papers/II/v3/computations/), and the check of Section 15.9 is in `papers/II/v2/checks/`.
+- The run's check events for the paper's statements: [`papers/II/v3/CHECK_EVENTS.tsv`](papers/II/v3/CHECK_EVENTS.tsv); its account of its reading of the whole paper: [`papers/II/v3/PROOFREAD.md`](papers/II/v3/PROOFREAD.md).
+- What changed, and who wrote and checked what: [`papers/II/v3/PROVENANCE.md`](papers/II/v3/PROVENANCE.md). No human has checked the mathematics.
+- Checksums: [`papers/II/v3/MANIFEST.sha256`](papers/II/v3/MANIFEST.sha256).
+
+### Version 2 (14 December 2026)
+
+- Text and records: [`papers/II/v2`](papers/II/README.md): 859 pages, 504 statements. The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on openmaths.org on 14 December 2026.
+- Commit of the files: `bd2ef34e5814b097d70a560b85b611505aaa41d1`.
+- The paper prints the commit of version 1's records, `49c514675670f2b67f81876b9e40985bea45a402`, except for the program that checks Section 15.9, which is in [`papers/II/v2/checks/`](papers/II/v2/checks/). The records and programs at that commit (the section on version 1 below) concern the statements in their version 1 form.
+- The statement numbers of version 1 and version 2, tag by tag: [`papers/II/v2/NUMBERS_FROM_v1.tsv`](papers/II/v2/NUMBERS_FROM_v1.tsv). 25 statements are new (IIA1, IIA2, IIE01 to IIE15, E046, E051 to E057), and 3 moved to Paper IV (03K8, 01RO, 02UH).
+- The 164 programs the paper names, with their paths and SHA-256: [`papers/II/v2/PROGRAMS.tsv`](papers/II/v2/PROGRAMS.tsv); four are in [`papers/II/v2/computations/`](papers/II/v2/computations/).
+- What changed, and who wrote and checked what: [`papers/II/v2/PROVENANCE.md`](papers/II/v2/PROVENANCE.md). No human has checked the mathematics.
+- Checksums: [`papers/II/v2/MANIFEST.sha256`](papers/II/v2/MANIFEST.sha256).
 
 ### Version 1 (2 December 2026)
 
@@ -1071,6 +1113,7 @@ The numbers and pages are those of the editions of 20 November.
   cross-references added.
 - 1 December 2026: the five papers in the versions of 2 December, with their records in `papers/`; the sections of the earlier versions of Papers I and V stand below the new ones, unchanged.
 - 13 December 2026: version 3 of Paper I and version 5 of Paper V, with their files in `papers/` and the correspondence of statement numbers; the sections of the earlier versions stand below the new ones, unchanged.
+- 14 December 2026: versions 4 and 5 of Paper I and versions 2 and 3 of Paper II, with their files in `papers/`, the correspondence of statement numbers and the programs they name; the sections of the earlier versions stand below the new ones, unchanged.
 
 ---
 
