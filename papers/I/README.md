@@ -1,8 +1,75 @@
 # Paper I: Periods, moduli and the two ends
 
-*The (3,4,∞) family of complex six-spheres*, paper I of five. Version 3, [hexagon:2611.00851](https://hexagonmath.org/2611.00851): deposited 13 December 2026. 418 pages, 359 numbered statements.
+*The (3,4,∞) family of complex six-spheres*, paper I of five. Version 5: released 14 December 2026 and published on [openmaths.org](https://openmaths.org/research/papers/s6-i/). 435 pages, 361 numbered statements. Title of this version: *I. Engel's model has exact parameter disc 0 < |w| < 216*.
 
-We determine the periods, moduli and two limiting regimes of the $(3,4,\infty)$ family of complex six-spheres. A theta expression for its elliptic period gives the exact parameter disc $0<|w|<216$. Integral affine and cusp comparison maps classify the discrete data, parameter identifications and real structures, including the fixed three-spheres. We compute the integral monodromy group, its maximal domain of proper discontinuity and the algebraic dimension of every smooth fibre. Logarithmic direct images and explicit relative differential modules determine the Dolbeault, Bott--Chern, Aeppli and tangent cohomology, all Picard twists and the deformation parameter. Global Dolbeault representatives extend through the multiple fibres and cusp. No member carries a pluriclosed metric, which answers a question of Popovici and Ugarte. At the puncture, the corner monodromy obstructs every proper Hausdorff analytic filling after any finite parameter cover; the analogous obstruction holds for the coprime higher-multiplicity sphere families. At the outer boundary, the intrinsic Albanese invariant obstructs continuation, while the dual period lattices determine the local Hausdorff reflection and all additive limits. The arithmetic norm satisfies exact division and height identities; we describe its torsion values, critical points and level curves.
+Engel's $(3,4,\infty)$ family has exact parameter disc $0<|w|<216$. We classify its identifications and real structures, answer Klingler's proper-discontinuity question, and exclude pluriclosed metrics, answering Popovici and Ugarte. The period calculation uses the zero formulas of Eichler–Zagier and Duke–İmamoğlu; the geometric, cohomology and deformation inputs are those of Viaclovsky, Du–Guo–Kusakabe–Xie and Stelzig.
+
+Corner monodromy obstructs proper Hausdorff fillings at the puncture, even after finite base change, answering Engel's question for these twisted families; the untwisted family has a flat plumbing. Buchdahl's surface criterion and Cornulier's annihilator continuity underlie the outer-boundary and marked-limit results. Abramovich–Karu–Matsuki–Włodarczyk factorization and Kajiwara–Kato–Nakayama log models give the toroidal and logarithmic comparisons; Du Bois's theorem and Steenbrink's degeneration theorem in Chen's closed-strata formulation give the stated Hodge obstructions.
+
+Silverman's heights, Weber's integrality and Hida's Petersson formula supply the arithmetic normalizations. Coates–Wiles in Rubin's account, Gross–Zagier, Kolyvagin and Bump–Friedberg–Hoffstein give the vanishing, height and finiteness inputs; Cremona, Drinfeld and Cai–Shu–Tian give the integral leading-factor constraints. Jossen's unipotent comparison, together with OpenAI's December 2026 period-orbit theorem, proves transcendence of the elliptic norm at every algebraic nontorsion point. It also proves the diagonal case of the relative semi-abelian conjecture of Bertolin, Philippon, B. Saha and E. Saha used here. The explicit periods, cap maps, cohomology tables, division lists and certified arithmetic factors are given with their full proofs.
+
+## Version 5 (14 December 2026)
+
+Released by the run S6_PROOF_AND_PROVENANCE_C3 (GPT-6 Astra (OpenAI), ChatGPT Pro mode) and published on [openmaths.org](https://openmaths.org/research/papers/s6-i/) as version 5, the same PDF as here. 435 pages, 361 numbered statements. Not deposited on Hexagon.
+
+What changed since version 4, and who wrote and checked what: [`v5/PROVENANCE.md`](v5/PROVENANCE.md). No human has checked the mathematics.
+
+### Main theorems
+
+- **Theorem A** (tag `03JT`, p. 8): The period, its exact domain, and its arithmetic norm
+- **Theorem B** (tag `03JU`, p. 10): All discrete data, the parameter, and real forms
+- **Theorem C** (tag `03JV`, p. 11): The monodromy quotient and every fibre's algebraic dimension
+- **Theorem D** (tag `03JW`, p. 12): Cohomology and the ordinary relative differential modules
+- **Theorem E** (tag `03JX`, p. 13): Every Picard twist and the deformation parameter
+- **Theorem F** (tag `03JY`, p. 14): The puncture and the obstruction to every proper filling
+- **Theorem G** (tag `03JZ`, p. 15): The outer boundary and all marked additive limits
+
+### Files of this version (`v5/`)
+
+| File | What it is |
+|---|---|
+| [`S6_series_I.tex`](v5/S6_series_I.tex) | the source |
+| [`xref_in.tex`](v5/xref_in.tex) | the labels of the other papers that this one cites, as web links |
+| [`S6_series_I.pdf`](v5/S6_series_I.pdf) | the paper, with all its links |
+| [`STATEMENTS.tsv`](v5/STATEMENTS.tsv) | every numbered statement with its permanent tag |
+| [`NUMBERS_FROM_v4.tsv`](v5/NUMBERS_FROM_v4.tsv) | each tag's statement number in the previous version and in this one |
+| [`PROGRAMS.tsv`](v5/PROGRAMS.tsv) | the programs it names: path in this repository, SHA-256 and size |
+| [`programs/`](v5/programs/) | programs it names that were not yet in this repository |
+| [`CHECK_EVENTS.tsv`](v5/CHECK_EVENTS.tsv) | the run's check events for this paper's statements |
+| [`PROOFREAD.md`](v5/PROOFREAD.md) | the run's account of its reading of the whole paper |
+| [`PROVENANCE.md`](v5/PROVENANCE.md) | who wrote and checked what, and what changed |
+| [`RELEASED.md`](v5/RELEASED.md) | where it was released and published |
+| [`MANIFEST.sha256`](v5/MANIFEST.sha256) | checksums |
+
+## Version 4 (14 December 2026)
+
+The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on openmaths.org as version 4. 433 pages, 361 numbered statements.
+
+What changed since version 3, and who wrote and checked what: [`v4/PROVENANCE.md`](v4/PROVENANCE.md). No human has checked the mathematics.
+
+### Main theorems
+
+- **Theorem A** (tag `03JT`, p. 8): The period, its exact domain, and its arithmetic norm
+- **Theorem B** (tag `03JU`, p. 10): All discrete data, the parameter, and real forms
+- **Theorem C** (tag `03JV`, p. 11): The monodromy quotient and every fibre's algebraic dimension
+- **Theorem D** (tag `03JW`, p. 12): Cohomology and the ordinary relative differential modules
+- **Theorem E** (tag `03JX`, p. 13): Every Picard twist and the deformation parameter
+- **Theorem F** (tag `03JY`, p. 14): The puncture and the obstruction to every proper filling
+- **Theorem G** (tag `03JZ`, p. 15): The outer boundary and all marked additive limits
+
+### Files of this version (`v4/`)
+
+| File | What it is |
+|---|---|
+| [`S6_series_I.tex`](v4/S6_series_I.tex) | the source |
+| [`xref_in.tex`](v4/xref_in.tex) | the labels of the other papers that this one cites, as web links |
+| [`S6_series_I.pdf`](v4/S6_series_I.pdf) | the paper, with all its links |
+| [`STATEMENTS.tsv`](v4/STATEMENTS.tsv) | every numbered statement with its permanent tag |
+| [`NUMBERS_FROM_v3.tsv`](v4/NUMBERS_FROM_v3.tsv) | each tag's statement number in the previous version and in this one |
+| [`PROGRAMS.tsv`](v4/PROGRAMS.tsv) | the programs it names: path in this repository, SHA-256 and size |
+| [`PROVENANCE.md`](v4/PROVENANCE.md) | who wrote and checked what, and what changed |
+| [`PUBLISHED.md`](v4/PUBLISHED.md) | where it was published |
+| [`MANIFEST.sha256`](v4/MANIFEST.sha256) | checksums |
 
 ## Version 3 (13 December 2026)
 

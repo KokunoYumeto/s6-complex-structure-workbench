@@ -12,7 +12,7 @@
 | **together** | 3,834 | 1,416 | 10,699 | 687 | |
 
 
-**Newer versions.** [I](I/README.md): version 3, [hexagon:2611.00851](https://hexagonmath.org/2611.00851) version 5 on Hexagon, 13 December 2026; 418 pages, 359 statements; [V](V/README.md): version 5, [hexagon:2611.00742](https://hexagonmath.org/2611.00742) version 6 on Hexagon, 13 December 2026; 203 pages, 120 statements. Each version's `PROVENANCE.md` says what changed and who wrote and checked it. The table above gives the versions of 2 December 2026.
+**Newer versions.** [I](I/README.md): version 5, released 14 December 2026 and published on [openmaths.org](https://openmaths.org/research/papers/s6-i/); 435 pages, 361 statements (version 4, the text of 14 December before its release, 433 pages; version 3, [hexagon:2611.00851](https://hexagonmath.org/2611.00851) version 5 on Hexagon, 13 December 2026, 418 pages, 359 statements); [II](II/README.md): version 3, released 14 December 2026 and published on [openmaths.org](https://openmaths.org/research/papers/s6-ii/); 865 pages, 505 statements (version 2, the text of 14 December before its release, 859 pages); [V](V/README.md): version 5, [hexagon:2611.00742](https://hexagonmath.org/2611.00742) version 6 on Hexagon, 13 December 2026; 203 pages, 120 statements. Each version's `PROVENANCE.md` says what changed and who wrote and checked it. The table above gives the versions of 2 December 2026.
 
 | Paper | Main result | Uses |
 |---|---|---|
