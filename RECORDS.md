@@ -13,11 +13,11 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 | Paper | Version | Commit of the records |
 |---|---|---|
-| [I](#paper-i) | version 5 (14 December 2026; [openmaths.org](https://openmaths.org/research/papers/s6-i/); on Hexagon under review as the next version of [hexagon:2611.00851](https://hexagonmath.org/2611.00851) and [hexagon:2612.01905](https://hexagonmath.org/2612.01905)); version 4 (14 December 2026); version 3 (13 December 2026; its Hexagon submission was cancelled); [hexagon:2611.00851](https://hexagonmath.org/2611.00851) shows version 2 (2 December 2026) | versions 4 and 5: `bd2ef34e5814b097d70a560b85b611505aaa41d1`; version 3: `f12169ef2ed208810e2480e6dc8b2dd00cc379e0`; version 2: `49c514675670f2b67f81876b9e40985bea45a402`; version 1: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
-| [II](#paper-ii) | version 3 (14 December 2026; [openmaths.org](https://openmaths.org/research/papers/s6-ii/); on Hexagon under review as the next version of [hexagon:2612.00159](https://hexagonmath.org/2612.00159)); version 2 (14 December 2026); [hexagon:2612.00159](https://hexagonmath.org/2612.00159), version 1 (2 December 2026) | versions 2 and 3: `bd2ef34e5814b097d70a560b85b611505aaa41d1`; version 1: `49c514675670f2b67f81876b9e40985bea45a402` |
+| [I](#paper-i) | version 5 (14 December 2026, title page and abstract of 15 December; [openmaths.org](https://openmaths.org/research/papers/s6-i/); on Hexagon under review as the next version of [hexagon:2611.00851](https://hexagonmath.org/2611.00851)); version 4 (14 December 2026); version 3 (13 December 2026; its Hexagon submission was cancelled); [hexagon:2611.00851](https://hexagonmath.org/2611.00851) shows version 2 (2 December 2026) | version 5: `70ad51b94a93e2bc91fa8a2852aeee1b636d006f` (as released: `bd2ef34e5814b097d70a560b85b611505aaa41d1`); version 4: `bd2ef34e5814b097d70a560b85b611505aaa41d1`; version 3: `f12169ef2ed208810e2480e6dc8b2dd00cc379e0`; version 2: `49c514675670f2b67f81876b9e40985bea45a402`; version 1: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
+| [II](#paper-ii) | version 3 (14 December 2026, title page and abstract of 15 December; [openmaths.org](https://openmaths.org/research/papers/s6-ii/); on Hexagon under review, with the earlier title page, as the next version of [hexagon:2612.00159](https://hexagonmath.org/2612.00159)); version 2 (14 December 2026); [hexagon:2612.00159](https://hexagonmath.org/2612.00159), version 1 (2 December 2026) | version 3: `70ad51b94a93e2bc91fa8a2852aeee1b636d006f` (as released: `bd2ef34e5814b097d70a560b85b611505aaa41d1`); version 2: `bd2ef34e5814b097d70a560b85b611505aaa41d1`; version 1: `49c514675670f2b67f81876b9e40985bea45a402` |
 | [III](#paper-iii) | [hexagon:2612.00163](https://hexagonmath.org/2612.00163), version 1 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
 | [IV](#paper-iv) | [hexagon:2612.00165](https://hexagonmath.org/2612.00165), version 1 (2 December 2026) | `49c514675670f2b67f81876b9e40985bea45a402` |
-| [V](#paper-v) | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 5 (13 December 2026; version 6 on Hexagon) | `f12169ef2ed208810e2480e6dc8b2dd00cc379e0`; version 4: `49c514675670f2b67f81876b9e40985bea45a402`; versions 1 to 3: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
+| [V](#paper-v) | version 7 (14 December 2026, title page and abstract of 15 December; [openmaths.org](https://openmaths.org/research/papers/s6-v/); there is no version 6); [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 5 (13 December 2026; version 6 on Hexagon) | version 7: `70ad51b94a93e2bc91fa8a2852aeee1b636d006f`; version 5: `f12169ef2ed208810e2480e6dc8b2dd00cc379e0`; version 4: `49c514675670f2b67f81876b9e40985bea45a402`; versions 1 to 3: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
 
 ## Paper I
 
@@ -25,8 +25,8 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 ### Version 5 (14 December 2026)
 
-- Text and records: [`papers/I/v5`](papers/I/README.md): 435 pages, 361 statements. Released by the run S6_PROOF_AND_PROVENANCE_C3 and published on [openmaths.org](https://openmaths.org/research/papers/s6-i/) on 14 December 2026; submitted to Hexagon on 15 December 2026 as the next version of [hexagon:2611.00851](https://hexagonmath.org/2611.00851) (2611.00851v6) and of [hexagon:2612.01905](https://hexagonmath.org/2612.01905) (2612.01905v3), both under review.
-- Commit of the files: `bd2ef34e5814b097d70a560b85b611505aaa41d1`.
+- Text and records: [`papers/I/v5`](papers/I/README.md): 435 pages, 361 statements. Released by the run S6_PROOF_AND_PROVENANCE_C3 and published on [openmaths.org](https://openmaths.org/research/papers/s6-i/) on 14 December 2026. On 15 December 2026 its title page and abstract were changed, and nothing else: the title page carries only the title, and the abstract keeps its result sentences without those that only say whose theorems are used (every author they named is credited in the text). On Hexagon it is under review as the next version of [hexagon:2611.00851](https://hexagonmath.org/2611.00851) (2611.00851v7, submitted 15 December 2026); two submissions of the same day with the earlier title page (2611.00851v6, and 2612.01905v3 on the record of the part S6 I.2) were cancelled before review and never public.
+- Commit of the files: `70ad51b94a93e2bc91fa8a2852aeee1b636d006f` (title page and abstract of 15 December); as released, `bd2ef34e5814b097d70a560b85b611505aaa41d1`.
 - The paper prints the commit of version 2's records, `49c514675670f2b67f81876b9e40985bea45a402`. The records and programs at that commit (the section on version 2 below) concern the statements in their version 2 form.
 - The statement numbers of version 4 and version 5, tag by tag: [`papers/I/v5/NUMBERS_FROM_v4.tsv`](papers/I/v5/NUMBERS_FROM_v4.tsv). Every statement of version 4 is still in version 5 under its tag; no statement is new.
 - The 85 programs the paper names, with their paths and SHA-256: [`papers/I/v5/PROGRAMS.tsv`](papers/I/v5/PROGRAMS.tsv). 63 of them have been in `pro_returns/` since earlier versions; the other 22 are in [`papers/I/v5/programs/`](papers/I/v5/programs/).
@@ -36,7 +36,7 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 ### Version 4 (14 December 2026)
 
-- Text and records: [`papers/I/v4`](papers/I/README.md): 433 pages, 361 statements. The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on openmaths.org on 14 December 2026. Its Sections 23–26 and appendices were public on Hexagon as a separate part, S6 I.2 ([hexagon:2612.01905](https://hexagonmath.org/2612.01905), 2612.01905v2, from 15 December 2026, 07:32 UTC); since that day the series is posted only as whole papers.
+- Text and records: [`papers/I/v4`](papers/I/README.md): 433 pages, 361 statements. The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on openmaths.org on 14 December 2026. Its Sections 23–26 and appendices were public on Hexagon as a separate part, S6 I.2 ([hexagon:2612.01905](https://hexagonmath.org/2612.01905), 2612.01905v2, from 15 December 2026, 07:32 UTC); that record was withdrawn on 15 December 2026 at 13:29 UTC as a duplicate of hexagon:2611.00851, and the series is posted only as whole papers.
 - Commit of the files: `bd2ef34e5814b097d70a560b85b611505aaa41d1`.
 - The paper prints the commit of version 2's records, `49c514675670f2b67f81876b9e40985bea45a402`. The records and programs at that commit (the section on version 2 below) concern the statements in their version 2 form.
 - The statement numbers of version 3 and version 4, tag by tag: [`papers/I/v4/NUMBERS_FROM_v3.tsv`](papers/I/v4/NUMBERS_FROM_v3.tsv). Every statement of version 3 is still in version 4 under its tag; 2 statements are new (IA35, IA36).
@@ -270,8 +270,8 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 ### Version 3 (14 December 2026)
 
-- Text and records: [`papers/II/v3`](papers/II/README.md): 865 pages, 505 statements. Released by the run S6_PROOF_AND_PROVENANCE_C3 and published on [openmaths.org](https://openmaths.org/research/papers/s6-ii/) on 14 December 2026; submitted to Hexagon on 15 December 2026 as the next version of [hexagon:2612.00159](https://hexagonmath.org/2612.00159) (2612.00159v2), under review.
-- Commit of the files: `bd2ef34e5814b097d70a560b85b611505aaa41d1`.
+- Text and records: [`papers/II/v3`](papers/II/README.md): 865 pages, 505 statements. Released by the run S6_PROOF_AND_PROVENANCE_C3 and published on [openmaths.org](https://openmaths.org/research/papers/s6-ii/) on 14 December 2026. On 15 December 2026 its title page and abstract were changed in the same way, and one more address of a book copy put online by others was removed from its bibliography. On Hexagon it was submitted on 15 December 2026, before those changes, as the next version of [hexagon:2612.00159](https://hexagonmath.org/2612.00159) (2612.00159v2), under review.
+- Commit of the files: `70ad51b94a93e2bc91fa8a2852aeee1b636d006f` (title page and abstract of 15 December); as released, `bd2ef34e5814b097d70a560b85b611505aaa41d1`.
 - The paper prints the commit of version 1's records, `49c514675670f2b67f81876b9e40985bea45a402`, except for the program that checks Section 15.9, which is in [`papers/II/v2/checks/`](papers/II/v2/checks/). The records and programs at that commit (the section on version 1 below) concern the statements in their version 1 form.
 - The statement numbers of version 2 and version 3, tag by tag: [`papers/II/v3/NUMBERS_FROM_v2.tsv`](papers/II/v3/NUMBERS_FROM_v2.tsv). Every statement of version 2 is still in version 3 under its tag; one statement is new (IIA3).
 - The 164 programs the paper names, with their paths and SHA-256: [`papers/II/v3/PROGRAMS.tsv`](papers/II/v3/PROGRAMS.tsv). 159 of them have been in this repository since version 1; four are in [`papers/II/v3/computations/`](papers/II/v3/computations/), and the check of Section 15.9 is in `papers/II/v2/checks/`.
@@ -930,7 +930,16 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 ## Paper V
 
-*Complex fourfolds from the family.* [hexagon:2611.00742](https://hexagonmath.org/2611.00742). Read it: [page](papers/V/README.md), [PDF](papers/V/v5/S6_series_V.pdf).
+*Complex fourfolds from the family.* [hexagon:2611.00742](https://hexagonmath.org/2611.00742); version 7 on [openmaths.org](https://openmaths.org/research/papers/s6-v/). Read it: [page](papers/V/README.md), [PDF](papers/V/v7/S6_series_V.pdf).
+
+### Version 7 (14 December 2026)
+
+- Text and records: [`papers/V/v7`](papers/V/README.md): 205 pages, 120 statements. The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2 (carried unchanged to checkpoint 8 of S6_PROOF_AND_PROVENANCE_C3), published on [openmaths.org](https://openmaths.org/research/papers/s6-v/) on 14 December 2026 as version 7; there is no version 6 (openmaths.org numbered it after Hexagon's version 6, which is version 5 here). On 15 December 2026 its title page and abstract were changed as Paper I's were. Not on Hexagon.
+- Commit of the files: `70ad51b94a93e2bc91fa8a2852aeee1b636d006f`.
+- The paper prints the commit of version 4's records, `49c514675670f2b67f81876b9e40985bea45a402`. The records and programs at that commit (the section on version 4 below) concern the statements in their version 4 form.
+- The statement numbers of version 5 and version 7, tag by tag: [`papers/V/v7/NUMBERS_FROM_v5.tsv`](papers/V/v7/NUMBERS_FROM_v5.tsv). Every statement of version 5 is still in version 7 under its tag; no statement is new.
+- What changed, and who wrote and checked what: [`papers/V/v7/PROVENANCE.md`](papers/V/v7/PROVENANCE.md). No human has checked the mathematics.
+- Checksums: [`papers/V/v7/MANIFEST.sha256`](papers/V/v7/MANIFEST.sha256).
 
 ### Version 5 (13 December 2026)
 
@@ -1115,6 +1124,7 @@ The numbers and pages are those of the editions of 20 November.
 - 13 December 2026: version 3 of Paper I and version 5 of Paper V, with their files in `papers/` and the correspondence of statement numbers; the sections of the earlier versions stand below the new ones, unchanged.
 - 14 December 2026: versions 4 and 5 of Paper I and versions 2 and 3 of Paper II, with their files in `papers/`, the correspondence of statement numbers and the programs they name; the sections of the earlier versions stand below the new ones, unchanged.
 - 15 December 2026: the Hexagon records of Papers I and II corrected. The series is posted on Hexagon only as five whole papers. Version 5 of Paper I is under review as the next version of hexagon:2611.00851 and of hexagon:2612.01905, which carried the part S6 I.2 (public from 07:32 UTC that day); version 3 of Paper II is under review as the next version of hexagon:2612.00159; the Hexagon submission of version 3 of Paper I was cancelled and never public.
+- 15 December 2026, later: the title pages and abstracts of version 5 of Paper I and version 3 of Paper II changed, and nothing else in them apart from one more book-copy address in Paper II: the title page carries only the title, and the abstract keeps its result sentences without those that only say whose theorems are used. Version 7 of Paper V added, with the same change. The Hexagon records brought up to date: the Paper I submissions of that day with the earlier title page were cancelled before review, version 5 of Paper I is under review as 2611.00851v7, and hexagon:2612.01905 was withdrawn as a duplicate of hexagon:2611.00851. The addresses of book copies put online by others were removed from the TeX of version 5 of Paper V and version 2 of Paper II and from the check records of version 1 of Paper II, as each folder's note says.
 
 ---
 
