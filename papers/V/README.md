@@ -1,8 +1,37 @@
 # Paper V: Complex fourfolds from the family
 
-*The (3,4,∞) family of complex six-spheres*, paper V of five. Version 5, [hexagon:2611.00742](https://hexagonmath.org/2611.00742): deposited 13 December 2026. 203 pages, 120 numbered statements.
+*The (3,4,∞) family of complex six-spheres*, paper V of five. Version 7: published on [openmaths.org](https://openmaths.org/research/papers/s6-v/) on 14 December 2026, with its title page and abstract changed on 15 December 2026; not on Hexagon. 205 pages, 120 numbered statements. Title of this version: *V. Complex structures on Mandal's minimal connected sum and an abelian analogue of Engel's lifted-translation question*. Version 5, [hexagon:2611.00742](https://hexagonmath.org/2611.00742): deposited 13 December 2026. There is no version 6: openmaths.org numbered this text after Hexagon's version 6, which is version 5 here.
 
-We construct compact complex fourfolds diffeomorphic, with their complex orientation, to $3\mathbb{HP}^2\#(-\mathbb{HP}^2)$. They form a family of complex three-tori over $\mathbb P^1$ with monodromy in $GL_6(\mathbb Z)$: two multiple fibres, of multiplicities five and four, and one Kuhn cusp. Its periods come from the exterior square of the genus-two pencil $y^2=x^5+\lambda^3x+\lambda^4$. The family is parametrized exactly by the half-plane $\operatorname{Im}\xi>c_*$, where $c_*\approx1.09454$ is minus the minimum of an explicit real-analytic period function. We compute the Hodge numbers, the tangent cohomology (the Kuranishi germ is smooth of dimension one) and the automorphism group $\mathbb C\times\mathbb Z/2$, and we show that the family extends analytically across no boundary point of its parameter domain. We also construct a compact complex fourfold outside Fujiki's class $\mathcal C$ as a small crepant resolution of a Weierstrass model, bimeromorphic to the fibre product of a complex six-sphere with an elliptic surface; give an effective classification of the integral monodromy data of this kind that yield three-connected eight-manifolds, all of which are diffeomorphic to $3\mathbb{HP}^2\#(-\mathbb{HP}^2)$; and describe shifted fibre products of complex dimension five.
+We construct a holomorphic family of complex structures on $3\mathbb{HP}^2\#(-\mathbb{HP}^2)$, the minimal connected sum in Mandal's almost-complex criterion. The fourfolds have three-torus fibres, multiple fibres of orders five and four, and one toroidal cusp. We determine their exact parameter half-plane, Hodge numbers, tangent cohomology, automorphisms and smooth one-dimensional Kuranishi germ. Deligne's semisimplicity excludes polarized sources in an abelian-surface analogue of Engel's lifted-translation question. A resolved elliptic fibre product lies outside Fujiki's class; shifted products give explicit complex fivefolds. Whitehead's quadratic exact sequence supplies a cusp obstruction to sphere-product connected summands.
+
+## Version 7 (14 December 2026)
+
+The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on [openmaths.org](https://openmaths.org/research/papers/s6-v/) as version 7, the same PDF as here. 205 pages, 120 numbered statements. Its title page and abstract were changed on 15 December 2026: the title page carries only the title, and the abstract keeps its result sentences without those that only say whose theorems are used. There is no version 6. Not deposited on Hexagon.
+
+What changed since version 5, and who wrote and checked what: [`v7/PROVENANCE.md`](v7/PROVENANCE.md). No human has checked the mathematics.
+
+### Main theorems
+
+- **Theorem A** (tag `03KU`, p. 5): The oriented diffeomorphism type
+- **Theorem B** (tag `03KV`, p. 6): The exact family and its two ends
+- **Theorem C** (tag `03KT`, p. 7): The genus-two period construction
+- **Theorem D** (tag `03KS`, p. 7): The integral rank-six construction
+- **Theorem E** (tag `03KW`, p. 7): The integral input classification
+- **Theorem F** (tag `03KR`, p. 8): The resolved transverse elliptic fibre product
+
+### Files of this version (`v7/`)
+
+| File | What it is |
+|---|---|
+| [`S6_series_V.tex`](v7/S6_series_V.tex) | the source |
+| [`xref_in.tex`](v7/xref_in.tex) | the labels of the other papers that this one cites, as web links |
+| [`S6_series_V.pdf`](v7/S6_series_V.pdf) | the paper, with all its links |
+| [`computations/`](v7/computations/) | the program the paper names in §23.3, with its README |
+| [`STATEMENTS.tsv`](v7/STATEMENTS.tsv) | every numbered statement with its permanent tag |
+| [`NUMBERS_FROM_v5.tsv`](v7/NUMBERS_FROM_v5.tsv) | each tag's statement number in the previous version and in this one |
+| [`PROVENANCE.md`](v7/PROVENANCE.md) | who wrote and checked what, and what changed |
+| [`PUBLISHED.md`](v7/PUBLISHED.md) | where it was published |
+| [`MANIFEST.sha256`](v7/MANIFEST.sha256) | checksums |
 
 ## Version 5 (13 December 2026)
 

@@ -27,8 +27,9 @@ Since v3:
 - On Hexagon (corrected on 15 December 2026): its Sections 23–26 and the appendices were posted as a separate part, S6 I.2, on the
   record hexagon:2612.01905. The first submission (2612.01905v1, 14 December, 02:33 UTC) was paused by us before Hexagon's review;
   the second (2612.01905v2, committed 14 December at 05:25 UTC) became public on 15 December 2026 at 07:32:53 UTC. The first part,
-  S6 I.1 (Sections 1–22), was never posted. Since 15 December the series is posted only as five whole papers: version 5 is the next
-  version of hexagon:2611.00851 (2611.00851v6) and of hexagon:2612.01905 (2612.01905v3), both under review.
+  S6 I.1 (Sections 1–22), was never posted. The record hexagon:2612.01905 was withdrawn on 15 December at 13:29 UTC as a
+  duplicate of hexagon:2611.00851, whose next public version contains all of it. The series is posted only as five whole papers:
+  version 5 is under review as the next version of hexagon:2611.00851 (2611.00851v7).
 
 What changed since v3:
 

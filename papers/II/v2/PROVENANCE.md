@@ -119,7 +119,7 @@ No human has checked the mathematics.
 | File | What it is |
 |---|---|
 | `S6_series_II.tex`, `xref_in.tex` | the source; `xref_in.tex` holds the labels of the other papers that this one cites, as web links |
-| `S6_series_II.pdf` | the paper: 859 pages, 9,773 links |
+| `S6_series_II.pdf` | the paper: 859 pages, 9,772 links |
 | `computations/` | four programs the paper names, with their README; `monodromy_tables.py` and `cubic_suspension_check.py` read the paper's tables from `paper.tex` beside this folder, so copy `S6_series_II.tex` to `paper.tex` before running them |
 | `checks/II_P205_symmetries_check.py` | the check of §15.9 (every line it prints should begin with `ok`) |
 | `STATEMENTS.tsv` | the 504 numbered statements with their permanent tags; `proof` gives the page, `depends_on` the tags its statement and proof cite |

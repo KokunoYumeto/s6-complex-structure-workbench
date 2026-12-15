@@ -28,6 +28,10 @@ Since v2:
   - The citations stay.
   - It typeset the paper.
   - The links to the other papers of the series lead to their fixed addresses on openmaths.org.
+- On 15 December 2026 Claude Opus 5.5 (Anthropic), at effort max, changed the title page and the abstract, as `RELEASED.md` says:
+  the title page carries only the title, and the abstract keeps its result sentences without those, and one clause, that only
+  say whose theorems are used. It removed the address of a fourth copy of a book put online by others, tome 2 of SGA 4 retyped
+  on a third person's page; the citation stays. The paper was typeset again.
 
 What changed since v2:
 
@@ -83,7 +87,9 @@ One statement is new in this version (IIA3) and none is dropped. `NUMBERS_FROM_v
     SymPy 1.14.
   - The check of §15.9 is in `../v2/checks/`, the folder the paper names.
 - **The build.** It has no errors, no undefined references, no overfull boxes wider than 2 pt (the largest is 1.6 pt), no text
-  outside a page and no unresolved reference. Pages 1, 784, 818 and 863 were rendered and looked at.
+  outside a page and no unresolved reference. Pages 1, 784, 818 and 863 were rendered and looked at. After the changes of 15
+  December the build was checked again in the same way (865 pages, every label's number and page as before), and pages 1 and 2
+  were rendered and looked at.
 
 ## Human understanding
 
@@ -94,7 +100,7 @@ No human has checked the mathematics.
 | File | What it is |
 |---|---|
 | `S6_series_II.tex`, `xref_in.tex` | the source; `xref_in.tex` holds the labels of the other papers that this one cites, as web links |
-| `S6_series_II.pdf` | the paper: 865 pages, 9,779 links |
+| `S6_series_II.pdf` | the paper: 865 pages, 9,778 links |
 | `computations/` | four programs the paper names, with their README; `monodromy_tables.py` and `cubic_suspension_check.py` read the paper's tables from `paper.tex` beside this folder, so copy `S6_series_II.tex` to `paper.tex` before running them |
 | `STATEMENTS.tsv` | the 505 numbered statements with their permanent tags; `proof` gives the page, `depends_on` the tags its statement and proof cite |
 | `NUMBERS_FROM_v2.tsv` | each tag's statement number in v2 and in v3 |

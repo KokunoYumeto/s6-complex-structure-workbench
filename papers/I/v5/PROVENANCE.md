@@ -23,6 +23,9 @@ Since v4:
     citation stays.
   - It typeset the paper.
   - The links to the other papers of the series lead to their fixed addresses on openmaths.org.
+- On 15 December 2026 Claude Opus 5.5 (Anthropic), at effort max, changed the title page and the abstract, and nothing else, as
+  `RELEASED.md` says: the title page carries only the title, and the abstract keeps its result sentences without those that
+  only say whose theorems are used. The two byline lines of GPT-6.3 Astra became one. The paper was typeset again.
 
 What changed since v4:
 
@@ -72,7 +75,9 @@ No statement is new in this version and none is dropped. `NUMBERS_FROM_v4.tsv` g
   - The other 22 are in `programs/` here.
   - The run records that it located and hashed them. It does not claim to have run them again.
 - **The build.** It has no errors, no undefined references, no overfull boxes wider than 2 pt, no text outside a page and no
-  unresolved reference. Pages 1, 18, 81, 179, 383 and 434 were rendered and looked at.
+  unresolved reference. Pages 1, 18, 81, 179, 383 and 434 were rendered and looked at. After the change of 15 December the
+  build was checked again in the same way (435 pages, every label's number and page as before), and pages 1 and 2 were rendered
+  and looked at.
 
 ## Human understanding
 

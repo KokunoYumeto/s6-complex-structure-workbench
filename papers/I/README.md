@@ -1,16 +1,16 @@
 # Paper I: Periods, moduli and the two ends
 
-*The (3,4,∞) family of complex six-spheres*, paper I of five. Version 5: released 14 December 2026, published on [openmaths.org](https://openmaths.org/research/papers/s6-i/), and submitted to Hexagon on 15 December 2026 (under review). 435 pages, 361 numbered statements. Title of this version: *I. Engel's model has exact parameter disc 0 < |w| < 216*.
+*The (3,4,∞) family of complex six-spheres*, paper I of five. Version 5: released 14 December 2026 and published on [openmaths.org](https://openmaths.org/research/papers/s6-i/); its title page and abstract were changed on 15 December 2026, and it is under review on Hexagon as the next version of [hexagon:2611.00851](https://hexagonmath.org/2611.00851). 435 pages, 361 numbered statements. Title of this version: *I. Engel's model has exact parameter disc 0 < |w| < 216*.
 
-Engel's $(3,4,\infty)$ family has exact parameter disc $0<|w|<216$. We classify its identifications and real structures, answer Klingler's proper-discontinuity question, and exclude pluriclosed metrics, answering Popovici and Ugarte. The period calculation uses the zero formulas of Eichler–Zagier and Duke–İmamoğlu; the geometric, cohomology and deformation inputs are those of Viaclovsky, Du–Guo–Kusakabe–Xie and Stelzig.
+Engel's $(3,4,\infty)$ family has exact parameter disc $0<|w|<216$. We classify its identifications and real structures, answer Klingler's proper-discontinuity question, and exclude pluriclosed metrics, answering Popovici and Ugarte.
 
-Corner monodromy obstructs proper Hausdorff fillings at the puncture, even after finite base change, answering Engel's question for these twisted families; the untwisted family has a flat plumbing. Buchdahl's surface criterion and Cornulier's annihilator continuity underlie the outer-boundary and marked-limit results. Abramovich–Karu–Matsuki–Włodarczyk factorization and Kajiwara–Kato–Nakayama log models give the toroidal and logarithmic comparisons; Du Bois's theorem and Steenbrink's degeneration theorem in Chen's closed-strata formulation give the stated Hodge obstructions.
+Corner monodromy obstructs proper Hausdorff fillings at the puncture, even after finite base change, answering Engel's question for these twisted families; the untwisted family has a flat plumbing.
 
-Silverman's heights, Weber's integrality and Hida's Petersson formula supply the arithmetic normalizations. Coates–Wiles in Rubin's account, Gross–Zagier, Kolyvagin and Bump–Friedberg–Hoffstein give the vanishing, height and finiteness inputs; Cremona, Drinfeld and Cai–Shu–Tian give the integral leading-factor constraints. Jossen's unipotent comparison, together with OpenAI's December 2026 period-orbit theorem, proves transcendence of the elliptic norm at every algebraic nontorsion point. It also proves the diagonal case of the relative semi-abelian conjecture of Bertolin, Philippon, B. Saha and E. Saha used here. The explicit periods, cap maps, cohomology tables, division lists and certified arithmetic factors are given with their full proofs.
+Jossen's unipotent comparison, together with OpenAI's December 2026 period-orbit theorem, proves transcendence of the elliptic norm at every algebraic nontorsion point. It also proves the diagonal case of the relative semi-abelian conjecture of Bertolin, Philippon, B. Saha and E. Saha used here. The explicit periods, cap maps, cohomology tables, division lists and certified arithmetic factors are given with their full proofs.
 
 ## Version 5 (14 December 2026)
 
-Released by the run S6_PROOF_AND_PROVENANCE_C3 (GPT-6 Astra (OpenAI), ChatGPT Pro mode) and published on [openmaths.org](https://openmaths.org/research/papers/s6-i/) as version 5, the same PDF as here. 435 pages, 361 numbered statements. Submitted to Hexagon on 15 December 2026 as the next version of [hexagon:2611.00851](https://hexagonmath.org/2611.00851) (2611.00851v6) and of [hexagon:2612.01905](https://hexagonmath.org/2612.01905) (2612.01905v3); both are under review and not yet public. The series is posted on Hexagon only as five whole papers.
+Released by the run S6_PROOF_AND_PROVENANCE_C3 (GPT-6 Astra (OpenAI), ChatGPT Pro mode) and published on [openmaths.org](https://openmaths.org/research/papers/s6-i/) as version 5, the same PDF as here. 435 pages, 361 numbered statements. On 15 December 2026 its title page and abstract were changed, and nothing else: the title page carries only the title, and the abstract keeps its result sentences without those that only say whose theorems are used. Submitted to Hexagon the same day as the next version of [hexagon:2611.00851](https://hexagonmath.org/2611.00851) (2611.00851v7), under review; two submissions earlier that day, with the earlier title page, were cancelled before review. The series is posted on Hexagon only as five whole papers.
 
 What changed since version 4, and who wrote and checked what: [`v5/PROVENANCE.md`](v5/PROVENANCE.md). No human has checked the mathematics.
 
@@ -43,7 +43,7 @@ What changed since version 4, and who wrote and checked what: [`v5/PROVENANCE.md
 
 ## Version 4 (14 December 2026)
 
-The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on openmaths.org as version 4. 433 pages, 361 numbered statements. Its Sections 23–26 and appendices were public on Hexagon as a separate part, S6 I.2 ([hexagon:2612.01905](https://hexagonmath.org/2612.01905), from 15 December 2026); since that day the series is posted only as whole papers, and that record's next version is the whole version 5.
+The text of checkpoint 8 of the run S6_PROOF_AND_PROVENANCE_C2, published on openmaths.org as version 4. 433 pages, 361 numbered statements. Its Sections 23–26 and appendices were public on Hexagon as a separate part, S6 I.2 ([hexagon:2612.01905](https://hexagonmath.org/2612.01905), from 07:32 UTC on 15 December 2026); that record was withdrawn the same day as a duplicate of hexagon:2611.00851, and the series is posted only as whole papers.
 
 What changed since version 3, and who wrote and checked what: [`v4/PROVENANCE.md`](v4/PROVENANCE.md). No human has checked the mathematics.
 
