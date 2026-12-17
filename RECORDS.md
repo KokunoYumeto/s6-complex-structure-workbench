@@ -15,7 +15,7 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 |---|---|---|
 | [I](#paper-i) | version 5 (14 December 2026, title page, abstract and metadata title of 15 December; [openmaths.org](https://openmaths.org/research/papers/s6-i/); on Hexagon under review as the next version of [hexagon:2611.00851](https://hexagonmath.org/2611.00851)); version 4 (14 December 2026); version 3 (13 December 2026; its Hexagon submission was cancelled); [hexagon:2611.00851](https://hexagonmath.org/2611.00851) shows version 2 (2 December 2026) | version 5: `7b15214d0b649d1c3dea5de25d8b7196c4f86144` (as released: `bd2ef34e5814b097d70a560b85b611505aaa41d1`); version 4: `bd2ef34e5814b097d70a560b85b611505aaa41d1`; version 3: `f12169ef2ed208810e2480e6dc8b2dd00cc379e0`; version 2: `49c514675670f2b67f81876b9e40985bea45a402`; version 1: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
 | [II](#paper-ii) | version 3 (14 December 2026, title page, abstract and metadata title of 15 December; [openmaths.org](https://openmaths.org/research/papers/s6-ii/); on Hexagon under review as the next version of [hexagon:2612.00159](https://hexagonmath.org/2612.00159)); version 2 (14 December 2026); [hexagon:2612.00159](https://hexagonmath.org/2612.00159), version 1 (2 December 2026) | version 3: `7b15214d0b649d1c3dea5de25d8b7196c4f86144` (as released: `bd2ef34e5814b097d70a560b85b611505aaa41d1`); version 2: `bd2ef34e5814b097d70a560b85b611505aaa41d1`; version 1: `49c514675670f2b67f81876b9e40985bea45a402` |
-| [III](#paper-iii) | version 2 (14 December 2026, title page, abstract and metadata title of 15 December; [openmaths.org](https://openmaths.org/research/papers/s6-iii/)); [hexagon:2612.00163](https://hexagonmath.org/2612.00163), version 1 (2 December 2026) | version 2: `7b15214d0b649d1c3dea5de25d8b7196c4f86144`; version 1: `49c514675670f2b67f81876b9e40985bea45a402` |
+| [III](#paper-iii) | version 3 (17 December 2026; on Hexagon under review as the next version of [hexagon:2612.00163](https://hexagonmath.org/2612.00163)); version 2 (14 December 2026, title page, abstract and metadata title of 15 December; [openmaths.org](https://openmaths.org/research/papers/s6-iii/)); [hexagon:2612.00163](https://hexagonmath.org/2612.00163), version 1 (2 December 2026) | version 3: `111324b5fb34341b35c3b17c9e1f54513754d069`; version 2: `7b15214d0b649d1c3dea5de25d8b7196c4f86144`; version 1: `49c514675670f2b67f81876b9e40985bea45a402` |
 | [IV](#paper-iv) | version 2 (14 December 2026, title page, abstract and metadata title of 15 December; [openmaths.org](https://openmaths.org/research/papers/s6-iv/)); [hexagon:2612.00165](https://hexagonmath.org/2612.00165), version 1 (2 December 2026) | version 2: `7b15214d0b649d1c3dea5de25d8b7196c4f86144`; version 1: `49c514675670f2b67f81876b9e40985bea45a402` |
 | [V](#paper-v) | version 7 (14 December 2026, title page, abstract and metadata title of 15 December; [openmaths.org](https://openmaths.org/research/papers/s6-v/); there is no version 6); [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 5 (13 December 2026; version 6 on Hexagon) | version 7: `7b15214d0b649d1c3dea5de25d8b7196c4f86144`; version 5: `f12169ef2ed208810e2480e6dc8b2dd00cc379e0`; version 4: `49c514675670f2b67f81876b9e40985bea45a402`; versions 1 to 3: `a02f2eacf5a8c3db7cf8cdfcdba50c0002ee91c7` |
 
@@ -471,7 +471,17 @@ six-spheres*. Its sections keep their addresses (`#paper-i` to `#paper-v`), and 
 
 ## Paper III
 
-*Maps and the resulting manifolds.* [hexagon:2612.00163](https://hexagonmath.org/2612.00163); version 2 on [openmaths.org](https://openmaths.org/research/papers/s6-iii/). Read it: [page](papers/III/README.md), [PDF](papers/III/v2/S6_series_III.pdf).
+*Maps and the resulting manifolds.* [hexagon:2612.00163](https://hexagonmath.org/2612.00163); version 2 on [openmaths.org](https://openmaths.org/research/papers/s6-iii/). Read it: [page](papers/III/README.md), [PDF](papers/III/v3/S6_series_III.pdf).
+
+### Version 3 (17 December 2026)
+
+- Text and records: [`papers/III/v3`](papers/III/README.md): 905 pages, 258 statements. Released by the run S6_FINISH_20261214 (GPT-6.3 Astra (OpenAI), in Codex, at reasoning effort ultra and max) on 17 December 2026, after its reading of the whole paper. On Hexagon it is under review as the next version of [hexagon:2612.00163](https://hexagonmath.org/2612.00163) (2612.00163v2, submitted 17 December 2026). The TeX is the released text; the links to Papers I and II lead to their published PDFs.
+- Commit of the files: `111324b5fb34341b35c3b17c9e1f54513754d069`.
+- The paper links its programs at the commit of version 1's records, `49c514675670f2b67f81876b9e40985bea45a402`, and gives their index, [`papers/programs/III.tsv`](papers/programs/III.tsv), under the names it prints. Every program and data file it names is also in [`papers/III/v3/code/`](papers/III/v3/code/) and [`papers/III/v3/computations/`](papers/III/v3/computations/), listed with size and SHA-256 in [`papers/III/v3/PROGRAMS.tsv`](papers/III/v3/PROGRAMS.tsv).
+- The statement numbers of version 2 and version 3, tag by tag: [`papers/III/v3/NUMBERS_FROM_v2.tsv`](papers/III/v3/NUMBERS_FROM_v2.tsv). Every statement of version 2 is still in version 3 under its tag; none is new; 11 have a new number.
+- The run's check events for the paper's statements: [`papers/III/v3/CHECK_EVENTS.tsv`](papers/III/v3/CHECK_EVENTS.tsv); its account of its reading of the whole paper: [`papers/III/v3/PROOFREAD.md`](papers/III/v3/PROOFREAD.md).
+- What changed, and who wrote and checked what: [`papers/III/v3/PROVENANCE.md`](papers/III/v3/PROVENANCE.md). No human has checked the mathematics.
+- Checksums: [`papers/III/v3/MANIFEST.sha256`](papers/III/v3/MANIFEST.sha256).
 
 ### Version 2 (14 December 2026)
 
@@ -1153,3 +1163,5 @@ The numbers and pages are those of the editions of 20 November.
 
 The papers, programs and records are AI-produced. No human has checked the mathematics. Credits, models and efforts:
 [README](README.md#who-produced-what).
+- 17 December 2026: version 3 of Paper III, with its files in `papers/`, the correspondence of statement numbers and the programs and data it names; in `papers/programs/III.tsv` the 182 archived programs it links, under the names it prints (sources and checksums unchanged). The sections of the earlier versions stand below the new one, unchanged.
+

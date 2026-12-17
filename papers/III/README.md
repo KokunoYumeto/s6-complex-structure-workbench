@@ -1,10 +1,49 @@
 # Paper III: Maps and the resulting manifolds
 
-*The (3,4,∞) family of complex six-spheres*, paper III of five. Version 2: published on [openmaths.org](https://openmaths.org/research/papers/s6-iii/) on 14 December 2026, with its title page and abstract changed on 15 December 2026; not on Hexagon. 787 pages, 258 numbered statements. Title of this version: *III. Twelve marked elliptic profiles admit unbounded sphere multiplicities*. Version 1, [hexagon:2612.00163](https://hexagonmath.org/2612.00163): deposited 2 December 2026. 705 pages, 249 numbered statements, 1,357 recorded checks.
+*The (3,4,∞) family of complex six-spheres*, paper III of five. Version 3: released on 17 December 2026 and submitted to Hexagon the same day as the next version of [hexagon:2612.00163](https://hexagonmath.org/2612.00163), under review. 905 pages, 258 numbered statements. Title of this version: *III. Twelve marked elliptic profiles admit unbounded sphere multiplicities*. Version 2: published on [openmaths.org](https://openmaths.org/research/papers/s6-iii/) on 14 December 2026, with its title page and abstract changed on 15 December 2026; not on Hexagon. 787 pages, 258 numbered statements. Title of this version: *III. Twelve marked elliptic profiles admit unbounded sphere multiplicities*. Version 1, [hexagon:2612.00163](https://hexagonmath.org/2612.00163): deposited 2 December 2026. 705 pages, 249 numbered statements, 1,357 recorded checks.
 
-Twelve of the twenty-one marked rational elliptic profiles admit unbounded sphere multiplicities in the section-line construction with component-supported zeros. Four allow only logarithmic order one, and five admit no sphere filling. This answers Viaclovsky's Question (4) (2026a, §1.1, p. 2) and the stated sector of Engel's question (2026a, Remark 8.5, p. 24).
+Twelve of the twenty-one marked rational elliptic profiles admit unbounded sphere multiplicities in the section-line construction with component-supported zeros. Four allow only logarithmic order one, and five admit no sphere filling. For these marked lines the classification answers Viaclovsky's Question (4) (2026a, §1.1, p. 2) and settles the sphere case of Engel's question (2026a, Remark 8.5, p. 24).
 
-For the $(3,4,\infty)$ sphere family, the elliptic map to $\mathbb P^1$ is null-homotopic. Engel's torus quotient, with the prescribed cusp replacement, has order two in $\pi_6(S^3)$. Keeping the angle gives the nonzero class in $\pi_6(S^4)$. We determine the integral cohomology and smooth cyclic-cover types. For $N>1$, the local Kummer map of degree $N^3$ occurs on one cusp component of a normal finite cover, but cannot extend to a finite map from a smooth compact complex threefold. A moving linearization zero gives a conifold smoothing of algebraic dimension one; Wall's recognition criterion (Burklund et al., 2023, Theorem 2.6, v3 p. 8) identifies its smooth type as $S^3\times S^3$.
+For the $(3,4,\infty)$ sphere family, the projection to $\mathbb P^1$ is null-homotopic. Engel's torus quotient, with the prescribed cusp replacement, has order two in $\pi_6(S^3)$. Keeping the angle gives the nonzero class in $\pi_6(S^4)$. We determine the integral cohomology and smooth cyclic-cover types. For $N>1$, the local Kummer map of degree $N^3$ occurs on one cusp component of a normal finite cover, but cannot extend to a finite map from a smooth compact complex threefold. A moving linearization zero gives a conifold smoothing of algebraic dimension one; Wall's recognition criterion (Burklund et al., 2023, Theorem 2.6, v3 p. 8) identifies its smooth type as $S^3\times S^3$.
+
+## Version 3 (17 December 2026)
+
+The text released on 17 December 2026 by the run S6_FINISH_20261214 (GPT-6.3 Astra (OpenAI), in Codex, at reasoning effort ultra and max), after its reading of the whole paper. Submitted to Hexagon the same day as the next version of [hexagon:2612.00163](https://hexagonmath.org/2612.00163) (2612.00163v2), under review. 905 pages and the same 258 numbered statements as version 2, 11 of them renumbered.
+
+What changed since version 2, and who wrote and checked what: [`v3/PROVENANCE.md`](v3/PROVENANCE.md). No human has checked the mathematics.
+
+### Main theorems
+
+- **Theorem A** (tag `03KB`, p. 7): Relative realization of the sphere quotient
+- **Theorem B** (tag `03KC`, p. 8): The quotient and algebraic-reduction classes
+- **Theorem C** (tag `03KD`, p. 8): The cusp map and an integral cell model
+- **Theorem D** (tag `03KE`, p. 9): Local Kummer maps and global extensions
+- **Theorem E** (tag `03KF`, p. 9): The cyclic universal covers
+- **Theorem F** (tag `03KG`, p. 10): Elliptic sphere fillings and weighted smooth types
+- **Theorem G** (tag `03KH`, p. 11): A conifold smoothing on $S^3\times S^3$
+
+### Left open in the paper
+
+- Open problem 27.2 (tag `Q30Z`, p. 868): Degree-zero lines and sphere multiplicities
+- Open problem 27.3 (tag `Q30U`, p. 868): Smooth compactifications of finite cusp covers
+- Open problem 27.4 (tag `02LG`, p. 870): Remaining filling and smooth classification
+
+### Files of this version (`v3/`)
+
+| File | What it is |
+|---|---|
+| [`S6_series_III.tex`](v3/S6_series_III.tex) | the source |
+| [`xref_in.tex`](v3/xref_in.tex) | the labels of the other papers that this one cites, as web links |
+| [`S6_series_III.pdf`](v3/S6_series_III.pdf) | the paper, with all its links |
+| [`code/`](v3/code/), [`computations/`](v3/computations/) | the programs and data the paper names, with their READMEs |
+| [`PROGRAMS.tsv`](v3/PROGRAMS.tsv) | every file of `code/` and `computations/`: size, SHA-256, and for an archived program its source |
+| [`STATEMENTS.tsv`](v3/STATEMENTS.tsv) | every numbered statement with its permanent tag |
+| [`NUMBERS_FROM_v2.tsv`](v3/NUMBERS_FROM_v2.tsv) | each tag's statement number in the previous version and in this one |
+| [`PROOFREAD.md`](v3/PROOFREAD.md) | the run's account of its reading of the whole paper |
+| [`CHECK_EVENTS.tsv`](v3/CHECK_EVENTS.tsv) | the check events for the paper's statements |
+| [`PROVENANCE.md`](v3/PROVENANCE.md) | who wrote and checked what, and what changed |
+| [`RELEASED.md`](v3/RELEASED.md) | where it was released and submitted |
+| [`MANIFEST.sha256`](v3/MANIFEST.sha256) | checksums |
 
 ## Version 2 (14 December 2026)
 
