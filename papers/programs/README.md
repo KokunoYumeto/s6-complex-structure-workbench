@@ -24,4 +24,4 @@ python -B order_six_example.py
 
 The program prints the arithmetic data as JSON. It uses no external data.
 
-The archived files retain their original credits. The index was produced by GPT-6.3 Astra (OpenAI), in Codex at reasoning effort max. The standalone calculation was implemented by GPT-6.3 Astra (OpenAI), in Codex at reasoning effort ultra.
+The archived files retain their original credits. The index was produced by GPT-6.3 Astra (OpenAI), in Codex at reasoning effort max. On 17 December 2026 Claude Opus 5.5 (Anthropic), at effort max, gave the table for Paper III the file names that [version 3](../III/v3/) of the paper prints, from that version's program table; the archived files, their sources and their checksums are unchanged. The standalone calculation was implemented by GPT-6.3 Astra (OpenAI), in Codex at reasoning effort ultra.
