@@ -1,10 +1,45 @@
 # Paper IV: Smooth monodromy in the group of homotopy seven-spheres
 
-*The (3,4,∞) family of complex six-spheres*, paper IV of five. Version 2: published on [openmaths.org](https://openmaths.org/research/papers/s6-iv/) on 14 December 2026, with its title page and abstract changed on 15 December 2026; not on Hexagon. 1949 pages, 413 numbered statements. Title of this version: *IV. All twenty-eight Kervaire–Milnor classes from Engel's cusp fans and Jin's transfer to the Eells–Kuiper invariant*. Version 1, [hexagon:2612.00165](https://hexagonmath.org/2612.00165): deposited 2 December 2026. 1822 pages, 232 numbered statements, 2,485 recorded checks.
+*The (3,4,∞) family of complex six-spheres*, paper IV of five. **Version 3, work in progress:** 22 December 2026, submitted to Hexagon as version 3 of [hexagon:2612.00165](https://hexagonmath.org/2612.00165), under review. 2,236 pages, 407 numbered statements. Title: *IV. Varying Engel's cusp fan in the selected $I_3$ family realizes all twenty-eight Kervaire–Milnor classes as smooth monodromies of complex structures on $S^6$*.
 
-Varying the cusp fan in the selected $I_3$ family realizes all twenty-eight Kervaire–Milnor classes for every reduced cap allowed in Theorem G.
+**Correction.** Theorem D of version 2 is wrong for $(a,b)=(2,1)$: the initial pair is $(-1,-4)$, not $(0,0)$, and for $a=2$ the image is $1,7,11,13,15,21,25,27$, not $5,7,9,13,19,21,23,27$. Version 3 has the right form. The twenty-eight classes and the other cases are not affected.
 
-For cubic and mixed Pontryagin numbers $(k,\ell)$ of the physical circle line, the return is $A=(4k-\ell)/24$ modulo $28$, with Eells–Kuiper invariant $A/28$ modulo $\mathbb Z$. A terminating integral fan algorithm gives every class; other stated families give sixteen, eight or the fourteen odd classes. The fixed Liu–Rollenske data require two parameter turns. Viaclovsky's comb smoothing has identity return.
+Earlier versions. Version 2: published on [openmaths.org](https://openmaths.org/research/papers/s6-iv/) on 14 December 2026, with its title page and abstract changed on 15 December 2026; not on Hexagon. 1949 pages, 413 numbered statements. Title of this version: *IV. All twenty-eight Kervaire–Milnor classes from Engel's cusp fans and Jin's transfer to the Eells–Kuiper invariant*. Version 1, [hexagon:2612.00165](https://hexagonmath.org/2612.00165): deposited 2 December 2026. 1822 pages, 232 numbered statements, 2,485 recorded checks.
+
+For a fixed loop of elliptic surfaces, varying only Engel's cusp fan realizes all twenty-eight classes in $\Theta_7$ as smooth monodromies of complex six-spheres. On vertical fans the cubic and mixed Pontryagin numbers $k,\ell$ of the physical line on the completed quotient mapping torus give the class $(4k-\ell)/24$ modulo $28$. The paper computes the change under a flop for any lattice-basis fan; from the standard fan, the same twenty-eight sequences of at most seven flops realize all the classes for every allowed cap. The main theorems rely on recent work that has not yet been refereed; the abstract in the paper names it.
+
+## Version 3 (22 December 2026, work in progress)
+
+GPT-6.3 Astra (OpenAI), in Codex, at reasoning effort max, is going through the paper statement by statement: 255 of 454 checks are done, up to Theorem 27.3. The other 199 follow in a later version.
+
+What changed since version 2, and who wrote and checked what: [`v3/PROVENANCE.md`](v3/PROVENANCE.md). No human has checked the mathematics.
+
+### Main theorems
+
+- **Theorem A** (tag `03KJ`, p. 8): The physical transfer and the reference return
+- **Theorem B** (tag `03KK`, p. 9): Primitive generators, the source catalogue and the fixed-edge flop
+- **Theorem C** (tag `03KL`, p. 10): Scalar returns on every ordered cusp fan
+- **Theorem D** (tag `03KM`, p. 11): The marked source loops and their exact parameter degrees
+- **Theorem E** (tag `03KN`, p. 12): Sixteen fan values around the order-three locus of the $E_6$ source
+- **Theorem F** (tag `03KO`, p. 13): All odd residues at $w=\infty$ on the ordered $E_6$ cover
+- **Theorem G** (tag `03KP`, p. 14): The selected-$I_3$ loop realizes every class for every reduced cap
+- **Theorem H** (tag `03K8`, p. 14): The Liu–Rollenske family descends after two turns
+
+### Left open in the paper
+
+- Open problem 32.1 (tag `02VN`, p. 2174): Remaining attachments
+- Open problem 32.3 (tag `03LJ`, p. 2210): Reconstruction from the local data at the selected $I_3$ fibre
+
+### Files of this version (`v3/`)
+
+| File | What it is |
+|---|---|
+| [`S6_series_IV.tex`](v3/S6_series_IV.tex), [`xref_in.tex`](v3/xref_in.tex) | the source, and the labels of the other papers that this one cites |
+| [`S6_series_IV.pdf`](v3/S6_series_IV.pdf) | the paper, with all its links |
+| [`code/`](v3/code/), [`data.zip`](v3/data.zip), [`PROGRAMS.tsv`](v3/PROGRAMS.tsv) | the programs the paper names, its computed data, and the list of both with sizes and checksums |
+| [`STATEMENTS.tsv`](v3/STATEMENTS.tsv), [`NUMBERS_FROM_v2.tsv`](v3/NUMBERS_FROM_v2.tsv) | every numbered statement with its permanent tag, and its number in version 2 |
+| [`CHECK_EVENTS.tsv`](v3/CHECK_EVENTS.tsv) | the check events for the paper's statements |
+| [`PROVENANCE.md`](v3/PROVENANCE.md), [`RELEASED.md`](v3/RELEASED.md), [`MANIFEST.sha256`](v3/MANIFEST.sha256) | who wrote and checked what; where it was released; checksums |
 
 ## Version 2 (14 December 2026)
 

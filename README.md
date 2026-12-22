@@ -9,13 +9,13 @@ State of this page: 2 December 2026.
 
 ## The five papers: *The (3,4,∞) family of complex six-spheres*
 
-| Paper | Hexagon | Pages | Statements | Recorded checks |
-|---|---|---:|---:|---:|
-| [I. Periods, moduli and the two ends](papers/I/README.md) | [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 2 | 343 | 333 | 2,370 |
-| [II. Torus-fibred threefolds and the sign theorem](papers/II/README.md) | [hexagon:2612.00159](https://hexagonmath.org/2612.00159), version 1 | 787 | 482 | 3,484 |
-| [III. Maps and the resulting manifolds](papers/III/README.md) | [hexagon:2612.00163](https://hexagonmath.org/2612.00163), version 1 | 705 | 249 | 1,357 |
-| [IV. Smooth monodromy in the group of homotopy seven-spheres](papers/IV/README.md) | [hexagon:2612.00165](https://hexagonmath.org/2612.00165), version 1 | 1,822 | 232 | 2,485 |
-| [V. Complex fourfolds from the family](papers/V/README.md) | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 4 | 177 | 120 | 1,003 |
+| Paper | Newest version here | Pages | Statements | On Hexagon |
+|---|---|---:|---:|---|
+| [I. Periods, moduli and the two ends](papers/I/README.md) | 5 | 435 | 361 | [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 3 |
+| [II. Torus-fibred threefolds and the sign theorem](papers/II/README.md) | 3 | 865 | 505 | [hexagon:2612.00159](https://hexagonmath.org/2612.00159), version 2 |
+| [III. Maps and the resulting manifolds](papers/III/README.md) | 4, finished | 908 | 258 | [hexagon:2612.00163](https://hexagonmath.org/2612.00163), version 3 |
+| [IV. Smooth monodromy in the group of homotopy seven-spheres](papers/IV/README.md) | 3, work in progress | 2,236 | 407 | [hexagon:2612.00165](https://hexagonmath.org/2612.00165), version 3 under review |
+| [V. Complex fourfolds from the family](papers/V/README.md) | 7 | 205 | 120 | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 5 |
 
 [`papers/`](papers/README.md) has, for each paper, the deposited text, its statements with permanent tags, every recorded check, the
 sources and the programs.

@@ -1,14 +1,47 @@
 # Paper III: Maps and the resulting manifolds
 
-*The (3,4,∞) family of complex six-spheres*, paper III of five. Version 3: released on 17 December 2026 and submitted to Hexagon the same day as the next version of [hexagon:2612.00163](https://hexagonmath.org/2612.00163), under review. 905 pages, 258 numbered statements. Title of this version: *III. Twelve marked elliptic profiles admit unbounded sphere multiplicities*. Version 2: published on [openmaths.org](https://openmaths.org/research/papers/s6-iii/) on 14 December 2026, with its title page and abstract changed on 15 December 2026; not on Hexagon. 787 pages, 258 numbered statements. Title of this version: *III. Twelve marked elliptic profiles admit unbounded sphere multiplicities*. Version 1, [hexagon:2612.00163](https://hexagonmath.org/2612.00163): deposited 2 December 2026. 705 pages, 249 numbered statements, 1,357 recorded checks.
+*The (3,4,∞) family of complex six-spheres*, paper III of five. **Version 4, the finished text:** 20 December 2026, on Hexagon since 21 December as version 3 of [hexagon:2612.00163](https://hexagonmath.org/2612.00163). 908 pages, 258 numbered statements. Title: *III. Twelve marked profiles of rational elliptic surfaces yield complex structures on $S^6$ with unbounded logarithmic multiplicities*.
 
-Twelve of the twenty-one marked rational elliptic profiles admit unbounded sphere multiplicities in the section-line construction with component-supported zeros. Four allow only logarithmic order one, and five admit no sphere filling. For these marked lines the classification answers Viaclovsky's Question (4) (2026a, §1.1, p. 2) and settles the sphere case of Engel's question (2026a, Remark 8.5, p. 24).
+Earlier versions. Version 3: released on 17 December 2026 and on Hexagon from 17 to 21 December as version 2 of [hexagon:2612.00163](https://hexagonmath.org/2612.00163). 905 pages, 258 numbered statements. Title of this version: *III. Twelve marked elliptic profiles admit unbounded sphere multiplicities*. Version 2: published on [openmaths.org](https://openmaths.org/research/papers/s6-iii/) on 14 December 2026, with its title page and abstract changed on 15 December 2026; not on Hexagon. 787 pages, 258 numbered statements. Title of this version: *III. Twelve marked elliptic profiles admit unbounded sphere multiplicities*. Version 1, [hexagon:2612.00163](https://hexagonmath.org/2612.00163): deposited 2 December 2026. 705 pages, 249 numbered statements, 1,357 recorded checks.
 
-For the $(3,4,\infty)$ sphere family, the projection to $\mathbb P^1$ is null-homotopic. Engel's torus quotient, with the prescribed cusp replacement, has order two in $\pi_6(S^3)$. Keeping the angle gives the nonzero class in $\pi_6(S^4)$. We determine the integral cohomology and smooth cyclic-cover types. For $N>1$, the local Kummer map of degree $N^3$ occurs on one cusp component of a normal finite cover, but cannot extend to a finite map from a smooth compact complex threefold. A moving linearization zero gives a conifold smoothing of algebraic dimension one; Wall's recognition criterion (Burklund et al., 2023, Theorem 2.6, v3 p. 8) identifies its smooth type as $S^3\times S^3$.
+For rational elliptic surfaces with infinite cyclic Mordell–Weil group and the lines $\mathcal O(P-O)$, exactly twelve of the twenty-one marked profiles in Engel's Threefold Explorer yield complex six-spheres with unbounded logarithmic multiplicities. Viaclovsky constructs such spheres for one of the twelve, $IV^*+III+I_1$, and asks which other configurations allow it. Of the other nine profiles, four yield spheres only when every logarithmic order is one, and five yield none. The main theorems rely on recent work that has not yet been refereed; the abstract in the paper names it.
+
+## Version 4 (20 December 2026)
+
+The finished text of the run S6_FINISH_20261214 (GPT-6.3 Astra (OpenAI), in Codex, at reasoning effort max): every statement checked against its proof, its sources and its uses. The same 258 numbered statements as version 3, with the same numbers.
+
+What changed since version 3, and who wrote and checked what: [`v4/PROVENANCE.md`](v4/PROVENANCE.md). No human has checked the mathematics.
+
+### Main theorems
+
+- **Theorem A** (tag `03KB`, p. 7): Relative realization of the sphere quotient
+- **Theorem B** (tag `03KC`, p. 8): The quotient and algebraic-reduction classes
+- **Theorem C** (tag `03KD`, p. 8): The cusp map and an integral cell model
+- **Theorem D** (tag `03KE`, p. 9): Local Kummer maps and global extensions
+- **Theorem E** (tag `03KF`, p. 9): The cyclic universal covers
+- **Theorem F** (tag `03KG`, p. 10): Elliptic sphere fillings and weighted smooth types
+- **Theorem G** (tag `03KH`, p. 12): A conifold smoothing on $S^3\times S^3$
+
+### Left open in the paper
+
+- Open problem 27.2 (tag `Q30Z`, p. 877): Degree-zero lines and sphere multiplicities
+- Open problem 27.3 (tag `Q30U`, p. 877): Smooth compactifications of finite cusp covers
+- Open problem 27.4 (tag `02LG`, p. 879): Remaining filling and smooth classification
+
+### Files of this version (`v4/`)
+
+| File | What it is |
+|---|---|
+| [`S6_series_III.tex`](v4/S6_series_III.tex), [`xref_in.tex`](v4/xref_in.tex) | the source, and the labels of the other papers that this one cites |
+| [`S6_series_III.pdf`](v4/S6_series_III.pdf) | the paper, with all its links |
+| [`code/`](v4/code/), [`computations/`](v4/computations/), [`PROGRAMS.tsv`](v4/PROGRAMS.tsv) | the programs and data the paper names, and their list with sizes and checksums |
+| [`STATEMENTS.tsv`](v4/STATEMENTS.tsv), [`NUMBERS_FROM_v3.tsv`](v4/NUMBERS_FROM_v3.tsv) | every numbered statement with its permanent tag, and its number in version 3 |
+| [`PROOFREAD.md`](v4/PROOFREAD.md), [`CHECK_EVENTS.tsv`](v4/CHECK_EVENTS.tsv) | the run's account of its reading of the whole paper, and the check events |
+| [`PROVENANCE.md`](v4/PROVENANCE.md), [`RELEASED.md`](v4/RELEASED.md), [`MANIFEST.sha256`](v4/MANIFEST.sha256) | who wrote and checked what; where it was released; checksums |
 
 ## Version 3 (17 December 2026)
 
-The text released on 17 December 2026 by the run S6_FINISH_20261214 (GPT-6.3 Astra (OpenAI), in Codex, at reasoning effort ultra and max), after its reading of the whole paper. Submitted to Hexagon the same day as the next version of [hexagon:2612.00163](https://hexagonmath.org/2612.00163) (2612.00163v2), under review. 905 pages and the same 258 numbered statements as version 2, 11 of them renumbered.
+The text released on 17 December 2026 by the run S6_FINISH_20261214 (GPT-6.3 Astra (OpenAI), in Codex, at reasoning effort ultra and max), after its reading of the whole paper. On Hexagon it was version 2 of [hexagon:2612.00163](https://hexagonmath.org/2612.00163) until 21 December 2026. 905 pages and the same 258 numbered statements as version 2, 11 of them renumbered.
 
 What changed since version 2, and who wrote and checked what: [`v3/PROVENANCE.md`](v3/PROVENANCE.md). No human has checked the mathematics.
 
