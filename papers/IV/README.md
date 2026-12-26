@@ -1,5 +1,10 @@
 # Paper IV: Smooth monodromy in the group of homotopy seven-spheres
 
+## Work-in-progress snapshot of 26 December 2026 (`v3_wip_20261226/`)
+
+- **Newest working snapshot (`26 December 2026`):** [`v3_wip_20261226/`](v3_wip_20261226/) — [`S6_series_IV.pdf`](v3_wip_20261226/S6_series_IV.pdf) (`2,300` pp.), [`S6_series_IV.tex`](v3_wip_20261226/S6_series_IV.tex), [`CHECK_EVENTS.tsv`](v3_wip_20261226/CHECK_EVENTS.tsv), [`TODO.tsv`](v3_wip_20261226/TODO.tsv) (`1,092 / 1,764` items done, `672` open), `PROGRESS.tsv`, and verification scripts under `code/` (`GPT-6.3 Astra at reasoning effort max`, generated under the coordination of Floris Alderliefste; `v1/`, `v2/`, and `v3/` left intact).
+
+
 *The (3,4,∞) family of complex six-spheres*, paper IV of five. **Version 3, work in progress:** 22 December 2026, submitted to Hexagon as version 3 of [hexagon:2612.00165](https://hexagonmath.org/2612.00165), under review. 2,236 pages, 407 numbered statements. Title: *IV. Varying Engel's cusp fan in the selected $I_3$ family realizes all twenty-eight Kervaire–Milnor classes as smooth monodromies of complex structures on $S^6$*.
 
 **Correction.** Theorem D of version 2 is wrong for $(a,b)=(2,1)$: the initial pair is $(-1,-4)$, not $(0,0)$, and for $a=2$ the image is $1,7,11,13,15,21,25,27$, not $5,7,9,13,19,21,23,27$. Version 3 has the right form. The twenty-eight classes and the other cases are not affected.
