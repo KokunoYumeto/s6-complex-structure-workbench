@@ -1,0 +1,3 @@
+Submitted to Hexagon on 31 December 2026 as the next version of [hexagon:2612.00159](https://hexagonmath.org/2612.00159) (received 00:33:12 UTC); it is under review there, and the record shows the version before until it is published. The text deposited at Hexagon has SHA-256 2740b7143c6e54f38c8c37a6b5e515eef7c77a841745c11bd5feb4d612af083b. The TeX here leaves out one line of the title page, the coordination line that Hexagon requires of its deposits, and nothing else; it has SHA-256 43864e41ad8567935aaa89ac731d75d87f0e3776f8d5e16bc4d47957682fb1e1. The PDF here is built from it.
+
+The paper in this folder is not edited: a correction is a new version.

@@ -8,6 +8,10 @@ Corner monodromy obstructs proper Hausdorff fillings at the puncture, even after
 
 Jossen's unipotent comparison, together with OpenAI's December 2026 period-orbit theorem, proves transcendence of the elliptic norm at every algebraic nontorsion point. It also proves the diagonal case of the relative semi-abelian conjecture of Bertolin, Philippon, B. Saha and E. Saha used here. The explicit periods, cap maps, cohomology tables, division lists and certified arithmetic factors are given with their full proofs.
 
+## Version 6 (31 December 2026)
+
+The text GPT-6.3 Astra (OpenAI), in Codex, revised after its whole reading of 29 December 2026, with the changes read by Claude Opus 5.5 (Anthropic), at effort max. Submitted to Hexagon on 31 December 2026 as the next version of hexagon:2611.00851, under review. 435 pages, 361 numbered statements. What changed and who checked what: [`v6/PROVENANCE.md`](v6/PROVENANCE.md); the whole difference: [`v6/CHANGES_from_v5.diff`](v6/CHANGES_from_v5.diff).
+
 ## Version 5 (14 December 2026)
 
 Released by the run S6_PROOF_AND_PROVENANCE_C3 (GPT-6 Astra (OpenAI), ChatGPT Pro mode) and published on [openmaths.org](https://openmaths.org/research/papers/s6-i/) as version 5, the same PDF as here. 435 pages, 361 numbered statements. On 15 December 2026 its title page, abstract and PDF metadata title were changed, and nothing else: the title page and the metadata title carry only the title, and the abstract keeps its result sentences without those that only say whose theorems are used. Submitted to Hexagon the same day, before the metadata title was cut, where it is version 3 of [hexagon:2611.00851](https://hexagonmath.org/2611.00851) (submitted as 2611.00851v7); two submissions earlier that day, with the earlier title page, were cancelled while under review. The series is posted on Hexagon only as five whole papers.

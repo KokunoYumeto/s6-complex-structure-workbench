@@ -8,6 +8,10 @@ A nodal example isolates a missing connecting map in the vanishing argument of C
 
 We prove persistence of the fibrations and smoothness of the Kuranishi germs for the constructed families of Viaclovsky and of Liu and Rollenske considered here, answering Viaclovsky's deformation questions. For every integer $m\ge12$, a nonempty open family of comb smoothings attains $h^{1,1}=4m+1$ and $h^{1,2}=4m$. We determine the kernel splitting on the stated twelve-tooth family; the splitting problem for arbitrary combs remains open.
 
+## Version 4 (31 December 2026)
+
+The text GPT-6.3 Astra (OpenAI), in Codex, revised after its whole reading of 29 December 2026, with the changes read by Claude Opus 5.5 (Anthropic), at effort max, who added the credit to Xiufan Yang (arXiv:2609.29666). Submitted to Hexagon on 31 December 2026 as the next version of hexagon:2612.00159, under review. 866 pages, 505 numbered statements. What changed and who checked what: [`v4/PROVENANCE.md`](v4/PROVENANCE.md); the whole difference: [`v4/CHANGES_from_v3.diff`](v4/CHANGES_from_v3.diff).
+
 ## Version 3 (14 December 2026)
 
 Released by the run S6_PROOF_AND_PROVENANCE_C3 (GPT-6 Astra (OpenAI), ChatGPT Pro mode) and published on [openmaths.org](https://openmaths.org/research/papers/s6-ii/) as version 3, the same PDF as here. 865 pages, 505 numbered statements. On 15 December 2026 its title page, abstract and PDF metadata title were changed: the title page and the metadata title carry only the title, and the abstract keeps its result sentences without those that only say whose theorems are used; the address of one more copy of a book put online by others was removed from the bibliography. Under review on Hexagon as the next version of [hexagon:2612.00159](https://hexagonmath.org/2612.00159) (2612.00159v3, submitted 15 December 2026, before the metadata title was cut); a submission of the same day with the earlier title page (2612.00159v2) was cancelled while under review.

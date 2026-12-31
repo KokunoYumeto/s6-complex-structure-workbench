@@ -11,8 +11,8 @@ State of this page: 2 December 2026.
 
 | Paper | Newest version here | Pages | Statements | On Hexagon |
 |---|---|---:|---:|---|
-| [I. Periods, moduli and the two ends](papers/I/README.md) | 5 | 435 | 361 | [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 3 |
-| [II. Torus-fibred threefolds and the sign theorem](papers/II/README.md) | 3 | 865 | 505 | [hexagon:2612.00159](https://hexagonmath.org/2612.00159), version 2 |
+| [I. Periods, moduli and the two ends](papers/I/README.md) | 6 | 435 | 361 | [hexagon:2611.00851](https://hexagonmath.org/2611.00851), version 3; the next submitted 31 Dec, under review |
+| [II. Torus-fibred threefolds and the sign theorem](papers/II/README.md) | 4 | 866 | 505 | [hexagon:2612.00159](https://hexagonmath.org/2612.00159), version 2; the next submitted 31 Dec, under review |
 | [III. Maps and the resulting manifolds](papers/III/README.md) | 4, finished | 908 | 258 | [hexagon:2612.00163](https://hexagonmath.org/2612.00163), version 3 |
 | [IV. Smooth monodromy in the group of homotopy seven-spheres](papers/IV/README.md) | 3, work in progress | 2,236 | 407 | [hexagon:2612.00165](https://hexagonmath.org/2612.00165), version 3 under review |
 | [V. Complex fourfolds from the family](papers/V/README.md) | 7 | 205 | 120 | [hexagon:2611.00742](https://hexagonmath.org/2611.00742), version 5 |
